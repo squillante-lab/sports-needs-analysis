@@ -1,0 +1,1346 @@
+date,week,weekday,athlete_id,sport,sex,session,srpe_au,ln_rmssd,cmj_height_cm,flight_time_ms,contraction_time_ms,fatigue,sleep_quality,soreness,stress,mood,cycle_day,cycle_phase
+05/01/2026,1,Mon,W01,Soccer,F,Training,301,3.8,27.9,477,817,4,5,4,2,3,17,luteal
+06/01/2026,1,Tue,W01,Soccer,F,Training,584,3.46,,,,3,4,5,2,5,18,luteal
+07/01/2026,1,Wed,W01,Soccer,F,Training,467,3.89,,,,4,4,3,5,4,19,luteal
+08/01/2026,1,Thu,W01,Soccer,F,Training,376,4.27,31.0,502,817,4,3,3,4,4,20,luteal
+09/01/2026,1,Fri,W01,Soccer,F,Training (MD-1),220,4.36,,,,4,4,4,3,4,21,luteal
+10/01/2026,1,Sat,W01,Soccer,F,Match,560,4.16,,,,5,5,4,3,3,22,luteal
+11/01/2026,1,Sun,W01,Soccer,F,Off,0,4.09,,,,4,3,4,3,4,23,luteal
+12/01/2026,2,Mon,W01,Soccer,F,Training,302,4.24,29.9,494,793,4,3,4,3,3,24,luteal
+13/01/2026,2,Tue,W01,Soccer,F,Training,541,4.54,,,,5,4,4,4,4,25,luteal
+14/01/2026,2,Wed,W01,Soccer,F,Training,600,3.9,,,,4,4,4,4,4,26,luteal
+15/01/2026,2,Thu,W01,Soccer,F,Training,468,3.81,29.6,491,789,4,5,4,3,3,27,luteal
+16/01/2026,2,Fri,W01,Soccer,F,Training (MD-1),276,3.95,,,,4,4,4,3,4,28,luteal
+17/01/2026,2,Sat,W01,Soccer,F,Match,641,4.55,,,,3,3,4,4,4,1,menstrual
+18/01/2026,2,Sun,W01,Soccer,F,Off,0,4.68,,,,4,4,3,4,3,2,menstrual
+19/01/2026,3,Mon,W01,Soccer,F,Training,435,4.6,31.1,503,794,5,3,4,4,5,3,menstrual
+20/01/2026,3,Tue,W01,Soccer,F,Training,520,4.63,,,,4,4,4,3,4,4,menstrual
+21/01/2026,3,Wed,W01,Soccer,F,Training,584,4.08,,,,3,4,4,4,4,5,menstrual
+22/01/2026,3,Thu,W01,Soccer,F,Training,371,3.82,28.1,479,799,3,3,4,3,5,6,follicular
+23/01/2026,3,Fri,W01,Soccer,F,Training (MD-1),251,3.95,,,,4,4,5,4,5,7,follicular
+24/01/2026,3,Sat,W01,Soccer,F,Match,408,3.84,,,,3,3,5,4,4,8,follicular
+25/01/2026,3,Sun,W01,Soccer,F,Off,0,4.45,,,,4,4,4,3,5,9,follicular
+26/01/2026,4,Mon,W01,Soccer,F,Training,459,4.62,31.2,504,802,5,3,4,3,4,10,follicular
+26/01/2026,4,Mon,W01,Soccer,F,Training,459,4.62,31.2,504,802,5,3,4,3,4,10,follicular
+27/01/2026,4,Tue,W01,Soccer,F,Training,612,4.25,,,,4,4,5,3,4,11,follicular
+28/01/2026,4,Wed,W01,Soccer,F,Training,595,4.0,,,,3,3,3,4,5,12,follicular
+29/01/2026,4,Thu,W01,Soccer,F,Training,434,4.02,28.7,484,887,4,3,4,3,5,13,follicular
+30/01/2026,4,Fri,W01,Soccer,F,Training (MD-1),273,4.02,,,,4,3,4,3,5,14,ovulatory
+31/01/2026,4,Sat,W01,Soccer,F,Match,385,4.61,,,,3,4,3,2,5,15,ovulatory
+01/02/2026,4,Sun,W01,Soccer,F,Off,0,4.53,,,,4,3,3,4,5,16,luteal
+02/02/2026,5,Mon,W01,Soccer,F,Training,366,4.15,31.0,503,813,5,4,4,3,4,17,luteal
+03/02/2026,5,Tue,W01,Soccer,F,Training,506,4.13,,,,4,4,4,4,4,18,luteal
+04/02/2026,5,Wed,W01,Soccer,F,Training,560,4.03,,,,4,3,5,3,5,19,luteal
+05/02/2026,5,Thu,W01,Soccer,F,Training,416,3.71,31.5,507,764,3,4,4,3,3,20,luteal
+06/02/2026,5,Fri,W01,Soccer,F,Training (MD-1),233,3.9,,,,4,4,3,3,4,21,luteal
+07/02/2026,5,Sat,W01,Soccer,F,Match,634,4.1,,,,4,3,5,3,4,22,luteal
+08/02/2026,5,Sun,W01,Soccer,F,Off,0,3.95,,,,3,4,3,4,3,23,luteal
+09/02/2026,6,Mon,W01,Soccer,F,Training,449,3.43,31.6,507,740,4,4,4,3,4,24,luteal
+10/02/2026,6,Tue,W01,Soccer,F,Training,504,3.76,,,,3,3,4,4,3,25,luteal
+11/02/2026,6,Wed,W01,Soccer,F,Ill - no training,0,3.7,,,,3,2,4,3,4,26,luteal
+12/02/2026,6,Thu,W01,Soccer,F,Ill - no training,0,3.89,,,,3,3,5,3,3,27,luteal
+13/02/2026,6,Fri,W01,Soccer,F,Ill - no training,0,3.65,,,,4,2,4,3,4,28,luteal
+14/02/2026,6,Sat,W01,Soccer,F,Match,337,4.01,,,,5,4,4,4,3,29,luteal
+15/02/2026,6,Sun,W01,Soccer,F,Off,0,4.01,,,,3,3,3,2,4,1,menstrual
+16/02/2026,7,Mon,W01,Soccer,F,Training,335,4.55,32.9,518,760,4,3,5,3,5,2,menstrual
+17/02/2026,7,Tue,W01,Soccer,F,Training,588,4.64,,,,5,4,4,3,4,3,menstrual
+18/02/2026,7,Wed,W01,Soccer,F,Training,591,3.99,,,,5,4,5,3,4,4,menstrual
+19/02/2026,7,Thu,W01,Soccer,F,Training,492,3.93,30.5,499,847,4,4,4,3,3,5,menstrual
+20/02/2026,7,Fri,W01,Soccer,F,Training (MD-1),251,,,,,3,4,4,2,5,6,follicular
+21/02/2026,7,Sat,W01,Soccer,F,Match,410,4.28,,,,4,4,3,3,3,7,follicular
+22/02/2026,7,Sun,W01,Soccer,F,Off,0,4.11,,,,4,4,4,3,4,8,follicular
+23/02/2026,8,Mon,W01,Soccer,F,Training,423,,31.7,508,810,4,4,5,3,5,9,follicular
+24/02/2026,8,Tue,W01,Soccer,F,Training,628,3.67,,,,4,4,4,4,4,10,follicular
+25/02/2026,8,Wed,W01,Soccer,F,Training,682,4.38,,,,4,3,4,4,4,11,follicular
+26/02/2026,8,Thu,W01,Soccer,F,Training,457,4.7,28.2,480,893,4,3,4,5,3,12,follicular
+27/02/2026,8,Fri,W01,Soccer,F,Training (MD-1),249,4.19,,,,4,3,4,4,4,13,follicular
+28/02/2026,8,Sat,W01,Soccer,F,Match,406,3.84,,,,5,4,4,3,5,14,ovulatory
+01/03/2026,8,Sun,W01,Soccer,F,Off,0,4.34,,,,4,4,5,3,4,15,ovulatory
+02/03/2026,9,Mon,W01,Soccer,F,Training,396,4.1,29.7,492,839,5,5,5,4,5,16,luteal
+03/03/2026,9,Tue,W01,Soccer,F,Recovery / MD-1,227,4.11,,,,4,5,4,4,4,17,luteal
+04/03/2026,9,Wed,W01,Soccer,F,Match,544,4.19,,,,5,4,5,4,4,18,luteal
+05/03/2026,9,Thu,W01,Soccer,F,Recovery / MD-1,239,4.23,29.4,489,797,4,4,4,3,4,19,luteal
+06/03/2026,9,Fri,W01,Soccer,F,Training (MD-1),245,4.5,,,,4,3,3,3,4,20,luteal
+07/03/2026,9,Sat,W01,Soccer,F,Match,860,3.9,,,,4,4,5,3,4,21,luteal
+08/03/2026,9,Sun,W01,Soccer,F,Off,0,4.35,,,,4,4,3,3,5,22,luteal
+09/03/2026,10,Mon,W01,Soccer,F,Training,389,4.45,32.4,514,822,5,4,4,3,4,23,luteal
+10/03/2026,10,Tue,W01,Soccer,F,Recovery / MD-1,250,4.33,,,,3,3,5,4,5,24,luteal
+11/03/2026,10,Wed,W01,Soccer,F,Match,774,4.56,,,,4,4,5,4,4,25,luteal
+12/03/2026,10,Thu,W01,Soccer,F,Recovery / MD-1,223,4.86,29.9,494,731,4,3,4,3,4,26,luteal
+13/03/2026,10,Fri,W01,Soccer,F,Training (MD-1),284,4.15,,,,3,4,4,4,4,27,luteal
+14/03/2026,10,Sat,W01,Soccer,F,Match,592,4.25,,,,5,4,5,3,4,28,luteal
+15/03/2026,10,Sun,W01,Soccer,F,Off,0,4.58,,,,3,4,4,4,4,1,menstrual
+16/03/2026,11,Mon,W01,Soccer,F,Training,389,4.23,28.2,479,807,4,4,5,3,4,2,menstrual
+17/03/2026,11,Tue,W01,Soccer,F,Training,456,4.04,,,,4,4,4,4,4,3,menstrual
+18/03/2026,11,Wed,W01,Soccer,F,Training,610,4.06,,,,4,3,5,3,3,4,menstrual
+19/03/2026,11,Thu,W01,Soccer,F,Training,478,4.57,29.0,486,810,4,4,5,4,5,5,menstrual
+20/03/2026,11,Fri,W01,Soccer,F,Training (MD-1),334,4.04,,,,4,4,4,4,4,6,follicular
+21/03/2026,11,Sat,W01,Soccer,F,Match,422,4.29,,,,4,4,4,3,5,7,follicular
+22/03/2026,11,Sun,W01,Soccer,F,Off,0,4.43,,,,4,3,4,4,4,8,follicular
+23/03/2026,12,Mon,W01,Soccer,F,Training,376,4.41,30.8,501,799,3,4,4,4,4,9,follicular
+24/03/2026,12,Tue,W01,Soccer,F,Training,619,4.62,,,,4,4,4,3,4,10,follicular
+25/03/2026,12,Wed,W01,Soccer,F,Training,662,4.82,,,,4,4,4,4,5,11,follicular
+26/03/2026,12,Thu,W01,Soccer,F,Training,434,4.71,27.8,476,780,,,,,,12,follicular
+27/03/2026,12,Fri,W01,Soccer,F,Training (MD-1),263,3.98,,,,5,3,3,3,4,13,follicular
+28/03/2026,12,Sat,W01,Soccer,F,Match,875,3.63,,,,4,4,4,4,4,14,ovulatory
+29/03/2026,12,Sun,W01,Soccer,F,Off,0,3.63,,,,2,3,4,3,4,15,ovulatory
+30/03/2026,13,Mon,W01,Soccer,F,Training,374,3.83,30.9,502,766,4,3,4,4,5,16,luteal
+31/03/2026,13,Tue,W01,Soccer,F,Training,689,4.02,,,,5,4,5,2,4,17,luteal
+01/04/2026,13,Wed,W01,Soccer,F,Training,686,4.42,,,,3,4,4,4,3,18,luteal
+02/04/2026,13,Thu,W01,Soccer,F,Training,518,,28.7,484,903,3,4,3,3,3,19,luteal
+03/04/2026,13,Fri,W01,Soccer,F,Training (MD-1),268,4.0,,,,,,,,,20,luteal
+04/04/2026,13,Sat,W01,Soccer,F,Match,580,3.91,,,,3,3,5,4,4,21,luteal
+05/04/2026,13,Sun,W01,Soccer,F,Off,0,4.23,,,,4,4,4,4,3,22,luteal
+06/04/2026,14,Mon,W01,Soccer,F,Training,411,,29.2,488,729,4,4,4,3,5,23,luteal
+07/04/2026,14,Tue,W01,Soccer,F,Training,577,,,,,5,4,4,3,5,24,luteal
+08/04/2026,14,Wed,W01,Soccer,F,Training,631,4.24,,,,5,4,4,4,4,25,luteal
+09/04/2026,14,Thu,W01,Soccer,F,Training,384,4.06,27.6,475,877,3,3,4,3,5,26,luteal
+10/04/2026,14,Fri,W01,Soccer,F,Training (MD-1),254,,,,,3,3,4,3,3,27,luteal
+11/04/2026,14,Sat,W01,Soccer,F,Match,550,3.74,,,,4,4,4,3,4,1,menstrual
+12/04/2026,14,Sun,W01,Soccer,F,Off,0,3.37,,,,4,4,4,3,3,2,menstrual
+13/04/2026,15,Mon,W01,Soccer,F,Training,280,4.22,30.2,496,838,,,,,,3,menstrual
+14/04/2026,15,Tue,W01,Soccer,F,Training,545,4.38,,,,5,4,5,5,4,4,menstrual
+15/04/2026,15,Wed,W01,Soccer,F,Training,631,4.07,,,,3,4,5,3,5,5,menstrual
+16/04/2026,15,Thu,W01,Soccer,F,Training,431,3.53,29.3,489,791,4,4,4,2,4,6,follicular
+17/04/2026,15,Fri,W01,Soccer,F,Training (MD-1),254,4.39,,,,4,4,3,3,4,7,follicular
+18/04/2026,15,Sat,W01,Soccer,F,Match,435,3.77,,,,4,4,5,4,4,8,follicular
+19/04/2026,15,Sun,W01,Soccer,F,Off,0,3.76,,,,4,4,4,3,4,9,follicular
+20/04/2026,16,Mon,W01,Soccer,F,Training,405,4.29,29.6,491,808,4,4,4,3,4,10,follicular
+21/04/2026,16,Tue,W01,Soccer,F,Training,544,4.6,,,,4,4,5,3,4,11,follicular
+22/04/2026,16,Wed,W01,Soccer,F,Training,520,,,,,4,4,5,2,5,12,follicular
+23/04/2026,16,Thu,W01,Soccer,F,Training,409,4.03,30.2,496,767,4,4,4,4,4,13,follicular
+24/04/2026,16,Fri,W01,Soccer,F,Training (MD-1),270,4.06,,,,4,3,4,3,4,14,ovulatory
+25/04/2026,16,Sat,W01,Soccer,F,Match,602,3.84,,,,3,3,4,4,4,15,ovulatory
+26/04/2026,16,Sun,W01,Soccer,F,Off,0,3.92,,,,,,,,,16,luteal
+05/01/2026,1,Mon,W02,Soccer,F,Training,351,4.88,28.4,481,785,3,4,2,3,3,2,menstrual
+06/01/2026,1,Tue,W02,Soccer,F,Training,457,4.33,,,,4,4,3,4,4,3,menstrual
+07/01/2026,1,Wed,W02,Soccer,F,Training,669,3.88,,,,3,5,4,4,4,4,menstrual
+08/01/2026,1,Thu,W02,Soccer,F,Training,428,3.78,27.3,472,738,2,4,2,5,4,5,menstrual
+09/01/2026,1,Fri,W02,Soccer,F,Training (MD-1),300,4.19,,,,4,4,4,4,4,6,follicular
+10/01/2026,1,Sat,W02,Soccer,F,Match,435,4.84,,,,4,4,4,3,4,7,follicular
+11/01/2026,1,Sun,W02,Soccer,F,Off,0,4.86,,,,4,4,3,3,3,8,follicular
+12/01/2026,2,Mon,W02,Soccer,F,Training,407,4.35,29.2,488,784,4,4,4,4,3,9,follicular
+13/01/2026,2,Tue,W02,Soccer,F,Training,599,4.17,,,,3,4,4,3,3,10,follicular
+14/01/2026,2,Wed,W02,Soccer,F,Training,624,4.06,,,,2,4,4,4,4,11,follicular
+15/01/2026,2,Thu,W02,Soccer,F,Training,428,3.87,27.4,473,877,2,4,3,4,4,12,follicular
+16/01/2026,2,Fri,W02,Soccer,F,Training (MD-1),260,4.3,,,,3,4,4,3,4,13,follicular
+17/01/2026,2,Sat,W02,Soccer,F,Match,556,3.83,,,,3,3,4,3,4,14,ovulatory
+18/01/2026,2,Sun,W02,Soccer,F,Off,0,4.23,,,,3,5,3,4,3,15,ovulatory
+19/01/2026,3,Mon,W02,Soccer,F,Training,409,3.91,30.1,495,746,4,4,4,4,4,16,luteal
+20/01/2026,3,Tue,W02,Soccer,F,Training,476,3.89,,,,3,4,3,4,4,17,luteal
+21/01/2026,3,Wed,W02,Soccer,F,Training,525,3.53,,,,3,5,4,4,5,18,luteal
+22/01/2026,3,Thu,W02,Soccer,F,Training,452,3.74,26.8,468,852,3,4,3,4,4,19,luteal
+23/01/2026,3,Fri,W02,Soccer,F,Training (MD-1),273,4.13,,,,3,4,3,5,3,20,luteal
+24/01/2026,3,Sat,W02,Soccer,F,Match,656,3.8,,,,3,3,3,5,4,21,luteal
+25/01/2026,3,Sun,W02,Soccer,F,Off,0,3.36,,,,3,4,4,5,4,22,luteal
+26/01/2026,4,Mon,W02,Soccer,F,Training,393,3.8,28.7,484,855,3,4,3,4,4,23,luteal
+27/01/2026,4,Tue,W02,Soccer,F,Training,632,4.1,,,,3,4,4,4,3,24,luteal
+28/01/2026,4,Wed,W02,Soccer,F,Training,659,4.53,,,,2,3,3,4,3,25,luteal
+29/01/2026,4,Thu,W02,Soccer,F,Training,450,4.37,28.2,480,852,4,4,4,4,3,26,luteal
+30/01/2026,4,Fri,W02,Soccer,F,Training (MD-1),273,4.14,,,,3,4,3,4,4,27,luteal
+31/01/2026,4,Sat,W02,Soccer,F,Match,708,3.67,,,,,,,,,28,luteal
+01/02/2026,4,Sun,W02,Soccer,F,Off,0,3.64,,,,2,4,3,3,3,1,menstrual
+02/02/2026,5,Mon,W02,Soccer,F,Training,373,4.55,28.1,478,783,3,5,3,4,4,2,menstrual
+03/02/2026,5,Tue,W02,Soccer,F,Training,547,6.21,,,,2,4,3,4,4,3,menstrual
+04/02/2026,5,Wed,W02,Soccer,F,Training,683,4.28,,,,4,4,3,3,4,4,menstrual
+05/02/2026,5,Thu,W02,Soccer,F,Training,444,4.79,29.3,489,863,4,3,3,3,5,5,menstrual
+06/02/2026,5,Fri,W02,Soccer,F,Training (MD-1),205,4.7,,,,3,4,3,4,5,6,follicular
+07/02/2026,5,Sat,W02,Soccer,F,Match,508,4.4,,,,3,4,4,3,4,7,follicular
+08/02/2026,5,Sun,W02,Soccer,F,Off,0,4.31,,,,3,4,3,4,4,8,follicular
+09/02/2026,6,Mon,W02,Soccer,F,Training,343,4.44,29.1,487,852,4,4,4,4,4,9,follicular
+10/02/2026,6,Tue,W02,Soccer,F,Training,653,4.03,,,,3,4,3,5,4,10,follicular
+11/02/2026,6,Wed,W02,Soccer,F,Training,545,4.15,,,,2,4,3,4,4,11,follicular
+12/02/2026,6,Thu,W02,Soccer,F,Training,476,,27.9,477,763,3,5,3,4,4,12,follicular
+13/02/2026,6,Fri,W02,Soccer,F,Training (MD-1),260,4.35,,,,3,3,4,3,4,13,follicular
+14/02/2026,6,Sat,W02,Soccer,F,Match,424,4.33,,,,3,4,5,4,5,14,ovulatory
+15/02/2026,6,Sun,W02,Soccer,F,Off,0,4.41,,,,3,3,4,4,3,15,ovulatory
+16/02/2026,7,Mon,W02,Soccer,F,Training,332,3.91,28.3,480,821,4,4,5,3,4,16,luteal
+17/02/2026,7,Tue,W02,Soccer,F,Training,549,4.4,,,,3,4,3,4,4,17,luteal
+18/02/2026,7,Wed,W02,Soccer,F,Training,560,,,,,2,4,3,4,4,18,luteal
+19/02/2026,7,Thu,W02,Soccer,F,Training,425,4.09,26.1,461,909,4,4,3,4,4,19,luteal
+20/02/2026,7,Fri,W02,Soccer,F,Training (MD-1),288,4.13,,,,5,5,3,3,3,20,luteal
+21/02/2026,7,Sat,W02,Soccer,F,Match,352,,,,,3,4,3,5,3,21,luteal
+22/02/2026,7,Sun,W02,Soccer,F,Off,0,4.4,,,,4,4,3,3,4,22,luteal
+23/02/2026,8,Mon,W02,Soccer,F,Training,391,3.92,28.7,484,748,4,4,3,4,4,23,luteal
+24/02/2026,8,Tue,W02,Soccer,F,Training,489,4.42,,,,3,4,4,4,5,24,luteal
+25/02/2026,8,Wed,W02,Soccer,F,Training,752,3.85,,,,2,4,4,4,4,25,luteal
+26/02/2026,8,Thu,W02,Soccer,F,Training,494,,28.2,480,840,3,3,3,4,4,26,luteal
+27/02/2026,8,Fri,W02,Soccer,F,Training (MD-1),280,3.11,,,,3,3,3,4,4,27,luteal
+28/02/2026,8,Sat,W02,Soccer,F,Match,528,4.16,,,,4,4,4,4,5,28,luteal
+01/03/2026,8,Sun,W02,Soccer,F,Off,0,3.54,,,,3,3,3,3,4,29,luteal
+02/03/2026,9,Mon,W02,Soccer,F,Training,440,4.07,29.3,489,735,4,4,4,4,4,30,luteal
+03/03/2026,9,Tue,W02,Soccer,F,Recovery / MD-1,215,4.0,,,,4,3,3,4,4,1,menstrual
+04/03/2026,9,Wed,W02,Soccer,F,Match,710,4.49,,,,3,5,4,5,3,2,menstrual
+05/03/2026,9,Thu,W02,Soccer,F,Recovery / MD-1,273,4.49,29.1,487,842,3,4,3,4,3,3,menstrual
+06/03/2026,9,Fri,W02,Soccer,F,Training (MD-1),255,4.67,,,,4,4,3,3,5,4,menstrual
+07/03/2026,9,Sat,W02,Soccer,F,Match,381,4.82,,,,4,3,4,4,4,5,menstrual
+08/03/2026,9,Sun,W02,Soccer,F,Off,0,4.41,,,,4,4,3,5,4,6,follicular
+09/03/2026,10,Mon,W02,Soccer,F,Training,378,4.56,31.3,506,824,5,4,4,4,4,7,follicular
+10/03/2026,10,Tue,W02,Soccer,F,Recovery / MD-1,238,4.45,,,,3,4,5,4,4,8,follicular
+11/03/2026,10,Wed,W02,Soccer,F,Match,558,4.26,,,,3,5,3,4,4,9,follicular
+12/03/2026,10,Thu,W02,Soccer,F,Recovery / MD-1,316,4.47,28.6,483,724,3,4,4,4,4,10,follicular
+13/03/2026,10,Fri,W02,Soccer,F,Training (MD-1),248,4.35,,,,4,4,4,4,3,11,follicular
+14/03/2026,10,Sat,W02,Soccer,F,Match,751,4.5,,,,3,5,4,5,4,12,follicular
+15/03/2026,10,Sun,W02,Soccer,F,Off,0,3.9,,,,,,,,,13,follicular
+16/03/2026,11,Mon,W02,Soccer,F,Training,397,4.33,27.9,477,781,4,4,3,4,4,14,ovulatory
+17/03/2026,11,Tue,W02,Soccer,F,Training,522,4.19,,,,3,4,3,3,4,15,ovulatory
+18/03/2026,11,Wed,W02,Soccer,F,Training,552,3.78,,,,4,3,4,3,4,16,luteal
+19/03/2026,11,Thu,W02,Soccer,F,Training,481,4.37,28.9,486,875,3,3,3,3,3,17,luteal
+20/03/2026,11,Fri,W02,Soccer,F,Training (MD-1),262,4.32,,,,4,4,4,3,4,18,luteal
+21/03/2026,11,Sat,W02,Soccer,F,Match,673,4.04,,,,4,4,4,4,5,19,luteal
+22/03/2026,11,Sun,W02,Soccer,F,Off,0,4.22,,,,3,5,4,4,4,20,luteal
+23/03/2026,12,Mon,W02,Soccer,F,Training,452,3.65,30.2,496,839,5,4,4,4,4,21,luteal
+24/03/2026,12,Tue,W02,Soccer,F,Training,579,4.31,,,,,,,,,22,luteal
+25/03/2026,12,Wed,W02,Soccer,F,Training,598,4.0,,,,3,4,3,4,4,23,luteal
+26/03/2026,12,Thu,W02,Soccer,F,Training,512,,28.8,485,853,3,4,2,4,4,24,luteal
+27/03/2026,12,Fri,W02,Soccer,F,Training (MD-1),281,4.59,,,,4,2,3,4,4,25,luteal
+28/03/2026,12,Sat,W02,Soccer,F,Match,574,3.65,,,,3,5,4,3,3,26,luteal
+29/03/2026,12,Sun,W02,Soccer,F,Off,0,4.51,,,,2,5,1,4,4,1,menstrual
+30/03/2026,13,Mon,W02,Soccer,F,Training,338,4.76,29.3,489,825,3,4,4,4,4,2,menstrual
+31/03/2026,13,Tue,W02,Soccer,F,Training,521,4.22,,,,3,4,4,4,4,3,menstrual
+01/04/2026,13,Wed,W02,Soccer,F,Training,591,4.47,,,,2,5,4,5,4,4,menstrual
+02/04/2026,13,Thu,W02,Soccer,F,Training,438,4.61,27.5,473,859,4,4,3,5,5,5,menstrual
+03/04/2026,13,Fri,W02,Soccer,F,Training (MD-1),294,4.03,,,,3,4,4,4,5,6,follicular
+04/04/2026,13,Sat,W02,Soccer,F,Match,495,4.51,,,,3,3,3,4,5,7,follicular
+05/04/2026,13,Sun,W02,Soccer,F,Off,0,4.25,,,,3,4,4,4,4,8,follicular
+06/04/2026,14,Mon,W02,Soccer,F,Training,430,4.3,29.1,487,734,4,4,4,3,4,9,follicular
+07/04/2026,14,Tue,W02,Soccer,F,Training,479,4.32,,,,3,3,4,4,4,10,follicular
+08/04/2026,14,Wed,W02,Soccer,F,Training,672,4.28,,,,3,4,4,3,4,11,follicular
+09/04/2026,14,Thu,W02,Soccer,F,Training,411,4.32,27.9,477,831,3,5,4,4,4,12,follicular
+10/04/2026,14,Fri,W02,Soccer,F,Training (MD-1),251,4.29,,,,4,4,3,5,5,13,follicular
+11/04/2026,14,Sat,W02,Soccer,F,Match,748,4.42,,,,3,5,4,4,4,14,ovulatory
+12/04/2026,14,Sun,W02,Soccer,F,Off,0,4.98,,,,2,5,2,4,5,15,ovulatory
+13/04/2026,15,Mon,W02,Soccer,F,Training,371,4.15,28.4,481,757,3,4,4,5,5,16,luteal
+14/04/2026,15,Tue,W02,Soccer,F,Training,672,4.22,,,,,,,,,17,luteal
+15/04/2026,15,Wed,W02,Soccer,F,Training,615,4.44,,,,5,4,4,4,4,18,luteal
+16/04/2026,15,Thu,W02,Soccer,F,Training,493,3.88,27.5,474,818,2,4,2,4,4,19,luteal
+17/04/2026,15,Fri,W02,Soccer,F,Training (MD-1),256,3.81,,,,4,4,5,4,4,20,luteal
+18/04/2026,15,Sat,W02,Soccer,F,Match,938,3.94,,,,3,4,4,3,5,21,luteal
+19/04/2026,15,Sun,W02,Soccer,F,Off,0,4.54,,,,3,4,3,4,4,22,luteal
+20/04/2026,16,Mon,W02,Soccer,F,Training,417,4.16,28.7,484,835,,,,,,23,luteal
+21/04/2026,16,Tue,W02,Soccer,F,Training,614,3.88,,,,4,3,3,4,4,24,luteal
+22/04/2026,16,Wed,W02,Soccer,F,Training,499,3.08,,,,3,4,3,5,4,25,luteal
+23/04/2026,16,Thu,W02,Soccer,F,Training,412,3.8,29.1,487,822,3,4,4,4,4,26,luteal
+24/04/2026,16,Fri,W02,Soccer,F,Training (MD-1),206,4.11,,,,3,3,3,4,4,27,luteal
+25/04/2026,16,Sat,W02,Soccer,F,Match,451,3.04,,,,5,3,4,3,3,28,luteal
+26/04/2026,16,Sun,W02,Soccer,F,Off,0,3.57,,,,4,4,4,5,4,29,luteal
+05/01/2026,1,Mon,W03,Soccer,F,Training,385,3.82,30.6,500,808,4,4,4,2,4,,hormonal contraception
+06/01/2026,1,Tue,W03,Soccer,F,Training,607,4.09,,,,4,4,4,3,4,,hormonal contraception
+07/01/2026,1,Wed,W03,Soccer,F,Training,461,3.99,,,,3,4,4,3,4,,hormonal contraception
+08/01/2026,1,Thu,W03,Soccer,F,Training,387,3.56,31.0,502,694,3,3,2,4,4,,hormonal contraception
+09/01/2026,1,Fri,W03,Soccer,F,Training (MD-1),197,4.3,,,,3,3,4,3,4,,hormonal contraception
+10/01/2026,1,Sat,W03,Soccer,F,Match,711,3.89,,,,4,3,5,2,3,,hormonal contraception
+11/01/2026,1,Sun,W03,Soccer,F,Off,0,3.97,,,,3,4,3,4,4,,hormonal contraception
+12/01/2026,2,Mon,W03,Soccer,F,Training,335,3.98,32.0,511,716,4,4,5,3,4,,hormonal contraception
+13/01/2026,2,Tue,W03,Soccer,F,Training,553,3.73,,,,4,4,4,3,3,,hormonal contraception
+14/01/2026,2,Wed,W03,Soccer,F,Training,742,4.12,,,,3,3,4,3,4,,hormonal contraception
+15/01/2026,2,Thu,W03,Soccer,F,Training,496,4.29,31.0,503,829,3,3,4,3,3,,hormonal contraception
+16/01/2026,2,Fri,W03,Soccer,F,Training (MD-1),242,3.8,,,,3,2,4,3,4,,hormonal contraception
+17/01/2026,2,Sat,W03,Soccer,F,Match,608,4.24,,,,5,3,4,3,4,,hormonal contraception
+18/01/2026,2,Sun,W03,Soccer,F,Off,0,,,,,4,3,3,3,4,,hormonal contraception
+19/01/2026,3,Mon,W03,Soccer,F,Training,382,4.0,32.4,514,722,4,3,5,4,4,,hormonal contraception
+20/01/2026,3,Tue,W03,Soccer,F,Training,683,4.11,,,,4,3,5,3,4,,hormonal contraception
+21/01/2026,3,Wed,W03,Soccer,F,Training,546,,,,,,,,,,,hormonal contraception
+22/01/2026,3,Thu,W03,Soccer,F,Training,467,4.09,31.1,503,836,4,3,4,2,5,,hormonal contraception
+23/01/2026,3,Fri,W03,Soccer,F,Training (MD-1),249,3.86,,,,3,4,4,3,5,,hormonal contraception
+24/01/2026,3,Sat,W03,Soccer,F,Match,666,3.93,,,,4,4,5,3,4,,hormonal contraception
+25/01/2026,3,Sun,W03,Soccer,F,Off,0,3.98,,,,3,4,4,4,4,,hormonal contraception
+26/01/2026,4,Mon,W03,Soccer,F,Training,338,3.81,33.5,523,706,4,3,5,3,4,,hormonal contraception
+27/01/2026,4,Tue,W03,Soccer,F,Training,550,3.38,,,,4,4,5,3,4,,hormonal contraception
+28/01/2026,4,Wed,W03,Soccer,F,Training,485,3.85,,,,4,4,5,3,4,,hormonal contraception
+29/01/2026,4,Thu,W03,Soccer,F,Training,341,4.22,30.4,498,749,3,5,4,4,4,,hormonal contraception
+30/01/2026,4,Fri,W03,Soccer,F,Training (MD-1),281,4.32,,,,3,3,3,3,5,,hormonal contraception
+31/01/2026,4,Sat,W03,Soccer,F,Match,436,4.08,,,,4,4,5,5,3,,hormonal contraception
+01/02/2026,4,Sun,W03,Soccer,F,Off,0,3.47,,,,2,4,4,3,3,,hormonal contraception
+02/02/2026,5,Mon,W03,Soccer,F,Training,377,3.66,32.1,512,692,4,5,4,3,3,,hormonal contraception
+03/02/2026,5,Tue,W03,Soccer,F,Training,515,3.68,,,,4,2,5,4,5,,hormonal contraception
+04/02/2026,5,Wed,W03,Soccer,F,Training,517,3.79,,,,4,3,3,3,5,,hormonal contraception
+05/02/2026,5,Thu,W03,Soccer,F,Training,338,4.2,28.4,481,860,3,4,5,3,4,,hormonal contraception
+06/02/2026,5,Fri,W03,Soccer,F,Training (MD-1),246,4.45,,,,2,3,4,4,3,,hormonal contraception
+07/02/2026,5,Sat,W03,Soccer,F,Match,692,3.92,,,,3,4,4,3,5,,hormonal contraception
+08/02/2026,5,Sun,W03,Soccer,F,Off,0,3.73,,,,4,4,3,4,3,,hormonal contraception
+09/02/2026,6,Mon,W03,Soccer,F,Training,294,4.07,0.313,505,701,3,4,4,4,3,,hormonal contraception
+10/02/2026,6,Tue,W03,Soccer,F,Training,575,4.55,,,,,,,,,,hormonal contraception
+11/02/2026,6,Wed,W03,Soccer,F,Training,473,4.01,,,,3,4,3,4,4,,hormonal contraception
+12/02/2026,6,Thu,W03,Soccer,F,Training,413,3.72,30.5,499,732,4,3,4,4,5,,hormonal contraception
+13/02/2026,6,Fri,W03,Soccer,F,Training (MD-1),250,3.76,,,,2,3,3,4,5,,hormonal contraception
+14/02/2026,6,Sat,W03,Soccer,F,Match,810,4.02,,,,3,4,5,4,4,,hormonal contraception
+15/02/2026,6,Sun,W03,Soccer,F,Off,0,4.0,,,,3,3,3,4,3,,hormonal contraception
+16/02/2026,7,Mon,W03,Soccer,F,Training,408,4.3,31.9,510,783,3,3,4,3,4,,hormonal contraception
+17/02/2026,7,Tue,W03,Soccer,F,Training,564,4.14,,,,5,3,5,3,4,,hormonal contraception
+18/02/2026,7,Wed,W03,Soccer,F,Training,574,3.86,,,,3,3,5,3,4,,hormonal contraception
+19/02/2026,7,Thu,W03,Soccer,F,Training,429,3.41,29.3,488,714,4,3,4,4,4,,hormonal contraception
+20/02/2026,7,Fri,W03,Soccer,F,Training (MD-1),307,3.8,,,,4,3,4,2,3,,hormonal contraception
+21/02/2026,7,Sat,W03,Soccer,F,Match,746,3.45,,,,4,3,4,3,4,,hormonal contraception
+22/02/2026,7,Sun,W03,Soccer,F,Off,0,4.3,,,,3,3,4,3,4,,hormonal contraception
+23/02/2026,8,Mon,W03,Soccer,F,Training,339,3.68,32.8,517,831,4,4,4,4,4,,hormonal contraception
+24/02/2026,8,Tue,W03,Soccer,F,Training,450,3.94,,,,4,4,4,4,4,,hormonal contraception
+25/02/2026,8,Wed,W03,Soccer,F,Training,473,4.27,,,,4,4,5,3,4,,hormonal contraception
+26/02/2026,8,Thu,W03,Soccer,F,Training,481,4.55,30.2,496,729,3,4,4,3,4,,hormonal contraception
+27/02/2026,8,Fri,W03,Soccer,F,Training (MD-1),256,4.5,,,,4,3,4,3,4,,hormonal contraception
+28/02/2026,8,Sat,W03,Soccer,F,Match,664,4.08,,,,4,3,4,3,4,,hormonal contraception
+01/03/2026,8,Sun,W03,Soccer,F,Off,0,4.1,,,,3,4,4,4,4,,hormonal contraception
+02/03/2026,9,Mon,W03,Soccer,F,Training,366,3.95,32.0,511,736,4,4,4,3,4,,hormonal contraception
+03/03/2026,9,Tue,W03,Soccer,F,Recovery / MD-1,233,3.89,,,,4,4,3,4,5,,hormonal contraception
+04/03/2026,9,Wed,W03,Soccer,F,Match,486,3.99,,,,3,4,4,3,4,,hormonal contraception
+05/03/2026,9,Thu,W03,Soccer,F,Recovery / MD-1,226,3.65,33.8,525,800,4,4,4,3,4,,hormonal contraception
+06/03/2026,9,Fri,W03,Soccer,F,Training (MD-1),274,4.05,,,,4,3,4,2,4,,hormonal contraception
+07/03/2026,9,Sat,W03,Soccer,F,Match,405,4.1,,,,4,3,4,2,5,,hormonal contraception
+08/03/2026,9,Sun,W03,Soccer,F,Off,0,,,,,4,3,5,4,4,,hormonal contraception
+09/03/2026,10,Mon,W03,Soccer,F,Training,394,3.67,32.7,516,687,4,4,4,5,5,,hormonal contraception
+10/03/2026,10,Tue,W03,Soccer,F,Recovery / MD-1,239,,,,,4,3,5,3,4,,hormonal contraception
+11/03/2026,10,Wed,W03,Soccer,F,Match,658,4.24,,,,5,4,5,5,3,,hormonal contraception
+12/03/2026,10,Thu,W03,Soccer,F,Recovery / MD-1,262,3.83,33.2,521,792,3,4,4,3,4,,hormonal contraception
+13/03/2026,10,Fri,W03,Soccer,F,Training (MD-1),283,4.5,,,,3,4,4,3,5,,hormonal contraception
+14/03/2026,10,Sat,W03,Soccer,F,Match,872,4.09,,,,4,4,4,3,4,,hormonal contraception
+15/03/2026,10,Sun,W03,Soccer,F,Off,0,4.06,,,,3,3,5,4,4,,hormonal contraception
+16/03/2026,11,Mon,W03,Soccer,F,Training,370,3.48,31.6,507,760,4,2,4,1,4,,hormonal contraception
+17/03/2026,11,Tue,W03,Soccer,F,Training,540,3.99,,,,3,3,4,2,3,,hormonal contraception
+18/03/2026,11,Wed,W03,Soccer,F,Training,641,3.95,,,,4,2,3,2,3,,hormonal contraception
+19/03/2026,11,Thu,W03,Soccer,F,Training,409,3.95,30.7,501,879,3,2,4,3,3,,hormonal contraception
+20/03/2026,11,Fri,W03,Soccer,F,Training (MD-1),272,3.66,,,,3,2,4,2,3,,hormonal contraception
+21/03/2026,11,Sat,W03,Soccer,F,Match,828,3.69,,,,3,2,4,2,2,,hormonal contraception
+22/03/2026,11,Sun,W03,Soccer,F,Off,0,3.79,,,,3,3,4,1,3,,hormonal contraception
+23/03/2026,12,Mon,W03,Soccer,F,Training,355,3.91,31.7,508,768,4,3,5,2,3,,hormonal contraception
+24/03/2026,12,Tue,W03,Soccer,F,Training,520,3.74,,,,4,2,5,2,3,,hormonal contraception
+25/03/2026,12,Wed,W03,Soccer,F,Training,616,,,,,4,2,3,2,4,,hormonal contraception
+26/03/2026,12,Thu,W03,Soccer,F,Training,472,3.49,32.0,511,748,4,2,3,2,4,,hormonal contraception
+27/03/2026,12,Fri,W03,Soccer,F,Training (MD-1),325,3.23,,,,3,4,3,2,3,,hormonal contraception
+28/03/2026,12,Sat,W03,Soccer,F,Match,410,4.14,,,,3,3,4,2,3,,hormonal contraception
+29/03/2026,12,Sun,W03,Soccer,F,Off,0,3.71,,,,,,,,,,hormonal contraception
+30/03/2026,13,Mon,W03,Soccer,F,Training,404,4.37,33.6,523,736,4,3,5,2,3,,hormonal contraception
+31/03/2026,13,Tue,W03,Soccer,F,Training,579,4.49,,,,4,4,3,3,3,,hormonal contraception
+01/04/2026,13,Wed,W03,Soccer,F,Training,600,4.12,,,,4,2,4,4,5,,hormonal contraception
+02/04/2026,13,Thu,W03,Soccer,F,Training,364,3.72,30.6,500,849,4,3,4,3,5,,hormonal contraception
+03/04/2026,13,Fri,W03,Soccer,F,Training (MD-1),296,3.94,,,,4,3,3,4,3,,hormonal contraception
+04/04/2026,13,Sat,W03,Soccer,F,Match,892,3.76,,,,3,3,5,4,3,,hormonal contraception
+05/04/2026,13,Sun,W03,Soccer,F,Off,0,4.03,,,,2,4,4,3,3,,hormonal contraception
+06/04/2026,14,Mon,W03,Soccer,F,Training,370,4.04,33.2,520,769,4,4,4,3,3,,hormonal contraception
+07/04/2026,14,Tue,W03,Soccer,F,Training,568,3.67,,,,3,3,4,4,5,,hormonal contraception
+08/04/2026,14,Wed,W03,Soccer,F,Training,466,3.69,,,,4,3,5,4,3,,hormonal contraception
+09/04/2026,14,Thu,W03,Soccer,F,Training,422,4.13,31.1,503,780,3,3,4,4,4,,hormonal contraception
+10/04/2026,14,Fri,W03,Soccer,F,Training (MD-1),238,4.25,,,,3,4,4,4,4,,hormonal contraception
+11/04/2026,14,Sat,W03,Soccer,F,Match,740,4.17,,,,4,3,5,4,3,,hormonal contraception
+12/04/2026,14,Sun,W03,Soccer,F,Off,0,4.27,,,,3,3,4,4,5,,hormonal contraception
+13/04/2026,15,Mon,W03,Soccer,F,Training,358,4.67,33.5,522,761,5,3,4,3,4,,hormonal contraception
+14/04/2026,15,Tue,W03,Soccer,F,Training,543,,,,,4,4,4,4,4,,hormonal contraception
+15/04/2026,15,Wed,W03,Soccer,F,Training,684,4.25,,,,4,3,4,4,4,,hormonal contraception
+16/04/2026,15,Thu,W03,Soccer,F,Training,396,3.83,33.0,519,754,3,3,4,4,4,,hormonal contraception
+17/04/2026,15,Fri,W03,Soccer,F,Training (MD-1),243,4.1,,,,3,3,4,3,4,,hormonal contraception
+18/04/2026,15,Sat,W03,Soccer,F,Match,480,3.74,,,,,,,,,,hormonal contraception
+19/04/2026,15,Sun,W03,Soccer,F,Off,0,3.83,,,,4,3,4,3,4,,hormonal contraception
+20/04/2026,16,Mon,W03,Soccer,F,Training,337,,32.9,518,738,3,4,4,3,5,,hormonal contraception
+21/04/2026,16,Tue,W03,Soccer,F,Training,626,3.85,,,,,,,,,,hormonal contraception
+22/04/2026,16,Wed,W03,Soccer,F,Training,489,3.89,,,,4,4,4,2,2,,hormonal contraception
+23/04/2026,16,Thu,W03,Soccer,F,Training,361,3.89,32.7,517,757,4,3,4,4,4,,hormonal contraception
+24/04/2026,16,Fri,W03,Soccer,F,Training (MD-1),256,3.55,,,,4,4,4,2,4,,hormonal contraception
+25/04/2026,16,Sat,W03,Soccer,F,Match,897,4.03,,,,4,3,4,5,4,,hormonal contraception
+26/04/2026,16,Sun,W03,Soccer,F,Off,0,4.13,,,,4,3,3,4,4,,hormonal contraception
+05/01/2026,1,Mon,W04,Soccer,F,Training,373,3.96,29.2,488,846,3,4,4,4,4,20,luteal
+06/01/2026,1,Tue,W04,Soccer,F,Training,502,3.49,,,,4,3,5,5,4,21,luteal
+07/01/2026,1,Wed,W04,Soccer,F,Training,759,3.63,,,,3,3,3,4,3,22,luteal
+08/01/2026,1,Thu,W04,Soccer,F,Training,525,3.89,27.6,474,810,4,5,3,4,4,23,luteal
+09/01/2026,1,Fri,W04,Soccer,F,Training (MD-1),275,4.66,,,,3,4,4,3,4,24,luteal
+10/01/2026,1,Sat,W04,Soccer,F,Match,882,4.02,,,,4,3,3,4,3,25,luteal
+11/01/2026,1,Sun,W04,Soccer,F,Off,0,4.01,,,,4,4,4,3,4,26,luteal
+12/01/2026,2,Mon,W04,Soccer,F,Training,400,4.24,28.2,479,772,4,3,3,4,4,27,luteal
+13/01/2026,2,Tue,W04,Soccer,F,Training,502,3.91,,,,4,4,3,3,4,1,menstrual
+14/01/2026,2,Wed,W04,Soccer,F,Training,579,3.66,,,,3,3,4,3,3,2,menstrual
+15/01/2026,2,Thu,W04,Soccer,F,Training,467,4.34,28.0,478,840,2,5,4,3,4,3,menstrual
+16/01/2026,2,Fri,W04,Soccer,F,Training (MD-1),237,4.12,,,,4,3,4,3,4,4,menstrual
+17/01/2026,2,Sat,W04,Soccer,F,Match,793,4.35,,,,4,4,5,4,4,5,menstrual
+18/01/2026,2,Sun,W04,Soccer,F,Off,0,4.07,,,,4,4,4,3,4,6,follicular
+19/01/2026,3,Mon,W04,Soccer,F,Training,375,3.94,29.4,490,722,3,4,5,4,3,7,follicular
+20/01/2026,3,Tue,W04,Soccer,F,Training,540,4.12,,,,3,4,3,4,4,8,follicular
+21/01/2026,3,Wed,W04,Soccer,F,Training,604,4.07,,,,3,3,3,4,4,9,follicular
+22/01/2026,3,Thu,W04,Soccer,F,Training,438,4.29,29.0,486,769,3,5,4,4,3,10,follicular
+23/01/2026,3,Fri,W04,Soccer,F,Training (MD-1),285,4.13,,,,3,3,4,4,4,11,follicular
+24/01/2026,3,Sat,W04,Soccer,F,Match,745,4.17,,,,,,,,,12,follicular
+25/01/2026,3,Sun,W04,Soccer,F,Off,0,4.43,,,,3,4,4,4,4,13,follicular
+26/01/2026,4,Mon,W04,Soccer,F,Training,367,4.42,28.2,480,780,4,4,4,4,4,14,ovulatory
+27/01/2026,4,Tue,W04,Soccer,F,Training,572,4.38,,,,3,4,4,4,3,15,ovulatory
+28/01/2026,4,Wed,W04,Soccer,F,Training,545,4.09,,,,4,3,3,3,4,16,luteal
+29/01/2026,4,Thu,W04,Soccer,F,Training,405,4.4,30.0,495,886,3,3,5,3,4,17,luteal
+30/01/2026,4,Fri,W04,Soccer,F,Training (MD-1),263,,,,,3,4,4,4,4,18,luteal
+31/01/2026,4,Sat,W04,Soccer,F,Match,885,4.17,,,,4,3,4,4,3,19,luteal
+01/02/2026,4,Sun,W04,Soccer,F,Off,0,3.92,,,,3,3,3,4,4,20,luteal
+02/02/2026,5,Mon,W04,Soccer,F,Training,376,3.97,26.6,466,818,4,4,3,3,3,21,luteal
+03/02/2026,5,Tue,W04,Soccer,F,Training,448,3.93,,,,4,4,5,3,4,22,luteal
+04/02/2026,5,Wed,W04,Soccer,F,Training,498,4.44,,,,4,4,4,3,3,23,luteal
+05/02/2026,5,Thu,W04,Soccer,F,Training,408,4.15,29.4,490,777,4,4,3,3,4,24,luteal
+06/02/2026,5,Fri,W04,Soccer,F,Training (MD-1),260,3.91,,,,4,4,4,3,4,25,luteal
+07/02/2026,5,Sat,W04,Soccer,F,Match,951,3.92,,,,4,3,4,3,3,1,menstrual
+08/02/2026,5,Sun,W04,Soccer,F,Off,0,3.99,,,,4,4,3,4,3,2,menstrual
+09/02/2026,6,Mon,W04,Soccer,F,Training,326,3.93,30.3,497,735,4,4,3,3,2,3,menstrual
+10/02/2026,6,Tue,W04,Soccer,F,Training,530,4.64,,,,4,4,3,4,4,4,menstrual
+11/02/2026,6,Wed,W04,Soccer,F,Training,638,,,,,3,4,5,3,4,5,menstrual
+12/02/2026,6,Thu,W04,Soccer,F,Training,386,3.95,28.3,480,866,3,4,3,3,5,6,follicular
+13/02/2026,6,Fri,W04,Soccer,F,Training (MD-1),269,4.07,,,,3,4,4,4,3,7,follicular
+14/02/2026,6,Sat,W04,Soccer,F,Match,824,4.86,,,,4,4,4,4,4,8,follicular
+15/02/2026,6,Sun,W04,Soccer,F,Off,0,4.39,,,,4,3,4,3,3,9,follicular
+16/02/2026,7,Mon,W04,Soccer,F,Training,419,3.96,30.7,500,764,4,4,4,4,4,10,follicular
+17/02/2026,7,Tue,W04,Soccer,F,Training,634,4.3,,,,,,,,,11,follicular
+18/02/2026,7,Wed,W04,Soccer,F,Training,538,4.17,,,,4,3,4,3,4,12,follicular
+19/02/2026,7,Thu,W04,Soccer,F,Training,440,4.63,28.5,482,771,3,3,4,4,4,13,follicular
+20/02/2026,7,Fri,W04,Soccer,F,Training (MD-1),250,4.16,,,,4,3,4,3,5,14,ovulatory
+21/02/2026,7,Sat,W04,Soccer,F,Match,748,4.13,,,,4,4,5,4,4,15,ovulatory
+22/02/2026,7,Sun,W04,Soccer,F,Off,0,3.92,,,,4,4,4,4,4,16,luteal
+23/02/2026,8,Mon,W04,Soccer,F,Training,316,3.98,28.7,484,793,4,3,4,4,4,17,luteal
+24/02/2026,8,Tue,W04,Soccer,F,Training,521,3.54,,,,3,4,4,3,3,18,luteal
+25/02/2026,8,Wed,W04,Soccer,F,Training,547,3.42,,,,4,4,4,4,5,19,luteal
+26/02/2026,8,Thu,W04,Soccer,F,Training,501,3.7,29.0,486,792,3,4,4,4,3,20,luteal
+27/02/2026,8,Fri,W04,Soccer,F,Training (MD-1),283,4.06,,,,3,3,4,4,4,21,luteal
+28/02/2026,8,Sat,W04,Soccer,F,Match,779,4.08,,,,4,4,4,4,4,22,luteal
+01/03/2026,8,Sun,W04,Soccer,F,Off,0,3.12,,,,3,3,4,4,3,23,luteal
+02/03/2026,9,Mon,W04,Soccer,F,Training,302,3.4,30.6,499,785,3,3,5,3,4,24,luteal
+03/03/2026,9,Tue,W04,Soccer,F,Recovery / MD-1,278,4.19,,,,5,4,3,3,4,25,luteal
+04/03/2026,9,Wed,W04,Soccer,F,Match,908,4.31,,,,4,3,4,4,3,26,luteal
+05/03/2026,9,Thu,W04,Soccer,F,Recovery / MD-1,226,,29.1,487,874,4,3,4,4,4,27,luteal
+06/03/2026,9,Fri,W04,Soccer,F,Training (MD-1),257,4.0,,,,2,5,4,3,4,28,luteal
+07/03/2026,9,Sat,W04,Soccer,F,Match,842,4.22,,,,3,3,3,3,3,29,luteal
+08/03/2026,9,Sun,W04,Soccer,F,Off,0,3.79,,,,3,4,2,3,3,1,menstrual
+09/03/2026,10,Mon,W04,Soccer,F,Training,312,4.05,29.2,488,869,3,5,4,3,4,2,menstrual
+10/03/2026,10,Tue,W04,Soccer,F,Recovery / MD-1,221,4.32,,,,4,3,2,4,4,3,menstrual
+11/03/2026,10,Wed,W04,Soccer,F,Match,854,3.73,,,,3,4,3,4,4,4,menstrual
+12/03/2026,10,Thu,W04,Soccer,F,Recovery / MD-1,218,3.54,28.1,479,916,,,,,,5,menstrual
+13/03/2026,10,Fri,W04,Soccer,F,Training (MD-1),282,3.73,,,,3,4,4,4,4,6,follicular
+14/03/2026,10,Sat,W04,Soccer,F,Match,832,4.08,,,,3,4,3,3,4,7,follicular
+15/03/2026,10,Sun,W04,Soccer,F,Off,0,3.42,,,,2,4,3,4,3,8,follicular
+16/03/2026,11,Mon,W04,Soccer,F,Training,405,4.06,31.3,505,866,4,4,3,4,4,9,follicular
+17/03/2026,11,Tue,W04,Soccer,F,Training,633,4.02,,,,3,4,3,4,4,10,follicular
+18/03/2026,11,Wed,W04,Soccer,F,Training,590,4.58,,,,4,3,4,4,4,11,follicular
+19/03/2026,11,Thu,W04,Soccer,F,Training,412,4.35,30.0,494,823,2,3,5,2,5,12,follicular
+20/03/2026,11,Fri,W04,Soccer,F,Training (MD-1),322,3.98,,,,2,4,4,4,4,13,follicular
+21/03/2026,11,Sat,W04,Soccer,F,Match,815,3.75,,,,3,4,4,3,4,14,ovulatory
+22/03/2026,11,Sun,W04,Soccer,F,Off,0,4.15,,,,3,3,4,3,4,15,ovulatory
+23/03/2026,12,Mon,W04,Soccer,F,Training,431,4.18,29.1,488,748,4,4,4,4,4,16,luteal
+24/03/2026,12,Tue,W04,Soccer,F,Training,547,3.71,,,,4,5,4,4,4,17,luteal
+25/03/2026,12,Wed,W04,Soccer,F,Training,538,3.47,,,,5,4,4,3,3,18,luteal
+26/03/2026,12,Thu,W04,Soccer,F,Training,418,4.13,30.2,496,775,3,3,3,4,4,19,luteal
+27/03/2026,12,Fri,W04,Soccer,F,Training (MD-1),247,3.82,,,,5,3,4,4,5,20,luteal
+28/03/2026,12,Sat,W04,Soccer,F,Match,871,4.25,,,,4,4,4,4,3,21,luteal
+29/03/2026,12,Sun,W04,Soccer,F,Off,0,3.78,,,,,,,,,22,luteal
+30/03/2026,13,Mon,W04,Soccer,F,Training,406,3.84,29.8,493,873,5,5,4,4,4,23,luteal
+31/03/2026,13,Tue,W04,Soccer,F,Training,514,,,,,5,4,4,3,4,24,luteal
+01/04/2026,13,Wed,W04,Soccer,F,Training,598,3.74,,,,4,4,4,3,5,25,luteal
+02/04/2026,13,Thu,W04,Soccer,F,Training,351,3.59,28.0,478,818,3,3,4,3,4,26,luteal
+03/04/2026,13,Fri,W04,Soccer,F,Training (MD-1),262,3.35,,,,3,4,4,3,4,27,luteal
+04/04/2026,13,Sat,W04,Soccer,F,Match,821,3.68,,,,3,3,4,3,3,28,luteal
+05/04/2026,13,Sun,W04,Soccer,F,Off,0,3.95,,,,4,4,3,3,4,29,luteal
+06/04/2026,14,Mon,W04,Soccer,F,Training,344,4.21,28.7,483,818,4,4,4,4,4,1,menstrual
+07/04/2026,14,Tue,W04,Soccer,F,Training,563,4.41,,,,3,4,4,4,3,2,menstrual
+08/04/2026,14,Wed,W04,Soccer,F,Training,623,4.33,,,,4,4,4,3,4,3,menstrual
+09/04/2026,14,Thu,W04,Soccer,F,Training,459,4.12,27.8,476,765,4,4,5,4,4,4,menstrual
+10/04/2026,14,Fri,W04,Soccer,F,Training (MD-1),255,4.8,,,,3,4,4,3,4,5,menstrual
+11/04/2026,14,Sat,W04,Soccer,F,Match,811,4.42,,,,4,4,5,4,3,6,follicular
+12/04/2026,14,Sun,W04,Soccer,F,Off,0,3.73,,,,3,4,4,3,4,7,follicular
+13/04/2026,15,Mon,W04,Soccer,F,Training,407,3.78,30.0,494,857,3,4,4,4,4,8,follicular
+14/04/2026,15,Tue,W04,Soccer,F,Training,603,4.08,,,,4,4,4,4,3,9,follicular
+15/04/2026,15,Wed,W04,Soccer,F,Training,648,4.01,,,,4,3,4,4,4,10,follicular
+16/04/2026,15,Thu,W04,Soccer,F,Training,467,4.34,28.5,482,839,3,4,3,4,5,11,follicular
+17/04/2026,15,Fri,W04,Soccer,F,Training (MD-1),224,4.42,,,,3,3,4,3,4,12,follicular
+18/04/2026,15,Sat,W04,Soccer,F,Match,812,,,,,3,4,5,3,4,13,follicular
+19/04/2026,15,Sun,W04,Soccer,F,Off,0,3.52,,,,4,3,3,3,3,14,ovulatory
+20/04/2026,16,Mon,W04,Soccer,F,Training,378,3.81,28.4,481,779,4,4,4,4,4,15,ovulatory
+21/04/2026,16,Tue,W04,Soccer,F,Training,593,4.27,,,,4,4,5,4,3,16,luteal
+22/04/2026,16,Wed,W04,Soccer,F,Training,506,3.95,,,,4,3,3,4,4,17,luteal
+23/04/2026,16,Thu,W04,Soccer,F,Training,446,4.18,27.7,476,839,3,5,4,3,4,18,luteal
+24/04/2026,16,Fri,W04,Soccer,F,Training (MD-1),278,3.72,,,,3,3,3,3,4,19,luteal
+25/04/2026,16,Sat,W04,Soccer,F,Match,869,4.19,,,,4,4,3,4,4,20,luteal
+26/04/2026,16,Sun,W04,Soccer,F,Off,0,3.88,,,,5,3,3,3,4,21,luteal
+05/01/2026,1,Mon,R01,Distance running,M,Easy run,334,4.61,37.9,556,803,4,3,3,3,4,,
+06/01/2026,1,Tue,R01,Distance running,M,Intervals,779,5.11,,,,3,4,2,3,3,,
+07/01/2026,1,Wed,R01,Distance running,M,Easy run,328,4.99,,,,3,3,3,3,4,,
+08/01/2026,1,Thu,R01,Distance running,M,Tempo,714,4.97,35.2,536,801,3,4,3,5,4,,
+09/01/2026,1,Fri,R01,Distance running,M,Easy / off,186,4.86,,,,,,,,,,
+10/01/2026,1,Sat,R01,Distance running,M,Easy run,307,4.45,,,,3,4,3,4,4,,
+11/01/2026,1,Sun,R01,Distance running,M,Long run,659,,,,,5,3,3,3,3,,
+12/01/2026,2,Mon,R01,Distance running,M,Easy run,354,4.07,35.0,535,897,4,4,3,4,4,,
+13/01/2026,2,Tue,R01,Distance running,M,Intervals,789,4.33,,,,4,3,3,5,4,,
+14/01/2026,2,Wed,R01,Distance running,M,Easy run,395,4.72,,,,3,2,3,4,3,,
+15/01/2026,2,Thu,R01,Distance running,M,Tempo,769,4.82,36.1,542,798,3,3,3,4,4,,
+16/01/2026,2,Fri,R01,Distance running,M,Easy / off,183,4.58,,,,3,3,2,4,4,,
+17/01/2026,2,Sat,R01,Distance running,M,Easy run,405,4.8,,,,4,3,3,4,4,,
+18/01/2026,2,Sun,R01,Distance running,M,Long run,701,4.41,,,,4,3,3,3,4,,
+19/01/2026,3,Mon,R01,Distance running,M,Easy run,387,4.35,36.7,547,897,3,3,3,5,4,,
+20/01/2026,3,Tue,R01,Distance running,M,Intervals,808,,,,,4,3,3,3,3,,
+21/01/2026,3,Wed,R01,Distance running,M,Easy run,358,4.81,,,,3,3,2,4,4,,
+22/01/2026,3,Thu,R01,Distance running,M,Tempo,665,4.91,36.0,541,753,5,4,2,2,4,,
+23/01/2026,3,Fri,R01,Distance running,M,Easy / off,154,4.84,,,,,,,,,,
+24/01/2026,3,Sat,R01,Distance running,M,Easy run,362,4.09,,,,4,3,4,4,3,,
+25/01/2026,3,Sun,R01,Distance running,M,Long run,693,4.6,,,,4,4,3,4,3,,
+26/01/2026,4,Mon,R01,Distance running,M,Easy run,323,4.15,34.4,530,897,3,4,3,3,4,,
+27/01/2026,4,Tue,R01,Distance running,M,Intervals,655,4.28,,,,,,,,,,
+28/01/2026,4,Wed,R01,Distance running,M,Easy run,394,4.02,,,,3,3,3,4,3,,
+29/01/2026,4,Thu,R01,Distance running,M,Tempo,749,4.52,38.9,563,852,4,4,3,4,4,,
+30/01/2026,4,Fri,R01,Distance running,M,Easy / off,182,4.41,,,,4,3,3,4,5,,
+31/01/2026,4,Sat,R01,Distance running,M,Easy run,343,4.35,,,,3,4,3,4,4,,
+01/02/2026,4,Sun,R01,Distance running,M,Long run,524,4.95,,,,4,4,4,3,3,,
+02/02/2026,5,Mon,R01,Distance running,M,Easy run,386,4.74,35.8,540,905,4,3,2,3,4,,
+03/02/2026,5,Tue,R01,Distance running,M,Intervals,675,4.18,,,,4,3,3,4,3,,
+04/02/2026,5,Wed,R01,Distance running,M,Easy run,373,4.24,,,,4,3,2,4,3,,
+05/02/2026,5,Thu,R01,Distance running,M,Tempo,597,4.63,36.6,546,824,3,4,4,3,3,,
+06/02/2026,5,Fri,R01,Distance running,M,Easy / off,183,,,,,3,4,3,4,3,,
+07/02/2026,5,Sat,R01,Distance running,M,Easy run,379,4.97,,,,4,3,3,3,4,,
+08/02/2026,5,Sun,R01,Distance running,M,Long run,757,4.22,,,,4,3,3,4,2,,
+09/02/2026,6,Mon,R01,Distance running,M,Easy run,303,4.85,35.4,538,900,3,4,3,4,3,,
+10/02/2026,6,Tue,R01,Distance running,M,Intervals,711,4.24,,,,,,,,,,
+11/02/2026,6,Wed,R01,Distance running,M,Easy run,371,4.61,,,,,,,,,,
+12/02/2026,6,Thu,R01,Distance running,M,Tempo,630,4.3,37.2,551,888,4,3,3,4,2,,
+13/02/2026,6,Fri,R01,Distance running,M,Easy / off,188,4.12,,,,4,3,4,2,4,,
+14/02/2026,6,Sat,R01,Distance running,M,Easy run,368,4.91,,,,4,4,3,4,4,,
+15/02/2026,6,Sun,R01,Distance running,M,Long run,768,4.78,,,,4,3,3,3,3,,
+16/02/2026,7,Mon,R01,Distance running,M,Easy run,394,4.52,35.9,541,841,2,3,3,3,4,,
+17/02/2026,7,Tue,R01,Distance running,M,Intervals,700,,,,,3,3,3,3,3,,
+18/02/2026,7,Wed,R01,Distance running,M,Easy run,412,4.6,,,,3,4,4,4,3,,
+19/02/2026,7,Thu,R01,Distance running,M,Tempo,764,4.84,35.3,536,749,3,3,4,4,3,,
+20/02/2026,7,Fri,R01,Distance running,M,Easy / off,181,4.66,,,,3,3,1,4,4,,
+21/02/2026,7,Sat,R01,Distance running,M,Easy run,333,4.72,,,,3,3,3,4,4,,
+22/02/2026,7,Sun,R01,Distance running,M,Long run,739,4.4,,,,4,3,3,4,4,,
+23/02/2026,8,Mon,R01,Distance running,M,Easy run,462,4.75,34.3,529,922,3,4,2,4,4,,
+24/02/2026,8,Tue,R01,Distance running,M,Intervals,1137,,,,,3,3,3,3,4,,
+25/02/2026,8,Wed,R01,Distance running,M,Easy run,527,5.26,,,,3,3,1,3,3,,
+26/02/2026,8,Thu,R01,Distance running,M,Tempo,1095,4.44,33.6,523,930,2,4,2,3,3,,
+27/02/2026,8,Fri,R01,Distance running,M,Easy / off,225,4.32,,,,3,3,2,4,3,,
+28/02/2026,8,Sat,R01,Distance running,M,Easy run,488,4.48,,,,3,4,2,5,3,,
+01/03/2026,8,Sun,R01,Distance running,M,Long run,1018,4.52,,,,3,3,2,4,3,,
+02/03/2026,9,Mon,R01,Distance running,M,Easy run,459,4.76,35.1,535,846,3,4,2,4,3,,
+03/03/2026,9,Tue,R01,Distance running,M,Intervals,991,4.9,,,,2,2,2,3,3,,
+04/03/2026,9,Wed,R01,Distance running,M,Easy run,549,4.59,,,,1,3,1,3,4,,
+05/03/2026,9,Thu,R01,Distance running,M,Tempo,1005,4.81,32.8,517,1036,3,3,3,4,3,,
+06/03/2026,9,Fri,R01,Distance running,M,Easy / off,252,4.84,,,,2,4,2,4,3,,
+07/03/2026,9,Sat,R01,Distance running,M,Easy run,428,4.76,,,,3,4,2,3,4,,
+08/03/2026,9,Sun,R01,Distance running,M,Long run,931,4.84,,,,2,2,2,3,2,,
+09/03/2026,10,Mon,R01,Distance running,M,Easy run,408,4.93,34.9,534,946,3,3,1,3,3,,
+10/03/2026,10,Tue,R01,Distance running,M,Intervals,908,5.03,,,,2,3,1,4,3,,
+11/03/2026,10,Wed,R01,Distance running,M,Easy run,552,4.82,,,,1,2,1,3,2,,
+12/03/2026,10,Thu,R01,Distance running,M,Tempo,954,4.65,33.9,526,855,1,4,2,3,3,,
+13/03/2026,10,Fri,R01,Distance running,M,Easy / off,227,4.63,,,,2,2,1,4,3,,
+14/03/2026,10,Sat,R01,Distance running,M,Easy run,513,5.05,,,,2,3,2,3,3,,
+15/03/2026,10,Sun,R01,Distance running,M,Long run,963,4.76,,,,2,3,2,3,2,,
+16/03/2026,11,Mon,R01,Distance running,M,Easy run,350,4.38,36.2,543,877,4,4,2,4,4,,
+17/03/2026,11,Tue,R01,Distance running,M,Intervals,791,4.5,,,,3,3,3,4,5,,
+18/03/2026,11,Wed,R01,Distance running,M,Easy run,403,4.78,,,,3,3,2,4,3,,
+19/03/2026,11,Thu,R01,Distance running,M,Tempo,686,4.66,34.1,527,878,3,3,3,4,3,,
+20/03/2026,11,Fri,R01,Distance running,M,Easy / off,182,4.43,,,,4,2,2,4,3,,
+21/03/2026,11,Sat,R01,Distance running,M,Easy run,416,4.67,,,,4,3,3,4,4,,
+22/03/2026,11,Sun,R01,Distance running,M,Long run,532,4.95,,,,3,3,3,3,3,,
+23/03/2026,12,Mon,R01,Distance running,M,Easy run,342,5.1,35.1,535,835,3,4,3,4,4,,
+24/03/2026,12,Tue,R01,Distance running,M,Intervals,714,4.56,,,,4,4,3,4,3,,
+25/03/2026,12,Wed,R01,Distance running,M,Easy run,409,4.55,,,,,,,,,,
+26/03/2026,12,Thu,R01,Distance running,M,Tempo,682,4.77,34.6,531,882,5,4,2,4,4,,
+27/03/2026,12,Fri,R01,Distance running,M,Easy / off,194,4.49,,,,,,,,,,
+28/03/2026,12,Sat,R01,Distance running,M,Easy run,359,4.59,,,,4,3,3,4,3,,
+29/03/2026,12,Sun,R01,Distance running,M,Long run,725,4.71,,,,4,2,3,4,4,,
+30/03/2026,13,Mon,R01,Distance running,M,Easy run,346,4.18,35.5,538,908,3,4,3,4,4,,
+31/03/2026,13,Tue,R01,Distance running,M,Intervals,782,4.2,,,,4,4,4,5,4,,
+01/04/2026,13,Wed,R01,Distance running,M,Easy run,380,4.95,,,,4,3,2,4,3,,
+02/04/2026,13,Thu,R01,Distance running,M,Tempo,704,4.69,35.8,541,800,3,3,4,4,3,,
+03/04/2026,13,Fri,R01,Distance running,M,Easy / off,166,4.62,,,,3,3,3,4,3,,
+04/04/2026,13,Sat,R01,Distance running,M,Easy run,344,4.87,,,,3,3,3,3,4,,
+05/04/2026,13,Sun,R01,Distance running,M,Long run,804,5.19,,,,4,4,4,4,4,,
+06/04/2026,14,Mon,R01,Distance running,M,Easy run,373,,35.6,539,826,4,3,3,4,4,,
+07/04/2026,14,Tue,R01,Distance running,M,Intervals,778,4.93,,,,3,3,3,3,3,,
+08/04/2026,14,Wed,R01,Distance running,M,Easy run,439,4.83,,,,3,3,3,4,4,,
+09/04/2026,14,Thu,R01,Distance running,M,Tempo,812,4.52,36.9,548,851,3,3,3,5,4,,
+10/04/2026,14,Fri,R01,Distance running,M,Easy / off,173,4.39,,,,3,3,2,4,4,,
+11/04/2026,14,Sat,R01,Distance running,M,Easy run,310,4.3,,,,4,4,3,4,5,,
+12/04/2026,14,Sun,R01,Distance running,M,Long run,718,4.42,,,,4,4,3,3,3,,
+13/04/2026,15,Mon,R01,Distance running,M,Easy run,278,4.52,33.7,524,870,4,4,4,4,4,,
+14/04/2026,15,Tue,R01,Distance running,M,Intervals,620,4.72,,,,4,4,4,3,4,,
+15/04/2026,15,Wed,R01,Distance running,M,Easy run,303,4.07,,,,4,3,2,4,5,,
+16/04/2026,15,Thu,R01,Distance running,M,Tempo,470,4.54,36.7,547,794,3,4,4,4,3,,
+17/04/2026,15,Fri,R01,Distance running,M,Easy / off,132,4.5,,,,4,3,3,3,4,,
+18/04/2026,15,Sat,R01,Distance running,M,Easy run,268,4.56,,,,4,4,4,4,4,,
+19/04/2026,15,Sun,R01,Distance running,M,Long run,523,5.06,,,,5,4,4,4,4,,
+20/04/2026,16,Mon,R01,Distance running,M,Easy run,177,5.05,37.3,551,732,4,3,4,4,3,,
+21/04/2026,16,Tue,R01,Distance running,M,Intervals,427,5.04,,,,4,3,4,4,4,,
+22/04/2026,16,Wed,R01,Distance running,M,Easy run,248,4.78,,,,4,4,4,4,3,,
+23/04/2026,16,Thu,R01,Distance running,M,Tempo,309,5.15,35.9,541,864,4,4,3,3,3,,
+24/04/2026,16,Fri,R01,Distance running,M,Easy / off,96,5.15,,,,4,4,4,3,3,,
+25/04/2026,16,Sat,R01,Distance running,M,Easy run,208,4.56,,,,4,4,3,3,3,,
+26/04/2026,16,Sun,R01,Distance running,M,Race 10 km,729,4.52,,,,4,3,5,4,3,,
+05/01/2026,1,Mon,R02,Distance running,F,Easy run,380,,28.1,479,946,3,4,4,4,3,23,luteal
+06/01/2026,1,Tue,R02,Distance running,F,Intervals,654,4.8,,,,4,4,4,3,5,24,luteal
+07/01/2026,1,Wed,R02,Distance running,F,Easy run,378,4.75,,,,4,4,3,4,4,25,luteal
+08/01/2026,1,Thu,R02,Distance running,F,Tempo,834,4.41,28.2,480,850,3,3,4,4,5,26,luteal
+09/01/2026,1,Fri,R02,Distance running,F,Easy / off,185,4.4,,,,3,3,4,4,4,27,luteal
+10/01/2026,1,Sat,R02,Distance running,F,Easy run,322,4.75,,,,4,4,3,4,4,1,menstrual
+11/01/2026,1,Sun,R02,Distance running,F,Long run,639,4.41,,,,4,4,4,3,5,2,menstrual
+12/01/2026,2,Mon,R02,Distance running,F,Easy run,353,4.65,26.6,465,908,4,3,4,5,4,3,menstrual
+13/01/2026,2,Tue,R02,Distance running,F,Intervals,695,4.03,,,,4,4,4,4,5,4,menstrual
+14/01/2026,2,Wed,R02,Distance running,F,Easy run,347,4.76,,,,3,3,3,3,4,5,menstrual
+15/01/2026,2,Thu,R02,Distance running,F,Tempo,661,4.52,27.4,472,915,4,3,5,3,4,6,follicular
+16/01/2026,2,Fri,R02,Distance running,F,Easy / off,174,4.73,,,,4,3,4,4,4,7,follicular
+17/01/2026,2,Sat,R02,Distance running,F,Easy run,383,4.46,,,,4,3,4,4,4,8,follicular
+18/01/2026,2,Sun,R02,Distance running,F,Long run,786,4.3,,,,4,4,4,4,4,9,follicular
+19/01/2026,3,Mon,R02,Distance running,F,Easy run,354,4.27,26.7,466,744,4,4,3,4,5,10,follicular
+20/01/2026,3,Tue,R02,Distance running,F,Intervals,785,3.82,,,,4,4,3,4,4,11,follicular
+21/01/2026,3,Wed,R02,Distance running,F,Easy run,403,4.87,,,,3,3,4,3,5,12,follicular
+22/01/2026,3,Thu,R02,Distance running,F,Tempo,683,3.95,27.5,474,821,4,3,3,4,5,13,follicular
+23/01/2026,3,Fri,R02,Distance running,F,Easy / off,204,4.34,,,,4,4,4,4,4,14,ovulatory
+24/01/2026,3,Sat,R02,Distance running,F,Easy run,335,,,,,3,4,3,5,5,15,ovulatory
+25/01/2026,3,Sun,R02,Distance running,F,Long run,804,4.34,,,,4,3,4,3,4,16,luteal
+26/01/2026,4,Mon,R02,Distance running,F,Easy run,395,4.4,26.7,467,954,3,5,3,3,4,17,luteal
+27/01/2026,4,Tue,R02,Distance running,F,Intervals,757,4.35,,,,3,4,4,3,5,18,luteal
+28/01/2026,4,Wed,R02,Distance running,F,Easy run,463,4.26,,,,4,4,4,4,4,19,luteal
+29/01/2026,4,Thu,R02,Distance running,F,Tempo,679,5.26,27.3,472,936,4,5,3,4,4,20,luteal
+30/01/2026,4,Fri,R02,Distance running,F,Easy / off,176,5.1,,,,3,3,4,5,4,21,luteal
+31/01/2026,4,Sat,R02,Distance running,F,Easy run,356,4.58,,,,3,3,4,4,4,22,luteal
+01/02/2026,4,Sun,R02,Distance running,F,Long run,651,4.13,,,,4,4,4,3,5,23,luteal
+02/02/2026,5,Mon,R02,Distance running,F,Easy run,311,4.18,25.5,456,907,5,3,4,3,4,24,luteal
+03/02/2026,5,Tue,R02,Distance running,F,Intervals,729,4.66,,,,4,3,4,3,4,25,luteal
+04/02/2026,5,Wed,R02,Distance running,F,Easy run,361,4.64,,,,3,4,4,4,4,26,luteal
+05/02/2026,5,Thu,R02,Distance running,F,Tempo,621,4.26,27.1,470,876,5,4,4,4,4,27,luteal
+06/02/2026,5,Fri,R02,Distance running,F,Easy / off,134,3.76,,,,4,3,3,3,4,1,menstrual
+07/02/2026,5,Sat,R02,Distance running,F,Easy run,343,4.64,,,,4,4,3,4,4,2,menstrual
+08/02/2026,5,Sun,R02,Distance running,F,Long run,648,4.11,,,,5,4,4,4,4,3,menstrual
+09/02/2026,6,Mon,R02,Distance running,F,Easy run,373,4.64,28.4,481,859,5,4,4,3,5,4,menstrual
+10/02/2026,6,Tue,R02,Distance running,F,Intervals,801,4.3,,,,4,4,4,5,5,5,menstrual
+11/02/2026,6,Wed,R02,Distance running,F,Easy run,374,4.51,,,,3,4,3,4,4,6,follicular
+12/02/2026,6,Thu,R02,Distance running,F,Tempo,700,4.25,26.6,465,896,4,4,3,3,4,7,follicular
+13/02/2026,6,Fri,R02,Distance running,F,Easy / off,181,4.32,,,,3,3,3,4,4,8,follicular
+14/02/2026,6,Sat,R02,Distance running,F,Easy run,382,4.36,,,,5,4,4,3,3,9,follicular
+15/02/2026,6,Sun,R02,Distance running,F,Long run,700,4.51,,,,5,4,4,4,5,10,follicular
+16/02/2026,7,Mon,R02,Distance running,F,Easy run,342,3.84,26.6,466,916,3,3,3,4,5,11,follicular
+17/02/2026,7,Tue,R02,Distance running,F,Intervals,769,4.62,,,,4,3,2,5,4,12,follicular
+18/02/2026,7,Wed,R02,Distance running,F,Easy run,454,4.62,,,,3,3,3,4,4,13,follicular
+19/02/2026,7,Thu,R02,Distance running,F,Tempo,679,4.59,26.9,469,839,2,3,3,3,5,14,ovulatory
+20/02/2026,7,Fri,R02,Distance running,F,Easy / off,167,4.89,,,,3,4,3,4,4,15,ovulatory
+21/02/2026,7,Sat,R02,Distance running,F,Easy run,342,4.7,,,,4,5,4,3,4,16,luteal
+22/02/2026,7,Sun,R02,Distance running,F,Long run,619,4.32,,,,3,3,4,3,4,17,luteal
+23/02/2026,8,Mon,R02,Distance running,F,Easy run,381,3.95,27.3,472,827,3,2,4,5,4,18,luteal
+24/02/2026,8,Tue,R02,Distance running,F,Intervals,695,4.4,,,,4,3,3,4,4,19,luteal
+25/02/2026,8,Wed,R02,Distance running,F,Easy run,373,4.65,,,,,,,,,20,luteal
+26/02/2026,8,Thu,R02,Distance running,F,Tempo,670,4.61,26.2,462,869,3,3,4,3,4,21,luteal
+27/02/2026,8,Fri,R02,Distance running,F,Easy / off,171,4.21,,,,4,2,4,4,4,22,luteal
+28/02/2026,8,Sat,R02,Distance running,F,Easy run,299,,,,,4,3,4,3,4,23,luteal
+01/03/2026,8,Sun,R02,Distance running,F,Long run,779,4.12,,,,3,3,5,3,4,24,luteal
+02/03/2026,9,Mon,R02,Distance running,F,Easy run,396,3.62,25.0,451,863,3,4,3,5,4,25,luteal
+03/03/2026,9,Tue,R02,Distance running,F,Intervals,827,4.49,,,,3,3,4,3,3,26,luteal
+04/03/2026,9,Wed,R02,Distance running,F,Easy run,406,4.81,,,,,,,,,27,luteal
+05/03/2026,9,Thu,R02,Distance running,F,Tempo,694,4.79,27.3,472,862,4,3,4,3,3,28,luteal
+06/03/2026,9,Fri,R02,Distance running,F,Easy / off,200,4.93,,,,3,3,4,3,3,29,luteal
+07/03/2026,9,Sat,R02,Distance running,F,Easy run,405,4.54,,,,4,3,4,4,3,30,luteal
+08/03/2026,9,Sun,R02,Distance running,F,Long run,730,4.13,,,,3,2,4,3,3,31,luteal
+09/03/2026,10,Mon,R02,Distance running,F,Easy run,371,4.33,26.5,465,891,4,3,3,4,4,32,luteal
+10/03/2026,10,Tue,R02,Distance running,F,Intervals,702,4.02,,,,3,3,4,4,4,33,luteal
+11/03/2026,10,Wed,R02,Distance running,F,Easy run,384,4.24,,,,4,4,3,4,4,34,luteal
+12/03/2026,10,Thu,R02,Distance running,F,Tempo,697,4.05,26.3,463,849,4,3,4,4,4,35,luteal
+13/03/2026,10,Fri,R02,Distance running,F,Easy / off,190,4.23,,,,3,4,3,3,4,36,no period
+14/03/2026,10,Sat,R02,Distance running,F,Easy run,370,4.3,,,,3,3,4,3,4,37,no period
+15/03/2026,10,Sun,R02,Distance running,F,Long run,789,4.13,,,,3,4,4,3,3,38,no period
+16/03/2026,11,Mon,R02,Distance running,F,Easy run,373,4.6,24.8,450,791,3,3,3,4,3,39,no period
+17/03/2026,11,Tue,R02,Distance running,F,Intervals,719,4.81,,,,4,4,5,4,5,40,no period
+18/03/2026,11,Wed,R02,Distance running,F,Easy run,389,4.22,,,,3,3,4,2,2,41,no period
+19/03/2026,11,Thu,R02,Distance running,F,Tempo,671,4.28,27.2,471,923,3,3,3,2,4,42,no period
+20/03/2026,11,Fri,R02,Distance running,F,Easy / off,215,4.09,,,,2,3,4,3,4,43,no period
+21/03/2026,11,Sat,R02,Distance running,F,Easy run,358,3.54,,,,4,4,4,3,3,44,no period
+22/03/2026,11,Sun,R02,Distance running,F,Long run,811,4.26,,,,4,3,4,4,2,45,no period
+23/03/2026,12,Mon,R02,Distance running,F,Easy run,361,4.02,26.7,466,979,3,3,3,4,3,46,no period
+24/03/2026,12,Tue,R02,Distance running,F,Intervals,646,4.91,,,,3,3,3,3,3,47,no period
+25/03/2026,12,Wed,R02,Distance running,F,Easy run,366,4.58,,,,3,4,3,4,3,48,no period
+26/03/2026,12,Thu,R02,Distance running,F,Tempo,661,4.21,25.9,460,901,3,4,4,4,4,49,no period
+27/03/2026,12,Fri,R02,Distance running,F,Easy / off,160,4.94,,,,3,3,3,4,4,50,no period
+28/03/2026,12,Sat,R02,Distance running,F,Easy run,371,4.36,,,,3,3,4,3,3,51,no period
+29/03/2026,12,Sun,R02,Distance running,F,Long run,753,3.97,,,,4,4,4,4,4,52,no period
+30/03/2026,13,Mon,R02,Distance running,F,Easy run,386,4.15,25.4,455,883,3,4,3,4,3,53,no period
+31/03/2026,13,Tue,R02,Distance running,F,Intervals,813,4.06,,,,4,2,4,4,3,54,no period
+01/04/2026,13,Wed,R02,Distance running,F,Easy run,301,4.36,,,,3,2,4,4,3,55,no period
+02/04/2026,13,Thu,R02,Distance running,F,Tempo,719,3.52,25.7,458,919,3,3,4,3,4,56,no period
+03/04/2026,13,Fri,R02,Distance running,F,Easy / off,186,4.33,,,,3,4,4,4,4,57,no period
+04/04/2026,13,Sat,R02,Distance running,F,Easy run,382,4.83,,,,3,3,4,4,4,58,no period
+05/04/2026,13,Sun,R02,Distance running,F,Long run,578,4.09,,,,,,,,,59,no period
+06/04/2026,14,Mon,R02,Distance running,F,Easy run,306,3.99,25.2,453,935,3,3,5,3,5,60,no period
+07/04/2026,14,Tue,R02,Distance running,F,Intervals,775,4.19,,,,3,2,4,4,4,61,no period
+08/04/2026,14,Wed,R02,Distance running,F,Easy run,419,4.16,,,,4,3,3,4,4,62,no period
+09/04/2026,14,Thu,R02,Distance running,F,Tempo,758,3.5,26.6,466,926,3,3,4,4,3,63,no period
+10/04/2026,14,Fri,R02,Distance running,F,Easy / off,191,4.39,,,,3,4,3,4,3,64,no period
+11/04/2026,14,Sat,R02,Distance running,F,Easy run,374,3.68,,,,3,3,5,4,4,65,no period
+12/04/2026,14,Sun,R02,Distance running,F,Long run,801,4.48,,,,4,3,4,3,4,66,no period
+13/04/2026,15,Mon,R02,Distance running,F,Easy run,205,4.82,25.3,454,826,2,4,3,4,3,67,no period
+14/04/2026,15,Tue,R02,Distance running,F,Intervals,637,4.7,,,,3,2,5,4,4,68,no period
+15/04/2026,15,Wed,R02,Distance running,F,Easy run,311,3.99,,,,4,3,4,3,4,69,no period
+16/04/2026,15,Thu,R02,Distance running,F,Tempo,537,3.88,24.6,448,830,5,3,5,4,3,70,no period
+17/04/2026,15,Fri,R02,Distance running,F,Easy / off,132,4.15,,,,3,3,3,4,3,71,no period
+18/04/2026,15,Sat,R02,Distance running,F,Easy run,285,4.35,,,,3,3,3,3,4,72,no period
+19/04/2026,15,Sun,R02,Distance running,F,Long run,570,3.81,,,,4,3,5,3,4,73,no period
+20/04/2026,16,Mon,R02,Distance running,F,Easy run,220,3.4,26.4,464,992,3,3,4,4,4,74,no period
+21/04/2026,16,Tue,R02,Distance running,F,Intervals,412,4.52,,,,4,3,4,4,3,75,no period
+22/04/2026,16,Wed,R02,Distance running,F,Easy run,184,5.1,,,,4,3,3,4,3,76,no period
+23/04/2026,16,Thu,R02,Distance running,F,Tempo,409,4.75,25.7,458,924,4,3,5,3,4,77,no period
+24/04/2026,16,Fri,R02,Distance running,F,Easy / off,87,4.38,,,,3,4,4,3,3,78,no period
+25/04/2026,16,Sat,R02,Distance running,F,Easy run,188,4.02,,,,4,4,4,4,4,79,no period
+26/04/2026,16,Sun,R02,Distance running,F,Race 10 km,964,4.38,,,,3,3,5,4,3,80,no period
+05/01/2026,1,Mon,R03,Distance running,M,Easy run,354,4.34,34.0,527,766,3,4,3,4,3,,
+06/01/2026,1,Tue,R03,Distance running,M,Intervals,793,4.36,,,,3,5,4,4,3,,
+07/01/2026,1,Wed,R03,Distance running,M,Easy run,419,3.98,,,,,,,,,,
+08/01/2026,1,Thu,R03,Distance running,M,Tempo,678,4.13,36.8,548,773,4,4,4,5,4,,
+09/01/2026,1,Fri,R03,Distance running,M,Easy / off,163,4.84,,,,4,3,2,4,3,,
+10/01/2026,1,Sat,R03,Distance running,M,Easy run,338,4.07,,,,4,4,4,4,4,,
+11/01/2026,1,Sun,R03,Distance running,M,Long run,664,4.08,,,,4,5,4,5,4,,
+12/01/2026,2,Mon,R03,Distance running,M,Easy run,362,4.58,32.5,515,877,3,4,3,3,4,,
+13/01/2026,2,Tue,R03,Distance running,M,Intervals,643,4.25,,,,5,3,2,5,3,,
+14/01/2026,2,Wed,R03,Distance running,M,Easy run,354,4.47,,,,3,4,3,4,4,,
+15/01/2026,2,Thu,R03,Distance running,M,Tempo,599,4.54,35.3,536,740,4,4,3,4,4,,
+16/01/2026,2,Fri,R03,Distance running,M,Easy / off,160,4.64,,,,3,5,2,5,4,,
+17/01/2026,2,Sat,R03,Distance running,M,Easy run,371,4.64,,,,4,5,3,4,4,,
+18/01/2026,2,Sun,R03,Distance running,M,Long run,755,4.4,,,,5,4,5,4,4,,
+19/01/2026,3,Mon,R03,Distance running,M,Easy run,320,4.44,34.7,532,846,4,4,2,5,4,,
+20/01/2026,3,Tue,R03,Distance running,M,Intervals,768,4.57,,,,5,3,3,4,4,,
+21/01/2026,3,Wed,R03,Distance running,M,Easy run,363,4.2,,,,4,3,2,5,3,,
+22/01/2026,3,Thu,R03,Distance running,M,Tempo,679,4.27,34.6,531,923,4,4,3,5,4,,
+23/01/2026,3,Fri,R03,Distance running,M,Easy / off,181,3.93,,,,5,4,3,5,4,,
+24/01/2026,3,Sat,R03,Distance running,M,Easy run,415,3.78,,,,4,5,4,3,4,,
+25/01/2026,3,Sun,R03,Distance running,M,Long run,727,4.17,,,,5,4,3,4,4,,
+26/01/2026,4,Mon,R03,Distance running,M,Easy run,309,4.34,33.6,524,706,4,3,3,4,5,,
+27/01/2026,4,Tue,R03,Distance running,M,Intervals,672,4.2,,,,4,3,4,4,4,,
+28/01/2026,4,Wed,R03,Distance running,M,Easy run,370,4.4,,,,4,5,3,4,4,,
+29/01/2026,4,Thu,R03,Distance running,M,Tempo,819,4.33,33.2,520,855,4,5,3,5,4,,
+30/01/2026,4,Fri,R03,Distance running,M,Easy / off,175,,,,,3,4,3,4,5,,
+31/01/2026,4,Sat,R03,Distance running,M,Easy run,350,4.81,,,,4,4,4,4,4,,
+01/02/2026,4,Sun,R03,Distance running,M,Long run,666,4.54,,,,5,4,3,5,4,,
+02/02/2026,5,Mon,R03,Distance running,M,Easy run (altitude camp),405,3.66,32.9,518,910,3,4,3,4,3,,
+03/02/2026,5,Tue,R03,Distance running,M,Intervals (altitude camp),798,3.71,,,,5,3,3,4,3,,
+04/02/2026,5,Wed,R03,Distance running,M,Easy run (altitude camp),327,4.1,,,,4,4,3,4,4,,
+05/02/2026,5,Thu,R03,Distance running,M,Tempo (altitude camp),723,4.03,32.2,513,779,4,4,2,5,4,,
+06/02/2026,5,Fri,R03,Distance running,M,Easy / off (altitude camp),175,3.43,,,,3,4,3,4,4,,
+07/02/2026,5,Sat,R03,Distance running,M,Easy run (altitude camp),333,4.24,,,,4,4,3,5,4,,
+08/02/2026,5,Sun,R03,Distance running,M,Long run (altitude camp),766,4.38,,,,4,4,3,4,4,,
+09/02/2026,6,Mon,R03,Distance running,M,Easy run (altitude camp),356,,33.5,523,778,4,4,3,4,4,,
+10/02/2026,6,Tue,R03,Distance running,M,Intervals (altitude camp),860,,,,,4,4,4,5,4,,
+11/02/2026,6,Wed,R03,Distance running,M,Easy run (altitude camp),379,4.17,,,,4,3,2,4,4,,
+12/02/2026,6,Thu,R03,Distance running,M,Tempo (altitude camp),680,4.97,32.8,518,846,5,5,3,5,3,,
+13/02/2026,6,Fri,R03,Distance running,M,Easy / off (altitude camp),215,4.86,,,,5,3,4,5,4,,
+14/02/2026,6,Sat,R03,Distance running,M,Easy run (altitude camp),376,4.3,,,,5,5,3,5,4,,
+15/02/2026,6,Sun,R03,Distance running,M,Long run (altitude camp),742,4.26,,,,5,5,44,4,4,,
+16/02/2026,7,Mon,R03,Distance running,M,Easy run (altitude camp),351,4.09,35.0,534,852,4,3,2,5,4,,
+17/02/2026,7,Tue,R03,Distance running,M,Intervals (altitude camp),747,4.41,,,,3,4,2,5,4,,
+18/02/2026,7,Wed,R03,Distance running,M,Easy run (altitude camp),330,4.28,,,,4,4,3,4,3,,
+19/02/2026,7,Thu,R03,Distance running,M,Tempo (altitude camp),771,4.06,34.8,533,755,5,5,2,4,4,,
+20/02/2026,7,Fri,R03,Distance running,M,Easy / off (altitude camp),191,4.53,,,,5,4,3,4,3,,
+21/02/2026,7,Sat,R03,Distance running,M,Easy run (altitude camp),326,4.31,,,,3,5,3,5,4,,
+22/02/2026,7,Sun,R03,Distance running,M,Long run (altitude camp),617,,,,,4,5,3,4,3,,
+23/02/2026,8,Mon,R03,Distance running,M,Easy run,376,4.0,33.9,526,826,4,5,4,5,4,,
+24/02/2026,8,Tue,R03,Distance running,M,Intervals,814,4.1,,,,4,4,3,4,4,,
+25/02/2026,8,Wed,R03,Distance running,M,Easy run,405,,,,,3,4,3,4,3,,
+26/02/2026,8,Thu,R03,Distance running,M,Tempo,611,4.1,33.4,522,861,4,3,2,5,4,,
+27/02/2026,8,Fri,R03,Distance running,M,Easy / off,186,4.22,,,,4,4,3,4,3,,
+28/02/2026,8,Sat,R03,Distance running,M,Easy run,324,4.18,,,,5,5,4,4,3,,
+01/03/2026,8,Sun,R03,Distance running,M,Long run,714,4.3,,,,5,4,3,4,2,,
+02/03/2026,9,Mon,R03,Distance running,M,Easy run,399,4.39,35.1,535,875,5,4,3,4,4,,
+03/03/2026,9,Tue,R03,Distance running,M,Intervals,833,4.5,,,,4,4,3,4,3,,
+04/03/2026,9,Wed,R03,Distance running,M,Easy run,340,4.3,,,,3,4,2,4,4,,
+05/03/2026,9,Thu,R03,Distance running,M,Tempo,814,4.18,30.7,500,906,4,3,3,4,4,,
+06/03/2026,9,Fri,R03,Distance running,M,Easy / off,161,3.77,,,,4,5,2,5,4,,
+07/03/2026,9,Sat,R03,Distance running,M,Easy run,345,4.38,,,,5,4,3,4,4,,
+08/03/2026,9,Sun,R03,Distance running,M,Long run,730,4.2,,,,4,3,3,5,4,,
+09/03/2026,10,Mon,R03,Distance running,M,Easy run,390,4.0,34.6,532,952,3,4,3,3,4,,
+10/03/2026,10,Tue,R03,Distance running,M,Intervals,785,4.53,,,,3,4,3,5,4,,
+11/03/2026,10,Wed,R03,Distance running,M,Easy run,352,2.05,,,,5,5,2,5,5,,
+12/03/2026,10,Thu,R03,Distance running,M,Tempo,690,4.22,34.5,531,784,4,4,3,5,3,,
+13/03/2026,10,Fri,R03,Distance running,M,Easy / off,176,4.05,,,,3,4,3,4,3,,
+14/03/2026,10,Sat,R03,Distance running,M,Easy run,369,4.6,,,,4,5,4,4,4,,
+15/03/2026,10,Sun,R03,Distance running,M,Long run,704,4.37,,,,4,4,3,4,3,,
+16/03/2026,11,Mon,R03,Distance running,M,Easy run,376,4.45,34.2,528,867,4,4,3,3,4,,
+17/03/2026,11,Tue,R03,Distance running,M,Intervals,752,4.47,,,,4,5,4,4,5,,
+18/03/2026,11,Wed,R03,Distance running,M,Easy run,377,4.53,,,,3,4,3,4,3,,
+19/03/2026,11,Thu,R03,Distance running,M,Tempo,706,4.58,34.9,534,767,3,4,3,4,4,,
+20/03/2026,11,Fri,R03,Distance running,M,Easy / off,186,4.36,,,,4,4,3,4,4,,
+21/03/2026,11,Sat,R03,Distance running,M,Easy run,309,4.0,,,,4,4,3,5,4,,
+22/03/2026,11,Sun,R03,Distance running,M,Long run,728,4.21,,,,5,4,4,4,4,,
+23/03/2026,12,Mon,R03,Distance running,M,Easy run,348,4.04,31.4,506,759,3,4,3,5,4,,
+24/03/2026,12,Tue,R03,Distance running,M,Intervals,826,4.23,,,,4,4,3,4,3,,
+25/03/2026,12,Wed,R03,Distance running,M,Easy run,358,,,,,4,3,3,4,3,,
+26/03/2026,12,Thu,R03,Distance running,M,Tempo,604,4.01,33.9,525,857,5,5,2,4,3,,
+27/03/2026,12,Fri,R03,Distance running,M,Easy / off,174,4.15,,,,5,4,2,5,3,,
+28/03/2026,12,Sat,R03,Distance running,M,Easy run,380,4.05,,,,5,4,3,4,4,,
+29/03/2026,12,Sun,R03,Distance running,M,Long run,802,4.17,,,,4,4,3,4,4,,
+30/03/2026,13,Mon,R03,Distance running,M,Easy run,347,,34.4,530,991,3,5,2,4,4,,
+31/03/2026,13,Tue,R03,Distance running,M,Intervals,793,3.63,,,,4,4,3,5,4,,
+01/04/2026,13,Wed,R03,Distance running,M,Easy run,401,3.91,,,,4,5,3,5,4,,
+02/04/2026,13,Thu,R03,Distance running,M,Tempo,723,4.48,35.4,538,803,4,4,4,4,4,,
+03/04/2026,13,Fri,R03,Distance running,M,Easy / off,137,4.38,,,,3,5,4,4,3,,
+04/04/2026,13,Sat,R03,Distance running,M,Easy run,336,4.63,,,,3,4,4,4,5,,
+05/04/2026,13,Sun,R03,Distance running,M,Long run,819,4.98,,,,5,4,3,4,4,,
+06/04/2026,14,Mon,R03,Distance running,M,Easy run,330,4.4,33.5,523,806,3,4,2,4,3,,
+07/04/2026,14,Tue,R03,Distance running,M,Intervals,794,4.46,,,,3,5,3,5,3,,
+08/04/2026,14,Wed,R03,Distance running,M,Easy run,412,4.2,,,,4,4,3,5,3,,
+09/04/2026,14,Thu,R03,Distance running,M,Tempo,701,4.33,33.5,523,843,3,4,4,4,3,,
+10/04/2026,14,Fri,R03,Distance running,M,Easy / off,205,3.96,,,,3,4,3,4,3,,
+11/04/2026,14,Sat,R03,Distance running,M,Easy run,335,4.56,,,,5,4,4,5,4,,
+12/04/2026,14,Sun,R03,Distance running,M,Long run,673,4.53,,,,4,4,3,5,5,,
+13/04/2026,15,Mon,R03,Distance running,M,Easy run,259,4.27,34.3,529,865,5,3,4,5,5,,
+14/04/2026,15,Tue,R03,Distance running,M,Intervals,652,3.98,,,,3,4,3,5,4,,
+15/04/2026,15,Wed,R03,Distance running,M,Easy run,316,4.49,,,,4,4,3,4,3,,
+16/04/2026,15,Thu,R03,Distance running,M,Tempo,549,4.32,34.6,531,791,5,5,4,5,4,,
+17/04/2026,15,Fri,R03,Distance running,M,Easy / off,139,4.32,,,,5,4,3,3,3,,
+18/04/2026,15,Sat,R03,Distance running,M,Easy run,292,4.56,,,,5,5,3,4,4,,
+19/04/2026,15,Sun,R03,Distance running,M,Long run,512,4.99,,,,4,4,3,5,4,,
+20/04/2026,16,Mon,R03,Distance running,M,Easy run,184,4.53,35.5,538,780,5,5,4,5,5,,
+21/04/2026,16,Tue,R03,Distance running,M,Intervals,381,4.52,,,,4,4,3,4,4,,
+22/04/2026,16,Wed,R03,Distance running,M,Easy run,231,4.92,,,,5,4,4,4,4,,
+23/04/2026,16,Thu,R03,Distance running,M,Tempo,410,4.77,37.2,551,747,5,4,4,5,4,,
+24/04/2026,16,Fri,R03,Distance running,M,Easy / off,94,4.23,,,,4,5,3,5,4,,
+25/04/2026,16,Sat,R03,Distance running,M,Easy run,186,4.5,,,,5,4,4,4,3,,
+26/04/2026,16,Sun,R03,Distance running,M,Race 10 km,940,4.72,,,,5,5,4,4,3,,
+05/01/2026,1,Mon,R04,Distance running,F,Easy run,373,4.39,25.1,452,915,,,,,,,hormonal contraception
+06/01/2026,1,Tue,R04,Distance running,F,Intervals,810,4.72,,,,4,3,4,3,4,,hormonal contraception
+07/01/2026,1,Wed,R04,Distance running,F,Easy run,389,4.04,,,,3,4,3,3,4,,hormonal contraception
+08/01/2026,1,Thu,R04,Distance running,F,Tempo,715,3.91,24.9,451,946,3,4,3,5,4,,hormonal contraception
+09/01/2026,1,Fri,R04,Distance running,F,Easy / off,192,3.92,,,,3,4,3,3,4,,hormonal contraception
+10/01/2026,1,Sat,R04,Distance running,F,Easy run,326,4.14,,,,4,4,3,3,4,,hormonal contraception
+11/01/2026,1,Sun,R04,Distance running,F,Long run,730,4.46,,,,4,3,4,3,3,,hormonal contraception
+12/01/2026,2,Mon,R04,Distance running,F,Easy run,297,,26.4,464,931,3,3,2,3,4,,hormonal contraception
+13/01/2026,2,Tue,R04,Distance running,F,Intervals,667,4.4,,,,4,4,4,3,4,,hormonal contraception
+14/01/2026,2,Wed,R04,Distance running,F,Easy run,387,3.97,,,,3,5,3,3,3,,hormonal contraception
+15/01/2026,2,Thu,R04,Distance running,F,Tempo,613,4.46,26.8,468,853,3,4,4,4,3,,hormonal contraception
+16/01/2026,2,Fri,R04,Distance running,F,Easy / off,186,4.36,,,,4,4,3,3,4,,hormonal contraception
+17/01/2026,2,Sat,R04,Distance running,F,Easy run,364,4.25,,,,3,2,3,3,3,,hormonal contraception
+18/01/2026,2,Sun,R04,Distance running,F,Long run,663,4.57,,,,5,4,4,3,4,,hormonal contraception
+19/01/2026,3,Mon,R04,Distance running,F,Easy run,355,4.63,26.3,463,961,3,4,4,4,4,,hormonal contraception
+20/01/2026,3,Tue,R04,Distance running,F,Intervals,761,4.35,,,,4,4,4,4,3,,hormonal contraception
+21/01/2026,3,Wed,R04,Distance running,F,Easy run,341,4.3,,,,4,4,4,5,4,,hormonal contraception
+22/01/2026,3,Thu,R04,Distance running,F,Tempo,643,,27.2,471,897,3,4,3,4,3,,hormonal contraception
+23/01/2026,3,Fri,R04,Distance running,F,Easy / off,196,4.2,,,,4,4,4,3,3,,hormonal contraception
+24/01/2026,3,Sat,R04,Distance running,F,Easy run,343,4.27,,,,4,4,4,4,4,,hormonal contraception
+25/01/2026,3,Sun,R04,Distance running,F,Long run,659,,,,,4,4,3,4,4,,hormonal contraception
+26/01/2026,4,Mon,R04,Distance running,F,Easy run,387,4.18,25.0,452,723,3,4,4,3,4,,hormonal contraception
+27/01/2026,4,Tue,R04,Distance running,F,Intervals,706,3.56,,,,3,3,3,4,4,,hormonal contraception
+28/01/2026,4,Wed,R04,Distance running,F,Easy run,405,,,,,4,3,3,4,4,,hormonal contraception
+29/01/2026,4,Thu,R04,Distance running,F,Tempo,685,4.33,26.9,468,884,3,4,3,4,3,,hormonal contraception
+30/01/2026,4,Fri,R04,Distance running,F,Easy / off,199,4.23,,,,3,4,3,4,4,,hormonal contraception
+31/01/2026,4,Sat,R04,Distance running,F,Easy run,402,4.33,,,,3,4,4,4,4,,hormonal contraception
+01/02/2026,4,Sun,R04,Distance running,F,Long run,667,4.31,,,,,,,,,,hormonal contraception
+02/02/2026,5,Mon,R04,Distance running,F,Easy run,341,3.85,26.2,462,895,4,4,4,3,4,,hormonal contraception
+03/02/2026,5,Tue,R04,Distance running,F,Intervals,797,3.83,,,,4,4,4,3,4,,hormonal contraception
+04/02/2026,5,Wed,R04,Distance running,F,Easy run,391,4.45,,,,3,3,3,4,3,,hormonal contraception
+05/02/2026,5,Thu,R04,Distance running,F,Tempo,731,4.25,25.1,452,848,4,4,4,3,4,,hormonal contraception
+06/02/2026,5,Fri,R04,Distance running,F,Easy / off,157,4.1,,,,3,5,2,3,4,,hormonal contraception
+07/02/2026,5,Sat,R04,Distance running,F,Easy run,431,4.28,,,,4,4,3,3,4,,hormonal contraception
+08/02/2026,5,Sun,R04,Distance running,F,Long run,721,4.24,,,,4,3,4,4,4,,hormonal contraception
+09/02/2026,6,Mon,R04,Distance running,F,Easy run,292,,26.0,460,850,5,4,4,4,4,,hormonal contraception
+10/02/2026,6,Tue,R04,Distance running,F,Intervals,853,4.4,,,,4,4,4,3,3,,hormonal contraception
+11/02/2026,6,Wed,R04,Distance running,F,Easy run,362,4.36,,,,4,3,3,4,5,,hormonal contraception
+12/02/2026,6,Thu,R04,Distance running,F,Tempo,743,4.07,26.0,460,921,4,4,3,4,3,,hormonal contraception
+13/02/2026,6,Fri,R04,Distance running,F,Easy / off,149,4.03,,,,4,4,3,3,4,,hormonal contraception
+14/02/2026,6,Sat,R04,Distance running,F,Easy run,380,3.94,,,,3,4,3,4,4,,hormonal contraception
+15/02/2026,6,Sun,R04,Distance running,F,Long run,546,3.74,,,,,,,,,,hormonal contraception
+16/02/2026,7,Mon,R04,Distance running,F,Easy run,342,3.94,25.2,453,803,4,4,4,4,5,,hormonal contraception
+17/02/2026,7,Tue,R04,Distance running,F,Intervals,679,4.53,,,,4,4,3,4,4,,hormonal contraception
+18/02/2026,7,Wed,R04,Distance running,F,Easy run,421,4.56,,,,3,5,4,4,4,,hormonal contraception
+19/02/2026,7,Thu,R04,Distance running,F,Tempo,658,4.45,26.9,468,940,4,4,4,3,4,,hormonal contraception
+20/02/2026,7,Fri,R04,Distance running,F,Easy / off,178,4.22,,,,4,4,3,3,4,,hormonal contraception
+21/02/2026,7,Sat,R04,Distance running,F,Easy run,370,4.25,,,,4,4,4,3,3,,hormonal contraception
+22/02/2026,7,Sun,R04,Distance running,F,Long run,665,3.82,,,,4,4,4,3,3,,hormonal contraception
+23/02/2026,8,Mon,R04,Distance running,F,Easy run,361,4.74,27.1,470,819,3,4,3,3,5,,hormonal contraception
+24/02/2026,8,Tue,R04,Distance running,F,Intervals,862,3.91,,,,2,4,3,3,3,,hormonal contraception
+25/02/2026,8,Wed,R04,Distance running,F,Easy run,375,4.21,,,,4,4,4,3,4,,hormonal contraception
+26/02/2026,8,Thu,R04,Distance running,F,Tempo,694,4.51,23.6,439,765,4,4,3,4,4,,hormonal contraception
+27/02/2026,8,Fri,R04,Distance running,F,Easy / off,173,4.04,,,,3,4,3,4,3,,hormonal contraception
+28/02/2026,8,Sat,R04,Distance running,F,Easy run,352,,,,,3,5,4,3,3,,hormonal contraception
+01/03/2026,8,Sun,R04,Distance running,F,Long run,752,4.21,,,,3,4,4,3,4,,hormonal contraception
+02/03/2026,9,Mon,R04,Distance running,F,Easy run,344,4.27,25.9,460,965,,,,,,,hormonal contraception
+03/03/2026,9,Tue,R04,Distance running,F,Intervals,830,3.85,,,,3,4,3,4,4,,hormonal contraception
+04/03/2026,9,Wed,R04,Distance running,F,Easy run,317,3.69,,,,3,5,3,4,4,,hormonal contraception
+05/03/2026,9,Thu,R04,Distance running,F,Tempo,644,3.66,25.6,457,883,3,4,3,4,2,,hormonal contraception
+06/03/2026,9,Fri,R04,Distance running,F,Easy / off,157,4.16,,,,4,4,4,3,4,,hormonal contraception
+07/03/2026,9,Sat,R04,Distance running,F,Easy run,399,3.94,,,,3,4,4,4,3,,hormonal contraception
+08/03/2026,9,Sun,R04,Distance running,F,Long run,735,4.03,,,,4,3,4,5,3,,hormonal contraception
+09/03/2026,10,Mon,R04,Distance running,F,Easy run,351,4.01,25.3,454,898,3,4,3,3,3,,hormonal contraception
+10/03/2026,10,Tue,R04,Distance running,F,Intervals,820,3.98,,,,4,3,4,3,4,,hormonal contraception
+11/03/2026,10,Wed,R04,Distance running,F,Easy run,388,4.05,,,,3,2,3,3,3,,hormonal contraception
+12/03/2026,10,Thu,R04,Distance running,F,Tempo,615,4.43,25.3,454,875,3,3,3,3,4,,hormonal contraception
+13/03/2026,10,Fri,R04,Distance running,F,Easy / off,182,4.02,,,,3,4,4,3,4,,hormonal contraception
+14/03/2026,10,Sat,R04,Distance running,F,Easy run,332,4.34,,,,4,5,2,4,3,,hormonal contraception
+15/03/2026,10,Sun,R04,Distance running,F,Long run,734,4.56,,,,4,5,4,3,3,,hormonal contraception
+16/03/2026,11,Mon,R04,Distance running,F,Easy run,421,4.44,25.2,453,860,3,3,4,3,4,,hormonal contraception
+17/03/2026,11,Tue,R04,Distance running,F,Intervals,916,4.35,,,,4,4,4,4,3,,hormonal contraception
+18/03/2026,11,Wed,R04,Distance running,F,Easy run,335,4.47,,,,4,3,2,4,3,,hormonal contraception
+19/03/2026,11,Thu,R04,Distance running,F,Tempo,729,4.78,27.3,471,909,2,4,3,4,4,,hormonal contraception
+20/03/2026,11,Fri,R04,Distance running,F,Easy / off,184,4.93,,,,3,4,2,3,4,,hormonal contraception
+21/03/2026,11,Sat,R04,Distance running,F,Easy run,387,,,,,3,4,4,3,4,,hormonal contraception
+22/03/2026,11,Sun,R04,Distance running,F,Long run,727,4.45,,,,3,5,4,3,4,,hormonal contraception
+23/03/2026,12,Mon,R04,Distance running,F,Easy run,321,4.87,25.8,459,925,3,5,3,4,3,,hormonal contraception
+24/03/2026,12,Tue,R04,Distance running,F,Intervals,736,4.56,,,,3,3,4,3,3,,hormonal contraception
+25/03/2026,12,Wed,R04,Distance running,F,Easy run,339,4.02,,,,4,4,3,4,4,,hormonal contraception
+26/03/2026,12,Thu,R04,Distance running,F,Tempo,700,4.28,26.9,469,863,3,3,4,3,4,,hormonal contraception
+27/03/2026,12,Fri,R04,Distance running,F,Easy / off,173,4.42,,,,4,4,3,4,5,,hormonal contraception
+28/03/2026,12,Sat,R04,Distance running,F,Easy run,341,4.24,,,,4,4,3,4,4,,hormonal contraception
+29/03/2026,12,Sun,R04,Distance running,F,Long run,660,4.54,,,,5,3,3,3,4,,hormonal contraception
+30/03/2026,13,Mon,R04,Distance running,F,Easy run,345,4.01,27.0,469,919,5,4,3,3,4,,hormonal contraception
+31/03/2026,13,Tue,R04,Distance running,F,Intervals,830,4.45,,,,3,4,4,4,5,,hormonal contraception
+01/04/2026,13,Wed,R04,Distance running,F,Easy run,371,4.37,,,,3,4,3,3,4,,hormonal contraception
+02/04/2026,13,Thu,R04,Distance running,F,Tempo,649,4.58,26.3,463,910,4,3,3,3,4,,hormonal contraception
+03/04/2026,13,Fri,R04,Distance running,F,Easy / off,160,4.62,,,,,,,,,,hormonal contraception
+04/04/2026,13,Sat,R04,Distance running,F,Easy run,363,5.2,,,,4,4,4,3,4,,hormonal contraception
+05/04/2026,13,Sun,R04,Distance running,F,Long run,759,,,,,3,3,4,3,3,,hormonal contraception
+06/04/2026,14,Mon,R04,Distance running,F,Easy run,365,4.44,26.6,466,911,4,4,3,3,3,,hormonal contraception
+07/04/2026,14,Tue,R04,Distance running,F,Intervals,863,4.05,,,,4,4,4,2,3,,hormonal contraception
+08/04/2026,14,Wed,R04,Distance running,F,Easy run,397,,,,,4,4,3,3,3,,hormonal contraception
+09/04/2026,14,Thu,R04,Distance running,F,Tempo,776,4.66,26.7,467,965,4,4,4,4,4,,hormonal contraception
+10/04/2026,14,Fri,R04,Distance running,F,Easy / off,174,4.44,,,,3,4,3,3,4,,hormonal contraception
+11/04/2026,14,Sat,R04,Distance running,F,Easy run,289,4.98,,,,3,5,3,3,4,,hormonal contraception
+12/04/2026,14,Sun,R04,Distance running,F,Long run,739,4.13,,,,4,4,4,5,4,,hormonal contraception
+13/04/2026,15,Mon,R04,Distance running,F,Easy run,279,4.05,24.5,447,968,4,5,4,3,3,,hormonal contraception
+14/04/2026,15,Tue,R04,Distance running,F,Intervals,618,4.87,,,,4,3,3,3,4,,hormonal contraception
+15/04/2026,15,Wed,R04,Distance running,F,Easy run,228,5.43,,,,4,3,2,3,4,,hormonal contraception
+16/04/2026,15,Thu,R04,Distance running,F,Tempo,548,4.75,26.8,467,906,2,3,4,4,4,,hormonal contraception
+17/04/2026,15,Fri,R04,Distance running,F,Easy / off,157,4.25,,,,,,,,,,hormonal contraception
+18/04/2026,15,Sat,R04,Distance running,F,Easy run,259,4.14,,,,5,3,3,3,4,,hormonal contraception
+19/04/2026,15,Sun,R04,Distance running,F,Long run,599,5.04,,,,5,4,3,4,4,,hormonal contraception
+20/04/2026,16,Mon,R04,Distance running,F,Easy run,177,5.09,27.8,476,869,4,4,4,3,4,,hormonal contraception
+21/04/2026,16,Tue,R04,Distance running,F,Intervals,414,4.51,,,,5,4,3,4,3,,hormonal contraception
+22/04/2026,16,Wed,R04,Distance running,F,Easy run,222,4.26,,,,4,3,4,4,2,,hormonal contraception
+23/04/2026,16,Thu,R04,Distance running,F,Tempo,377,4.7,27.0,469,856,4,4,3,3,3,,hormonal contraception
+24/04/2026,16,Fri,R04,Distance running,F,Easy / off,95,4.62,,,,4,4,4,4,3,,hormonal contraception
+25/04/2026,16,Sat,R04,Distance running,F,Easy run,194,4.73,,,,,,,,,,hormonal contraception
+26/04/2026,16,Sun,R04,Distance running,F,Race 10 km,944,4.63,,,,4,3,3,4,4,,hormonal contraception
+05/01/2026,1,Mon,P01,Sprinting,M,Speed,566,4.01,54.7,668,694,2,3,4,4,3,,
+06/01/2026,1,Tue,P01,Sprinting,M,Weights,428,4.13,,,,3,3,4,3,3,,
+07/01/2026,1,Wed,P01,Sprinting,M,Speed endurance,636,3.92,53.5,661,645,3,2,5,3,3,,
+08/01/2026,1,Thu,P01,Sprinting,M,Weights,370,3.4,,,,3,4,4,4,4,,
+09/01/2026,1,Fri,P01,Sprinting,M,Speed (short),281,3.85,51.5,648,742,4,3,3,4,3,,
+10/01/2026,1,Sat,P01,Sprinting,M,Technical,297,4.37,,,,,,,,,,
+11/01/2026,1,Sun,P01,Sprinting,M,Off,0,3.76,,,,,,,,,,
+12/01/2026,2,Mon,P01,Sprinting,M,Speed,455,3.96,57.5,685,768,4,4,5,3,4,,
+13/01/2026,2,Tue,P01,Sprinting,M,Weights,499,3.9,,,,3,3,5,3,4,,
+14/01/2026,2,Wed,P01,Sprinting,M,Speed endurance,452,3.85,53.7,662,692,4,3,4,4,3,,
+15/01/2026,2,Thu,P01,Sprinting,M,Weights,329,4.32,,,,3,3,4,4,3,,
+16/01/2026,2,Fri,P01,Sprinting,M,Speed (short),308,4.25,55.0,670,588,3,4,4,5,3,,
+17/01/2026,2,Sat,P01,Sprinting,M,Technical,284,4.53,,,,4,4,4,4,3,,
+18/01/2026,2,Sun,P01,Sprinting,M,Off,0,4.09,,,,4,2,4,4,4,,
+19/01/2026,3,Mon,P01,Sprinting,M,Speed,385,3.62,54.8,669,618,5,5,4,5,4,,
+20/01/2026,3,Tue,P01,Sprinting,M,Weights,367,3.89,,,,5,4,4,4,4,,
+21/01/2026,3,Wed,P01,Sprinting,M,Speed endurance,397,3.79,54.7,668,667,3,3,4,3,4,,
+22/01/2026,3,Thu,P01,Sprinting,M,Weights,457,3.7,,,,3,4,4,4,4,,
+23/01/2026,3,Fri,P01,Sprinting,M,Speed (short),315,3.48,56.5,679,559,4,4,3,5,3,,
+24/01/2026,3,Sat,P01,Sprinting,M,Technical,259,3.49,,,,3,3,4,3,5,,
+25/01/2026,3,Sun,P01,Sprinting,M,Off,0,3.99,,,,4,4,4,4,2,,
+26/01/2026,4,Mon,P01,Sprinting,M,Speed,505,4.22,55.7,674,656,4,4,4,3,4,,
+27/01/2026,4,Tue,P01,Sprinting,M,Weights,364,4.25,,,,4,3,4,3,4,,
+28/01/2026,4,Wed,P01,Sprinting,M,Speed endurance,558,4.58,50.6,642,720,,,,,,,
+29/01/2026,4,Thu,P01,Sprinting,M,Weights,374,4.12,,,,4,3,3,4,4,,
+30/01/2026,4,Fri,P01,Sprinting,M,Speed (short),292,3.64,53.9,663,707,4,4,5,4,4,,
+31/01/2026,4,Sat,P01,Sprinting,M,Technical,291,3.69,,,,3,3,5,3,3,,
+01/02/2026,4,Sun,P01,Sprinting,M,Off,0,3.81,,,,3,3,4,5,4,,
+02/02/2026,5,Mon,P01,Sprinting,M,Speed,388,4.35,56.9,681,577,4,3,5,3,2,,
+03/02/2026,5,Tue,P01,Sprinting,M,Weights,456,4.3,,,,4,4,4,3,4,,
+04/02/2026,5,Wed,P01,Sprinting,M,Speed endurance,445,4.06,51.6,649,697,3,4,5,3,4,,
+05/02/2026,5,Thu,P01,Sprinting,M,Weights,444,3.97,,,,3,4,3,4,3,,
+06/02/2026,5,Fri,P01,Sprinting,M,Speed (short),266,4.05,51.3,647,755,3,2,3,4,4,,
+07/02/2026,5,Sat,P01,Sprinting,M,Technical,295,4.09,,,,4,4,4,4,3,,
+08/02/2026,5,Sun,P01,Sprinting,M,Off,0,3.71,,,,3,3,3,3,3,,
+09/02/2026,6,Mon,P01,Sprinting,M,Speed,485,4.55,54.6,667,656,4,4,5,4,3,,
+10/02/2026,6,Tue,P01,Sprinting,M,Weights,386,4.5,,,,4,3,4,4,3,,
+11/02/2026,6,Wed,P01,Sprinting,M,Speed endurance,513,4.2,58.9,693,725,4,4,4,4,3,,
+12/02/2026,6,Thu,P01,Sprinting,M,Weights,379,4.02,,,,3,4,4,2,4,,
+13/02/2026,6,Fri,P01,Sprinting,M,Speed (short),299,3.89,51.8,650,641,2,3,4,4,4,,
+14/02/2026,6,Sat,P01,Sprinting,M,Competition,698,3.85,,,,4,4,4,4,3,,
+15/02/2026,6,Sun,P01,Sprinting,M,Off,0,3.95,,,,3,2,3,4,4,,
+16/02/2026,7,Mon,P01,Sprinting,M,Speed,454,4.02,55.3,672,675,4,3,3,4,4,,
+17/02/2026,7,Tue,P01,Sprinting,M,Weights,428,3.87,,,,4,3,4,4,4,,
+18/02/2026,7,Wed,P01,Sprinting,M,Speed endurance,480,3.92,55.7,674,702,4,3,4,4,4,,
+19/02/2026,7,Thu,P01,Sprinting,M,Weights,409,3.67,,,,4,3,4,3,3,,
+20/02/2026,7,Fri,P01,Sprinting,M,Speed (short),255,3.96,53.9,663,675,4,2,4,2,5,,
+21/02/2026,7,Sat,P01,Sprinting,M,Technical,268,3.98,,,,3,3,3,3,3,,
+22/02/2026,7,Sun,P01,Sprinting,M,Off,0,4.08,,,,4,4,4,4,5,,
+23/02/2026,8,Mon,P01,Sprinting,M,Speed,474,4.14,60.2,701,654,4,3,5,4,4,,
+24/02/2026,8,Tue,P01,Sprinting,M,Weights,451,4.01,,,,4,4,4,2,4,,
+25/02/2026,8,Wed,P01,Sprinting,M,Speed endurance,537,4.16,56.2,677,676,4,2,4,4,4,,
+26/02/2026,8,Thu,P01,Sprinting,M,Weights,335,4.29,,,,2,3,3,3,5,,
+27/02/2026,8,Fri,P01,Sprinting,M,Speed (short),267,4.61,52.1,652,656,4,3,4,3,3,,
+28/02/2026,8,Sat,P01,Sprinting,M,Competition,545,3.89,,,,3,4,4,4,3,,
+01/03/2026,8,Sun,P01,Sprinting,M,Off,0,4.43,,,,4,3,3,3,3,,
+02/03/2026,9,Mon,P01,Sprinting,M,Speed,480,4.51,54.4,666,654,3,3,5,3,2,,
+03/03/2026,9,Tue,P01,Sprinting,M,Weights,366,4.17,,,,3,4,3,4,4,,
+04/03/2026,9,Wed,P01,Sprinting,M,Speed endurance,521,3.58,53.7,662,679,4,3,4,4,3,,
+05/03/2026,9,Thu,P01,Sprinting,M,Weights,380,,,,,4,3,4,4,4,,
+06/03/2026,9,Fri,P01,Sprinting,M,Speed (short),269,4.14,53.4,660,723,3,3,3,4,4,,
+07/03/2026,9,Sat,P01,Sprinting,M,Technical,261,4.08,,,,5,3,3,3,4,,
+08/03/2026,9,Sun,P01,Sprinting,M,Off,0,3.76,,,,4,4,4,4,4,,
+09/03/2026,10,Mon,P01,Sprinting,M,Speed,434,,53.8,663,671,3,4,5,4,4,,
+10/03/2026,10,Tue,P01,Sprinting,M,Weights,399,3.77,,,,4,2,4,4,2,,
+11/03/2026,10,Wed,P01,Sprinting,M,Speed endurance,533,3.62,52.8,656,668,4,2,4,5,3,,
+12/03/2026,10,Thu,P01,Sprinting,M,Weights,395,3.82,,,,3,3,3,3,3,,
+13/03/2026,10,Fri,P01,Sprinting,M,Speed (short),256,4.14,54.6,667,710,3,2,4,2,4,,
+14/03/2026,10,Sat,P01,Sprinting,M,Technical,238,4.14,,,,3,3,4,4,3,,
+15/03/2026,10,Sun,P01,Sprinting,M,Off,0,4.11,,,,4,3,4,4,3,,
+16/03/2026,11,Mon,P01,Sprinting,M,Travel (long-haul flight),0,,,,,5,2,4,4,4,,
+17/03/2026,11,Tue,P01,Sprinting,M,Weights,427,3.51,,,,3,2,5,4,3,,
+18/03/2026,11,Wed,P01,Sprinting,M,Speed endurance,556,3.75,51.4,647,623,3,2,4,4,3,,
+19/03/2026,11,Thu,P01,Sprinting,M,Weights,416,3.79,,,,3,1,4,4,4,,
+20/03/2026,11,Fri,P01,Sprinting,M,Speed (short),254,3.47,54.7,668,664,2,2,5,4,4,,
+21/03/2026,11,Sat,P01,Sprinting,M,Technical,355,3.72,,,,3,3,4,2,3,,
+22/03/2026,11,Sun,P01,Sprinting,M,Off,0,3.85,,,,4,3,4,3,4,,
+23/03/2026,12,Mon,P01,Sprinting,M,Speed,385,4.06,52.8,656,607,4,3,4,4,5,,
+24/03/2026,12,Tue,P01,Sprinting,M,Weights,414,4.02,,,,4,3,4,5,3,,
+25/03/2026,12,Wed,P01,Sprinting,M,Speed endurance,536,4.18,53.7,662,685,3,4,4,4,4,,
+26/03/2026,12,Thu,P01,Sprinting,M,Weights,430,4.01,,,,3,3,2,4,4,,
+27/03/2026,12,Fri,P01,Sprinting,M,Speed (short),325,4.25,53.6,661,702,4,3,4,5,5,,
+28/03/2026,12,Sat,P01,Sprinting,M,Competition,518,4.42,,,,3,3,3,3,3,,
+29/03/2026,12,Sun,P01,Sprinting,M,Off,0,3.98,,,,4,3,4,3,4,,
+30/03/2026,13,Mon,P01,Sprinting,M,Speed,463,4.53,56.0,676,652,5,2,5,5,4,,
+31/03/2026,13,Tue,P01,Sprinting,M,Weights,366,4.07,,,,4,3,4,3,3,,
+01/04/2026,13,Wed,P01,Sprinting,M,Speed endurance,349,3.99,53.9,663,659,3,2,5,4,4,,
+02/04/2026,13,Thu,P01,Sprinting,M,Weights,373,4.07,,,,3,3,4,4,3,,
+03/04/2026,13,Fri,P01,Sprinting,M,Speed (short),322,3.97,57.2,683,645,3,4,4,4,4,,
+04/04/2026,13,Sat,P01,Sprinting,M,Technical,294,3.73,,,,,,,,,,
+05/04/2026,13,Sun,P01,Sprinting,M,Off,0,3.97,,,,3,4,4,3,3,,
+06/04/2026,14,Mon,P01,Sprinting,M,Speed,350,3.87,55.3,671,668,4,3,4,4,4,,
+07/04/2026,14,Tue,P01,Sprinting,M,Weights,428,3.76,,,,3,3,4,3,3,,
+08/04/2026,14,Wed,P01,Sprinting,M,Speed endurance,491,4.05,52.5,654,737,4,3,3,3,4,,
+09/04/2026,14,Thu,P01,Sprinting,M,Weights,378,4.09,,,,4,4,4,4,2,,
+10/04/2026,14,Fri,P01,Sprinting,M,Speed (short),340,4.09,53.8,662,680,3,3,4,4,3,,
+11/04/2026,14,Sat,P01,Sprinting,M,Technical,277,3.95,,,,4,3,3,3,3,,
+12/04/2026,14,Sun,P01,Sprinting,M,Off,0,3.77,,,,3,3,5,4,4,,
+13/04/2026,15,Mon,P01,Sprinting,M,Speed,518,4.0,56.4,678,646,5,4,4,4,4,,
+14/04/2026,15,Tue,P01,Sprinting,M,Weights,394,4.24,,,,4,3,4,4,4,,
+15/04/2026,15,Wed,P01,Sprinting,M,Speed endurance,498,,54.1,664,673,4,3,4,4,4,,
+16/04/2026,15,Thu,P01,Sprinting,M,Weights,476,4.04,,,,3,3,4,4,3,,
+17/04/2026,15,Fri,P01,Sprinting,M,Speed (short),349,,52.2,653,747,4,3,3,4,4,,
+18/04/2026,15,Sat,P01,Sprinting,M,Technical,310,4.23,,,,,,,,,,
+19/04/2026,15,Sun,P01,Sprinting,M,Off,0,3.98,,,,4,3,4,3,3,,
+20/04/2026,16,Mon,P01,Sprinting,M,Speed,399,3.74,57.5,685,628,3,3,4,4,3,,
+21/04/2026,16,Tue,P01,Sprinting,M,Weights,394,3.59,,,,4,4,4,3,4,,
+22/04/2026,16,Wed,P01,Sprinting,M,Speed endurance,566,4.21,54.1,664,644,4,3,3,3,4,,
+23/04/2026,16,Thu,P01,Sprinting,M,Weights,387,4.29,,,,2,2,4,3,4,,
+24/04/2026,16,Fri,P01,Sprinting,M,Speed (short),301,4.11,51.5,648,722,3,4,4,3,4,,
+25/04/2026,16,Sat,P01,Sprinting,M,Technical,307,3.78,,,,4,3,4,4,4,,
+26/04/2026,16,Sun,P01,Sprinting,M,Off,0,,,,,4,3,5,4,4,,
+05/01/2026,1,Mon,P02,Sprinting,F,Speed,474,3.95,42.7,590,657,4,4,2,4,4,4,menstrual
+06/01/2026,1,Tue,P02,Sprinting,F,Weights,345,4.27,,,,3,4,3,5,2,5,menstrual
+07/01/2026,1,Wed,P02,Sprinting,F,Speed endurance,510,4.73,42.2,586,716,2,4,2,3,4,6,follicular
+08/01/2026,1,Thu,P02,Sprinting,F,Weights,324,4.05,,,,4,3,3,3,2,7,follicular
+09/01/2026,1,Fri,P02,Sprinting,F,Speed (short),300,4.18,40.2,572,727,5,3,2,4,4,8,follicular
+10/01/2026,1,Sat,P02,Sprinting,F,Technical,253,4.02,,,,3,4,3,3,3,9,follicular
+11/01/2026,1,Sun,P02,Sprinting,F,Off,0,4.35,,,,5,3,4,5,5,10,follicular
+12/01/2026,2,Mon,P02,Sprinting,F,Speed,435,4.0,41.8,584,688,4,4,3,3,4,11,follicular
+13/01/2026,2,Tue,P02,Sprinting,F,Weights,416,4.01,,,,3,4,5,3,3,12,follicular
+14/01/2026,2,Wed,P02,Sprinting,F,Speed endurance,485,3.74,39.3,566,707,,,,,,13,follicular
+15/01/2026,2,Thu,P02,Sprinting,F,Weights,389,,,,,3,4,2,4,4,14,ovulatory
+16/01/2026,2,Fri,P02,Sprinting,F,Speed (short),330,3.57,40.8,577,701,4,3,2,4,3,15,ovulatory
+17/01/2026,2,Sat,P02,Sprinting,F,Technical,293,4.3,,,,4,5,3,4,2,16,luteal
+18/01/2026,2,Sun,P02,Sprinting,F,Off,0,4.17,,,,3,4,4,3,3,17,luteal
+19/01/2026,3,Mon,P02,Sprinting,F,Speed,452,4.14,44.5,602,608,4,3,3,4,3,18,luteal
+20/01/2026,3,Tue,P02,Sprinting,F,Weights,378,4.01,,,,3,4,3,4,4,19,luteal
+21/01/2026,3,Wed,P02,Sprinting,F,Speed endurance,617,5.97,42.8,591,720,4,3,3,3,4,20,luteal
+22/01/2026,3,Thu,P02,Sprinting,F,Weights,357,3.9,,,,3,4,3,5,3,21,luteal
+23/01/2026,3,Fri,P02,Sprinting,F,Speed (short),257,4.51,40.3,573,716,3,3,2,5,3,22,luteal
+24/01/2026,3,Sat,P02,Sprinting,F,Technical,275,4.09,,,,3,4,2,5,3,23,luteal
+25/01/2026,3,Sun,P02,Sprinting,F,Off,0,4.12,,,,4,5,3,5,3,24,luteal
+26/01/2026,4,Mon,P02,Sprinting,F,Speed,433,4.21,43.2,594,710,,,,,,25,luteal
+27/01/2026,4,Tue,P02,Sprinting,F,Weights,420,3.96,,,,3,4,3,4,4,26,luteal
+28/01/2026,4,Wed,P02,Sprinting,F,Speed endurance,517,3.44,40.8,577,750,3,3,3,3,3,27,luteal
+29/01/2026,4,Thu,P02,Sprinting,F,Weights,428,4.15,,,,3,4,2,4,3,28,luteal
+30/01/2026,4,Fri,P02,Sprinting,F,Speed (short),336,4.31,40.3,573,710,4,3,3,5,3,29,luteal
+31/01/2026,4,Sat,P02,Sprinting,F,Technical,305,4.11,,,,3,3,4,4,3,30,luteal
+01/02/2026,4,Sun,P02,Sprinting,F,Off,0,4.15,,,,4,4,3,4,4,31,luteal
+02/02/2026,5,Mon,P02,Sprinting,F,Speed,460,4.64,41.8,584,725,5,4,4,4,3,1,menstrual
+03/02/2026,5,Tue,P02,Sprinting,F,Weights,381,4.21,,,,3,4,3,3,4,2,menstrual
+04/02/2026,5,Wed,P02,Sprinting,F,Speed endurance,469,,40.7,576,758,3,4,3,4,2,3,menstrual
+05/02/2026,5,Thu,P02,Sprinting,F,Weights,292,4.32,,,,3,4,3,4,3,4,menstrual
+06/02/2026,5,Fri,P02,Sprinting,F,Speed (short),278,3.72,41.3,581,702,4,4,3,4,4,5,menstrual
+07/02/2026,5,Sat,P02,Sprinting,F,Technical,239,3.64,,,,3,4,3,5,3,6,follicular
+08/02/2026,5,Sun,P02,Sprinting,F,Off,0,4.2,,,,4,4,4,3,4,7,follicular
+09/02/2026,6,Mon,P02,Sprinting,F,Speed,441,3.66,39.9,571,717,4,4,3,4,3,8,follicular
+10/02/2026,6,Tue,P02,Sprinting,F,Weights,371,3.48,,,,4,3,3,3,3,9,follicular
+11/02/2026,6,Wed,P02,Sprinting,F,Speed endurance,535,3.74,41.8,584,745,4,4,4,4,4,10,follicular
+12/02/2026,6,Thu,P02,Sprinting,F,Weights,443,3.46,,,,3,4,3,4,3,11,follicular
+13/02/2026,6,Fri,P02,Sprinting,F,Speed (short),366,,41.4,581,724,3,3,3,4,4,12,follicular
+14/02/2026,6,Sat,P02,Sprinting,F,Competition,557,4.21,,,,3,4,3,5,4,13,follicular
+15/02/2026,6,Sun,P02,Sprinting,F,Off,0,3.89,,,,3,4,3,3,3,14,ovulatory
+16/02/2026,7,Mon,P02,Sprinting,F,Speed,477,4.0,41.9,585,715,4,4,3,3,4,15,ovulatory
+17/02/2026,7,Tue,P02,Sprinting,F,Weights,412,4.04,,,,2,5,4,4,2,16,luteal
+18/02/2026,7,Wed,P02,Sprinting,F,Speed endurance,514,4.03,41.4,581,654,3,4,4,5,3,17,luteal
+19/02/2026,7,Thu,P02,Sprinting,F,Weights,450,3.71,,,,3,3,2,4,3,18,luteal
+20/02/2026,7,Fri,P02,Sprinting,F,Speed (short),334,,42.7,590,679,4,3,3,4,3,19,luteal
+21/02/2026,7,Sat,P02,Sprinting,F,Technical,236,3.88,,,,3,3,3,3,4,20,luteal
+22/02/2026,7,Sun,P02,Sprinting,F,Off,0,3.86,,,,4,3,3,4,3,21,luteal
+23/02/2026,8,Mon,P02,Sprinting,F,Speed,410,3.83,44.1,600,607,3,5,5,4,4,22,luteal
+24/02/2026,8,Tue,P02,Sprinting,F,Weights,440,4.38,,,,4,3,4,3,3,23,luteal
+25/02/2026,8,Wed,P02,Sprinting,F,Speed endurance,504,4.15,41.3,581,708,,,,,,24,luteal
+26/02/2026,8,Thu,P02,Sprinting,F,Weights,397,3.84,,,,3,4,3,3,4,25,luteal
+27/02/2026,8,Fri,P02,Sprinting,F,Speed (short),274,4.1,38.2,558,824,3,4,3,4,3,26,luteal
+28/02/2026,8,Sat,P02,Sprinting,F,Competition,619,4.63,,,,,,,,,27,luteal
+01/03/2026,8,Sun,P02,Sprinting,F,Off,0,,,,,2,3,3,5,3,1,menstrual
+02/03/2026,9,Mon,P02,Sprinting,F,Speed,413,3.77,43.9,598,599,3,3,3,5,3,2,menstrual
+03/03/2026,9,Tue,P02,Sprinting,F,Weights,441,3.97,,,,3,4,3,5,3,3,menstrual
+04/03/2026,9,Wed,P02,Sprinting,F,Speed endurance,486,4.03,42.4,588,706,3,4,2,4,4,4,menstrual
+05/03/2026,9,Thu,P02,Sprinting,F,Weights,394,3.49,,,,4,3,2,4,4,5,menstrual
+06/03/2026,9,Fri,P02,Sprinting,F,Speed (short),320,3.9,41.8,584,622,3,3,3,4,4,6,follicular
+07/03/2026,9,Sat,P02,Sprinting,F,Technical,243,3.86,,,,4,3,3,4,3,7,follicular
+08/03/2026,9,Sun,P02,Sprinting,F,Off,0,4.23,,,,4,3,3,4,3,8,follicular
+09/03/2026,10,Mon,P02,Sprinting,F,Speed,528,4.03,35.9,541,792,4,4,4,4,4,9,follicular
+10/03/2026,10,Tue,P02,Sprinting,F,Weights,432,4.23,,,,,,,,,10,follicular
+11/03/2026,10,Wed,P02,Sprinting,F,Speed endurance,540,3.87,41.4,581,618,4,4,4,4,4,11,follicular
+12/03/2026,10,Thu,P02,Sprinting,F,Weights,438,4.33,,,,4,4,4,4,4,12,follicular
+13/03/2026,10,Fri,P02,Sprinting,F,Speed (short),294,4.58,42.0,585,683,4,4,4,4,4,13,follicular
+14/03/2026,10,Sat,P02,Sprinting,F,Technical,278,4.72,,,,4,4,4,4,4,14,ovulatory
+15/03/2026,10,Sun,P02,Sprinting,F,Off,0,4.7,,,,4,4,4,4,4,15,ovulatory
+16/03/2026,11,Mon,P02,Sprinting,F,Speed,482,3.72,42.8,591,680,4,4,4,4,4,16,luteal
+17/03/2026,11,Tue,P02,Sprinting,F,Weights,413,3.62,,,,4,4,4,4,4,17,luteal
+18/03/2026,11,Wed,P02,Sprinting,F,Speed endurance,552,4.33,39.3,566,633,4,4,4,4,4,18,luteal
+19/03/2026,11,Thu,P02,Sprinting,F,Weights,347,4.11,,,,4,4,4,4,4,19,luteal
+20/03/2026,11,Fri,P02,Sprinting,F,Speed (short),275,3.79,39.2,566,721,,,,,,20,luteal
+21/03/2026,11,Sat,P02,Sprinting,F,Technical,247,4.08,,,,4,4,4,4,4,21,luteal
+22/03/2026,11,Sun,P02,Sprinting,F,Off,0,3.8,,,,4,4,4,4,4,22,luteal
+23/03/2026,12,Mon,P02,Sprinting,F,Speed,478,4.63,40.1,572,623,4,4,4,4,4,23,luteal
+24/03/2026,12,Tue,P02,Sprinting,F,Weights,357,4.43,,,,4,4,4,4,4,24,luteal
+25/03/2026,12,Wed,P02,Sprinting,F,Speed endurance,525,3.79,41.0,578,613,4,4,4,4,4,25,luteal
+26/03/2026,12,Thu,P02,Sprinting,F,Weights,411,4.08,,,,,,,,,26,luteal
+27/03/2026,12,Fri,P02,Sprinting,F,Speed (short),288,4.0,41.4,581,700,4,4,4,4,4,1,menstrual
+28/03/2026,12,Sat,P02,Sprinting,F,Competition,681,3.88,,,,4,4,4,4,4,2,menstrual
+29/03/2026,12,Sun,P02,Sprinting,F,Off,0,4.36,,,,4,4,4,4,4,3,menstrual
+30/03/2026,13,Mon,P02,Sprinting,F,Speed,433,,42.4,588,674,4,4,4,4,4,4,menstrual
+31/03/2026,13,Tue,P02,Sprinting,F,Weights,400,4.01,,,,4,4,4,4,4,5,menstrual
+01/04/2026,13,Wed,P02,Sprinting,F,Speed endurance,568,4.25,40.3,573,675,4,4,4,4,4,6,follicular
+02/04/2026,13,Thu,P02,Sprinting,F,Weights,402,4.46,,,,4,4,4,4,4,7,follicular
+03/04/2026,13,Fri,P02,Sprinting,F,Speed (short),317,4.8,43.2,594,701,4,4,4,4,4,8,follicular
+04/04/2026,13,Sat,P02,Sprinting,F,Technical,253,4.24,,,,4,4,4,4,4,9,follicular
+05/04/2026,13,Sun,P02,Sprinting,F,Off,0,4.41,,,,4,4,4,4,4,10,follicular
+06/04/2026,14,Mon,P02,Sprinting,F,Speed,487,4.54,43.7,597,663,4,4,5,4,3,11,follicular
+07/04/2026,14,Tue,P02,Sprinting,F,Weights,422,4.32,,,,4,3,3,5,3,12,follicular
+08/04/2026,14,Wed,P02,Sprinting,F,Speed endurance,569,3.66,40.9,578,740,3,3,4,3,3,13,follicular
+09/04/2026,14,Thu,P02,Sprinting,F,Weights,379,3.78,,,,4,4,5,4,3,14,ovulatory
+10/04/2026,14,Fri,P02,Sprinting,F,Speed (short),323,3.84,40.9,577,731,,,,,,15,ovulatory
+11/04/2026,14,Sat,P02,Sprinting,F,Technical,269,3.99,,,,4,3,3,4,4,16,luteal
+12/04/2026,14,Sun,P02,Sprinting,F,Off,0,3.78,,,,4,4,4,4,4,17,luteal
+13/04/2026,15,Mon,P02,Sprinting,F,Speed,444,,42.7,590,618,4,4,4,4,3,18,luteal
+14/04/2026,15,Tue,P02,Sprinting,F,Weights,384,3.59,,,,4,4,3,4,3,19,luteal
+15/04/2026,15,Wed,P02,Sprinting,F,Speed endurance,532,3.79,40.9,578,687,4,5,3,5,4,20,luteal
+16/04/2026,15,Thu,P02,Sprinting,F,Weights,448,4.0,,,,3,4,3,4,3,21,luteal
+17/04/2026,15,Fri,P02,Sprinting,F,Speed (short),278,3.56,38.0,557,739,3,4,3,4,2,22,luteal
+18/04/2026,15,Sat,P02,Sprinting,F,Technical,279,,,,,5,2,3,4,3,23,luteal
+19/04/2026,15,Sun,P02,Sprinting,F,Off,0,3.9,,,,3,4,3,3,3,24,luteal
+20/04/2026,16,Mon,P02,Sprinting,F,Speed,489,3.79,40.6,575,720,4,4,4,4,4,25,luteal
+21/04/2026,16,Tue,P02,Sprinting,F,Weights,358,4.42,,,,4,4,3,3,3,26,luteal
+22/04/2026,16,Wed,P02,Sprinting,F,Speed endurance,547,4.86,41.9,584,658,3,3,4,4,3,27,luteal
+23/04/2026,16,Thu,P02,Sprinting,F,Weights,370,4.04,,,,4,4,3,4,4,28,luteal
+24/04/2026,16,Fri,P02,Sprinting,F,Speed (short),276,3.96,40.1,572,770,3,4,3,3,4,1,menstrual
+25/04/2026,16,Sat,P02,Sprinting,F,Technical,290,4.07,,,,2,4,3,3,3,2,menstrual
+26/04/2026,16,Sun,P02,Sprinting,F,Off,0,4.54,,,,4,3,4,4,4,3,menstrual
+05/01/2026,1,Mon,P03,Weightlifting,M,Snatch / squat,496,3.53,51.4,648,735,4,3,4,4,5,,
+06/01/2026,1,Tue,P03,Weightlifting,M,Clean & jerk,469,4.03,,,,4,4,3,4,3,,
+07/01/2026,1,Wed,P03,Weightlifting,M,Light technique,288,3.91,50.8,644,650,,,,,,,
+08/01/2026,1,Thu,P03,Weightlifting,M,Squat / pulls,455,3.49,,,,4,3,4,4,3,,
+09/01/2026,1,Fri,P03,Weightlifting,M,Snatch / C&J,388,3.61,52.2,652,695,4,4,4,3,3,,
+10/01/2026,1,Sat,P03,Weightlifting,M,Max-out,645,3.98,,,,4,3,4,5,3,,
+11/01/2026,1,Sun,P03,Weightlifting,M,Off,0,,,,,3,3,4,4,4,,
+12/01/2026,2,Mon,P03,Weightlifting,M,Snatch / squat,471,3.84,49.7,636,765,4,3,4,4,4,,
+13/01/2026,2,Tue,P03,Weightlifting,M,Clean & jerk,578,3.75,,,,3,3,4,3,4,,
+14/01/2026,2,Wed,P03,Weightlifting,M,Light technique,304,3.98,52.9,657,637,4,4,3,4,4,,
+15/01/2026,2,Thu,P03,Weightlifting,M,Squat / pulls,585,3.97,,,,4,4,3,4,3,,
+16/01/2026,2,Fri,P03,Weightlifting,M,Snatch / C&J,516,3.29,52.8,656,761,4,3,4,4,4,,
+17/01/2026,2,Sat,P03,Weightlifting,M,Max-out,472,3.6,,,,3,3,3,5,3,,
+18/01/2026,2,Sun,P03,Weightlifting,M,Off,0,3.52,,,,4,3,3,5,3,,
+19/01/2026,3,Mon,P03,Weightlifting,M,Snatch / squat,571,3.98,53.6,661,683,5,3,4,4,4,,
+20/01/2026,3,Tue,P03,Weightlifting,M,Clean & jerk,478,4.05,,,,3,3,4,4,4,,
+21/01/2026,3,Wed,P03,Weightlifting,M,Light technique,295,3.41,52.9,657,713,4,4,4,3,4,,
+22/01/2026,3,Thu,P03,Weightlifting,M,Squat / pulls,625,3.61,,,,3,3,4,2,4,,
+23/01/2026,3,Fri,P03,Weightlifting,M,Snatch / C&J,421,3.36,50.8,643,716,4,3,4,4,4,,
+24/01/2026,3,Sat,P03,Weightlifting,M,Max-out,475,3.37,,,,5,3,4,4,3,,
+25/01/2026,3,Sun,P03,Weightlifting,M,Off,0,3.86,,,,,,,,,,
+26/01/2026,4,Mon,P03,Weightlifting,M,Snatch / squat,509,4.04,55.5,673,580,5,3,3,4,3,,
+27/01/2026,4,Tue,P03,Weightlifting,M,Clean & jerk,553,3.51,,,,4,4,3,3,4,,
+28/01/2026,4,Wed,P03,Weightlifting,M,Light technique,361,3.19,51.3,647,695,3,3,2,4,3,,
+29/01/2026,4,Thu,P03,Weightlifting,M,Squat / pulls,505,3.59,,,,5,4,4,3,4,,
+30/01/2026,4,Fri,P03,Weightlifting,M,Snatch / C&J,454,3.62,52.0,651,585,3,4,3,5,3,,
+31/01/2026,4,Sat,P03,Weightlifting,M,Max-out,651,3.75,,,,4,3,4,4,3,,
+01/02/2026,4,Sun,P03,Weightlifting,M,Off,0,3.46,,,,3,3,3,4,2,,
+02/02/2026,5,Mon,P03,Weightlifting,M,Snatch / squat,590,3.93,57.8,686,688,5,3,4,4,3,,
+03/02/2026,5,Tue,P03,Weightlifting,M,Clean & jerk,495,3.73,,,,3,3,3,4,4,,
+04/02/2026,5,Wed,P03,Weightlifting,M,Light technique,288,3.78,51.2,646,716,4,3,4,3,4,,
+05/02/2026,5,Thu,P03,Weightlifting,M,Squat / pulls,632,3.9,,,,4,3,4,4,4,,
+06/02/2026,5,Fri,P03,Weightlifting,M,Snatch / C&J,510,3.5,51.0,645,747,4,5,5,5,3,,
+07/02/2026,5,Sat,P03,Weightlifting,M,Max-out,583,3.58,,,,3,3,5,4,3,,
+08/02/2026,5,Sun,P03,Weightlifting,M,Off,0,3.97,,,,3,4,2,4,3,,
+09/02/2026,6,Mon,P03,Weightlifting,M,Snatch / squat,787,3.93,54.0,664,688,5,4,4,5,3,,
+10/02/2026,6,Tue,P03,Weightlifting,M,Clean & jerk,702,3.82,,,,4,4,3,4,3,,
+11/02/2026,6,Wed,P03,Weightlifting,M,Light technique,349,3.22,51.5,648,656,,,,,,,
+12/02/2026,6,Thu,P03,Weightlifting,M,Squat / pulls,705,3.71,,,,3,3,4,5,3,,
+13/02/2026,6,Fri,P03,Weightlifting,M,Snatch / C&J,675,4.37,50.5,642,722,3,4,2,5,4,,
+14/02/2026,6,Sat,P03,Weightlifting,M,Max-out,719,4.13,,,,3,4,3,4,4,,
+15/02/2026,6,Sun,P03,Weightlifting,M,Off,0,3.95,,,,3,4,2,4,4,,
+16/02/2026,7,Mon,P03,Weightlifting,M,Snatch / squat,766,3.99,49.3,634,708,4,4,3,5,4,,
+17/02/2026,7,Tue,P03,Weightlifting,M,Clean & jerk,731,3.65,,,,4,4,2,5,4,,
+18/02/2026,7,Wed,P03,Weightlifting,M,Light technique,450,3.94,49.8,637,723,3,3,4,4,3,,
+19/02/2026,7,Thu,P03,Weightlifting,M,Squat / pulls,940,3.88,,,,3,4,3,4,4,,
+20/02/2026,7,Fri,P03,Weightlifting,M,Snatch / C&J,660,3.96,48.2,627,771,4,3,2,4,5,,
+21/02/2026,7,Sat,P03,Weightlifting,M,Max-out,727,3.78,,,,3,3,3,4,3,,
+22/02/2026,7,Sun,P03,Weightlifting,M,Off,0,4.06,,,,3,4,3,4,3,,
+23/02/2026,8,Mon,P03,Weightlifting,M,Snatch / squat,673,3.43,48.9,631,784,4,4,3,5,3,,
+24/02/2026,8,Tue,P03,Weightlifting,M,Clean & jerk,679,3.5,,,,5,4,3,4,3,,
+25/02/2026,8,Wed,P03,Weightlifting,M,Light technique,433,3.98,52.0,651,695,4,3,3,4,3,,
+26/02/2026,8,Thu,P03,Weightlifting,M,Squat / pulls,836,4.0,,,,,,,,,,
+27/02/2026,8,Fri,P03,Weightlifting,M,Snatch / C&J,742,4.02,48.1,626,763,3,4,2,4,3,,
+28/02/2026,8,Sat,P03,Weightlifting,M,Max-out,849,3.73,,,,2,4,3,3,4,,
+01/03/2026,8,Sun,P03,Weightlifting,M,Off,0,3.92,,,,2,4,2,4,4,,
+02/03/2026,9,Mon,P03,Weightlifting,M,Snatch / squat,716,3.45,47.4,622,782,3,4,2,4,4,,
+03/03/2026,9,Tue,P03,Weightlifting,M,Clean & jerk,683,4.18,,,,3,4,3,5,4,,
+04/03/2026,9,Wed,P03,Weightlifting,M,Light technique,414,4.04,51.6,649,795,2,3,3,4,4,,
+05/03/2026,9,Thu,P03,Weightlifting,M,Squat / pulls,730,4.09,,,,4,3,2,4,3,,
+06/03/2026,9,Fri,P03,Weightlifting,M,Snatch / C&J,655,4.1,48.9,632,806,3,3,3,3,3,,
+07/03/2026,9,Sat,P03,Weightlifting,M,Max-out,728,3.99,,,,3,3,3,4,3,,
+08/03/2026,9,Sun,P03,Weightlifting,M,Off,0,3.59,,,,3,3,2,5,3,,
+09/03/2026,10,Mon,P03,Weightlifting,M,Snatch / squat,268,3.8,55.8,675,606,4,3,4,3,2,,
+10/03/2026,10,Tue,P03,Weightlifting,M,Clean & jerk,275,4.12,,,,4,4,5,4,3,,
+11/03/2026,10,Wed,P03,Weightlifting,M,Light technique,206,4.2,53.9,663,658,5,3,3,4,3,,
+12/03/2026,10,Thu,P03,Weightlifting,M,Squat / pulls,376,3.93,,,,4,4,5,4,3,,
+13/03/2026,10,Fri,P03,Weightlifting,M,Snatch / C&J,359,4.08,53.7,662,617,4,4,5,4,4,,
+14/03/2026,10,Sat,P03,Weightlifting,M,Max-out,296,4.41,,,,4,4,4,4,3,,
+15/03/2026,10,Sun,P03,Weightlifting,M,Off,0,4.04,,,,4,3,4,4,3,,
+16/03/2026,11,Mon,P03,Weightlifting,M,Snatch / squat,471,4.23,53.5,661,655,4,4,4,4,3,,
+17/03/2026,11,Tue,P03,Weightlifting,M,Clean & jerk,422,4.5,,,,5,4,5,5,4,,
+18/03/2026,11,Wed,P03,Weightlifting,M,Light technique,304,3.82,56.0,676,682,3,3,4,4,4,,
+19/03/2026,11,Thu,P03,Weightlifting,M,Squat / pulls,510,3.65,,,,5,4,5,4,2,,
+20/03/2026,11,Fri,P03,Weightlifting,M,Snatch / C&J,545,,56.3,678,677,3,3,4,4,4,,
+21/03/2026,11,Sat,P03,Weightlifting,M,Max-out,541,3.9,,,,4,4,4,4,4,,
+22/03/2026,11,Sun,P03,Weightlifting,M,Off,0,3.45,,,,,,,,,,
+23/03/2026,12,Mon,P03,Weightlifting,M,Snatch / squat,521,,50.7,643,617,4,4,3,5,4,,
+24/03/2026,12,Tue,P03,Weightlifting,M,Clean & jerk,478,3.96,,,,4,4,3,4,4,,
+25/03/2026,12,Wed,P03,Weightlifting,M,Light technique,336,3.81,50.6,642,736,4,4,4,4,4,,
+26/03/2026,12,Thu,P03,Weightlifting,M,Squat / pulls,467,3.56,,,,,,,,,,
+27/03/2026,12,Fri,P03,Weightlifting,M,Snatch / C&J,551,3.33,52.5,654,616,4,4,4,5,3,,
+28/03/2026,12,Sat,P03,Weightlifting,M,Max-out,545,4.05,,,,3,3,5,5,3,,
+29/03/2026,12,Sun,P03,Weightlifting,M,Off,0,3.62,,,,3,2,4,4,3,,
+30/03/2026,13,Mon,P03,Weightlifting,M,Snatch / squat,540,3.86,50.0,639,672,4,4,5,4,4,,
+31/03/2026,13,Tue,P03,Weightlifting,M,Clean & jerk,536,3.51,,,,3,4,4,4,3,,
+01/04/2026,13,Wed,P03,Weightlifting,M,Light technique,345,4.08,52.9,657,672,3,3,5,4,4,,
+02/04/2026,13,Thu,P03,Weightlifting,M,Squat / pulls,602,4.2,,,,4,3,5,4,4,,
+03/04/2026,13,Fri,P03,Weightlifting,M,Snatch / C&J,497,3.78,52.1,652,726,4,3,4,4,4,,
+04/04/2026,13,Sat,P03,Weightlifting,M,Max-out,664,3.58,,,,4,5,4,4,4,,
+05/04/2026,13,Sun,P03,Weightlifting,M,Off,0,3.39,,,,4,4,3,4,4,,
+06/04/2026,14,Mon,P03,Weightlifting,M,Snatch / squat,432,3.93,57.3,684,592,4,4,4,4,4,,
+07/04/2026,14,Tue,P03,Weightlifting,M,Clean & jerk,515,4.1,,,,4,4,4,4,4,,
+08/04/2026,14,Wed,P03,Weightlifting,M,Light technique,325,3.56,52.3,653,663,4,3,3,4,4,,
+09/04/2026,14,Thu,P03,Weightlifting,M,Squat / pulls,605,3.88,,,,3,4,4,3,4,,
+10/04/2026,14,Fri,P03,Weightlifting,M,Snatch / C&J,577,3.78,53.6,661,712,4,3,3,4,3,,
+11/04/2026,14,Sat,P03,Weightlifting,M,Max-out,591,3.64,,,,3,3,2,4,4,,
+12/04/2026,14,Sun,P03,Weightlifting,M,Off,0,3.81,,,,,,,,,,
+13/04/2026,15,Mon,P03,Weightlifting,M,Snatch / squat,532,3.83,54.3,665,673,,,,,,,
+14/04/2026,15,Tue,P03,Weightlifting,M,Clean & jerk,597,3.94,,,,4,3,4,3,4,,
+15/04/2026,15,Wed,P03,Weightlifting,M,Light technique,328,3.66,51.0,645,664,4,4,4,4,4,,
+16/04/2026,15,Thu,P03,Weightlifting,M,Squat / pulls,584,3.91,,,,4,3,4,5,3,,
+17/04/2026,15,Fri,P03,Weightlifting,M,Snatch / C&J,515,3.88,51.8,650,687,3,2,3,4,4,,
+18/04/2026,15,Sat,P03,Weightlifting,M,Max-out,547,3.97,,,,3,3,3,3,3,,
+19/04/2026,15,Sun,P03,Weightlifting,M,Off,0,3.87,,,,3,4,2,4,3,,
+20/04/2026,16,Mon,P03,Weightlifting,M,Snatch / squat,483,3.64,48.6,629,673,3,3,4,3,4,,
+21/04/2026,16,Tue,P03,Weightlifting,M,Clean & jerk,343,3.58,,,,3,4,4,5,3,,
+22/04/2026,16,Wed,P03,Weightlifting,M,Light technique,269,3.57,51.1,645,719,4,3,4,4,4,,
+23/04/2026,16,Thu,P03,Weightlifting,M,Squat / pulls,532,3.66,,,,4,4,5,4,3,,
+24/04/2026,16,Fri,P03,Weightlifting,M,Snatch / C&J,477,3.72,50.7,643,648,3,4,4,3,3,,
+25/04/2026,16,Sat,P03,Weightlifting,M,Max-out,523,3.68,,,,4,3,4,4,3,,
+26/04/2026,16,Sun,P03,Weightlifting,M,Off,0,3.77,,,,4,4,4,4,4,,
+05/01/2026,1,Mon,P04,Volleyball,F,Training,283,3.89,35.6,539,752,3,3,3,4,4,6,follicular
+06/01/2026,1,Tue,P04,Volleyball,F,Training,503,4.37,,,,4,4,5,4,4,7,follicular
+07/01/2026,1,Wed,P04,Volleyball,F,Training,584,4.55,,,,3,3,2,4,5,8,follicular
+08/01/2026,1,Thu,P04,Volleyball,F,Training,364,4.5,36.1,542,839,3,3,3,4,5,9,follicular
+09/01/2026,1,Fri,P04,Volleyball,F,Training (MD-1),249,3.7,,,,3,3,3,5,5,10,follicular
+10/01/2026,1,Sat,P04,Volleyball,F,Match,637,4.26,,,,4,3,4,5,4,11,follicular
+11/01/2026,1,Sun,P04,Volleyball,F,Off,0,4.03,,,,3,4,3,5,4,12,follicular
+12/01/2026,2,Mon,P04,Volleyball,F,Training,343,4.08,38.7,562,675,4,4,3,4,5,13,follicular
+13/01/2026,2,Tue,P04,Volleyball,F,Training,476,3.94,,,,4,4,5,5,4,14,ovulatory
+14/01/2026,2,Wed,P04,Volleyball,F,Training,541,3.59,,,,3,4,4,4,4,15,ovulatory
+15/01/2026,2,Thu,P04,Volleyball,F,Training,437,3.71,36.2,543,772,3,4,3,3,4,16,luteal
+16/01/2026,2,Fri,P04,Volleyball,F,Training (MD-1),237,3.57,,,,3,3,3,4,4,17,luteal
+17/01/2026,2,Sat,P04,Volleyball,F,Match,731,4.44,,,,4,4,4,4,4,18,luteal
+18/01/2026,2,Sun,P04,Volleyball,F,Off,0,3.87,,,,3,4,4,4,4,19,luteal
+19/01/2026,3,Mon,P04,Volleyball,F,Training,326,,37.8,555,713,4,4,4,4,3,20,luteal
+20/01/2026,3,Tue,P04,Volleyball,F,Training,558,4.1,,,,4,3,3,5,4,21,luteal
+21/01/2026,3,Wed,P04,Volleyball,F,Training,509,4.72,,,,4,3,3,5,3,22,luteal
+22/01/2026,3,Thu,P04,Volleyball,F,Training,393,4.28,35.7,540,764,2,4,3,4,4,23,luteal
+23/01/2026,3,Fri,P04,Volleyball,F,Training (MD-1),230,4.27,,,,4,3,3,4,5,24,luteal
+24/01/2026,3,Sat,P04,Volleyball,F,Match,601,4.21,,,,4,3,4,4,4,25,luteal
+25/01/2026,3,Sun,P04,Volleyball,F,Off,0,4.37,,,,3,3,4,4,4,26,luteal
+26/01/2026,4,Mon,P04,Volleyball,F,Training,339,4.15,37.7,554,750,5,4,4,4,5,27,luteal
+27/01/2026,4,Tue,P04,Volleyball,F,Training,422,3.91,,,,3,3,4,4,3,28,luteal
+28/01/2026,4,Wed,P04,Volleyball,F,Training,507,4.21,,,,3,4,4,4,4,29,luteal
+29/01/2026,4,Thu,P04,Volleyball,F,Training,389,4.06,35.3,537,801,4,4,3,4,4,1,menstrual
+30/01/2026,4,Fri,P04,Volleyball,F,Training (MD-1),223,4.03,,,,3,4,2,5,5,2,menstrual
+31/01/2026,4,Sat,P04,Volleyball,F,Match,652,3.98,,,,4,3,4,5,5,3,menstrual
+01/02/2026,4,Sun,P04,Volleyball,F,Off,0,3.93,,,,3,3,3,4,4,4,menstrual
+02/02/2026,5,Mon,P04,Volleyball,F,Training,305,4.52,36.6,546,732,4,4,3,5,4,5,menstrual
+03/02/2026,5,Tue,P04,Volleyball,F,Training,454,,,,,3,4,3,3,4,6,follicular
+04/02/2026,5,Wed,P04,Volleyball,F,Training,514,4.44,,,,4,4,4,4,4,7,follicular
+05/02/2026,5,Thu,P04,Volleyball,F,Training,410,3.96,37.3,552,758,3,3,4,4,4,8,follicular
+06/02/2026,5,Fri,P04,Volleyball,F,Training (MD-1),222,3.98,,,,3,4,3,3,4,9,follicular
+07/02/2026,5,Sat,P04,Volleyball,F,Match,651,4.42,,,,3,3,5,4,4,10,follicular
+08/02/2026,5,Sun,P04,Volleyball,F,Off,0,3.82,,,,4,4,3,4,4,11,follicular
+09/02/2026,6,Mon,P04,Volleyball,F,Training,314,4.13,38.3,559,710,4,4,3,4,5,12,follicular
+10/02/2026,6,Tue,P04,Volleyball,F,Training,512,3.9,,,,4,3,5,4,5,13,follicular
+11/02/2026,6,Wed,P04,Volleyball,F,Training,526,4.33,,,,2,4,3,4,5,14,ovulatory
+12/02/2026,6,Thu,P04,Volleyball,F,Training,334,3.99,37.0,549,738,4,4,3,4,5,15,ovulatory
+13/02/2026,6,Fri,P04,Volleyball,F,Training (MD-1),246,4.13,,,,3,4,4,4,4,16,luteal
+14/02/2026,6,Sat,P04,Volleyball,F,Match,667,3.94,,,,4,3,5,4,4,17,luteal
+15/02/2026,6,Sun,P04,Volleyball,F,Off,0,4.58,,,,3,4,3,4,4,18,luteal
+16/02/2026,7,Mon,P04,Volleyball,F,Training,343,4.38,38.7,562,768,3,4,4,4,4,19,luteal
+17/02/2026,7,Tue,P04,Volleyball,F,Training,447,4.03,,,,5,3,4,5,4,20,luteal
+18/02/2026,7,Wed,P04,Volleyball,F,Training,510,4.04,,,,3,3,3,4,4,21,luteal
+19/02/2026,7,Thu,P04,Volleyball,F,Training,322,4.25,37.9,556,795,,,,,,22,luteal
+20/02/2026,7,Fri,P04,Volleyball,F,Training (MD-1),200,4.06,,,,4,4,4,4,4,23,luteal
+21/02/2026,7,Sat,P04,Volleyball,F,Match,605,4.06,,,,4,4,5,4,4,24,luteal
+22/02/2026,7,Sun,P04,Volleyball,F,Off,0,3.82,,,,3,4,3,4,5,25,luteal
+23/02/2026,8,Mon,P04,Volleyball,F,Training,353,3.5,38.2,558,641,5,4,4,4,4,26,luteal
+24/02/2026,8,Tue,P04,Volleyball,F,Training,403,3.46,,,,3,4,4,3,5,27,luteal
+25/02/2026,8,Wed,P04,Volleyball,F,Training,494,3.96,,,,4,4,4,5,4,1,menstrual
+26/02/2026,8,Thu,P04,Volleyball,F,Training,395,,36.6,546,767,3,4,3,3,4,2,menstrual
+27/02/2026,8,Fri,P04,Volleyball,F,Training (MD-1),179,4.01,,,,,,,,,3,menstrual
+28/02/2026,8,Sat,P04,Volleyball,F,Match,610,4.06,,,,3,3,4,4,4,4,menstrual
+01/03/2026,8,Sun,P04,Volleyball,F,Off,0,3.69,,,,3,4,2,4,4,5,menstrual
+02/03/2026,9,Mon,P04,Volleyball,F,Training,345,,36.7,547,748,3,2,4,4,3,6,follicular
+03/03/2026,9,Tue,P04,Volleyball,F,Training,509,4.34,,,,3,4,3,5,4,7,follicular
+04/03/2026,9,Wed,P04,Volleyball,F,Training,491,,,,,,,,,,8,follicular
+05/03/2026,9,Thu,P04,Volleyball,F,Training,392,3.9,37.4,552,719,3,2,4,4,3,9,follicular
+06/03/2026,9,Fri,P04,Volleyball,F,Training (MD-1),234,,,,,4,4,4,4,5,10,follicular
+07/03/2026,9,Sat,P04,Volleyball,F,Match,640,,,,,,,,,,11,follicular
+08/03/2026,9,Sun,P04,Volleyball,F,Off,0,4.14,,,,3,4,4,4,4,12,follicular
+09/03/2026,10,Mon,P04,Volleyball,F,Training,321,3.93,37.7,555,659,3,4,3,3,5,13,follicular
+10/03/2026,10,Tue,P04,Volleyball,F,Training,493,3.97,,,,4,3,4,5,5,14,ovulatory
+11/03/2026,10,Wed,P04,Volleyball,F,Training,588,4.25,,,,3,3,4,4,3,15,ovulatory
+12/03/2026,10,Thu,P04,Volleyball,F,Training,415,,36.0,542,751,2,4,4,4,5,16,luteal
+13/03/2026,10,Fri,P04,Volleyball,F,Training (MD-1),210,4.22,,,,3,4,4,5,4,17,luteal
+14/03/2026,10,Sat,P04,Volleyball,F,Match,799,,,,,4,5,3,4,5,18,luteal
+15/03/2026,10,Sun,P04,Volleyball,F,Off,0,,,,,,,,,,19,luteal
+16/03/2026,11,Mon,P04,Volleyball,F,Training,287,,34.6,531,729,,,,,,20,luteal
+17/03/2026,11,Tue,P04,Volleyball,F,Training,510,,,,,,,,,,21,luteal
+18/03/2026,11,Wed,P04,Volleyball,F,Training,514,,,,,,,,,,22,luteal
+19/03/2026,11,Thu,P04,Volleyball,F,Training,310,,37.2,551,747,2,3,3,4,5,23,luteal
+20/03/2026,11,Fri,P04,Volleyball,F,Training (MD-1),195,3.69,,,,,,,,,24,luteal
+21/03/2026,11,Sat,P04,Volleyball,F,Match,637,,,,,5,4,4,4,4,25,luteal
+22/03/2026,11,Sun,P04,Volleyball,F,Off,0,,,,,3,3,3,5,4,26,luteal
+23/03/2026,12,Mon,P04,Volleyball,F,Training,343,,36.5,545,716,,,,,,27,luteal
+24/03/2026,12,Tue,P04,Volleyball,F,Training,454,,,,,4,3,4,5,4,28,luteal
+25/03/2026,12,Wed,P04,Volleyball,F,Training,520,3.93,,,,,,,,,29,luteal
+26/03/2026,12,Thu,P04,Volleyball,F,Training,373,,36.4,545,777,3,4,3,3,5,30,luteal
+27/03/2026,12,Fri,P04,Volleyball,F,Training (MD-1),206,4.18,,,,,,,,,1,menstrual
+28/03/2026,12,Sat,P04,Volleyball,F,Match,775,4.24,,,,3,3,3,3,4,2,menstrual
+29/03/2026,12,Sun,P04,Volleyball,F,Off,0,,,,,3,4,3,5,5,3,menstrual
+30/03/2026,13,Mon,P04,Volleyball,F,Training,342,3.98,38.5,560,754,,,,,,4,menstrual
+31/03/2026,13,Tue,P04,Volleyball,F,Training,524,,,,,3,3,4,4,5,5,menstrual
+01/04/2026,13,Wed,P04,Volleyball,F,Training,570,,,,,,,,,,6,follicular
+02/04/2026,13,Thu,P04,Volleyball,F,Training,327,3.79,38.0,556,727,2,3,3,4,4,7,follicular
+03/04/2026,13,Fri,P04,Volleyball,F,Training (MD-1),237,4.09,,,,3,4,3,4,5,8,follicular
+04/04/2026,13,Sat,P04,Volleyball,F,Match,668,4.18,,,,3,4,5,4,5,9,follicular
+05/04/2026,13,Sun,P04,Volleyball,F,Off,0,,,,,3,4,3,4,4,10,follicular
+06/04/2026,14,Mon,P04,Volleyball,F,Training,321,4.12,37.6,554,780,4,4,5,5,4,11,follicular
+07/04/2026,14,Tue,P04,Volleyball,F,Training,471,,,,,,,,,,12,follicular
+08/04/2026,14,Wed,P04,Volleyball,F,Training,534,4.15,,,,3,4,3,3,4,13,follicular
+09/04/2026,14,Thu,P04,Volleyball,F,Training,306,,37.0,549,731,3,3,4,5,4,14,ovulatory
+10/04/2026,14,Fri,P04,Volleyball,F,Training (MD-1),249,,,,,3,4,4,4,4,15,ovulatory
+11/04/2026,14,Sat,P04,Volleyball,F,Match,729,,,,,,,,,,16,luteal
+12/04/2026,14,Sun,P04,Volleyball,F,Off,0,4.17,,,,3,3,4,5,4,17,luteal
+13/04/2026,15,Mon,P04,Volleyball,F,Training,297,,37.6,554,765,3,3,4,4,4,18,luteal
+14/04/2026,15,Tue,P04,Volleyball,F,Training,530,4.03,,,,3,4,3,5,4,19,luteal
+15/04/2026,15,Wed,P04,Volleyball,F,Training,554,,,,,3,4,3,4,5,20,luteal
+16/04/2026,15,Thu,P04,Volleyball,F,Training,373,3.65,36.7,547,692,3,4,3,5,4,21,luteal
+17/04/2026,15,Fri,P04,Volleyball,F,Training (MD-1),224,,,,,,,,,,22,luteal
+18/04/2026,15,Sat,P04,Volleyball,F,Match,758,4.22,,,,3,3,4,4,4,23,luteal
+19/04/2026,15,Sun,P04,Volleyball,F,Off,0,3.33,,,,4,4,3,4,4,24,luteal
+20/04/2026,16,Mon,P04,Volleyball,F,Training,319,,36.8,548,747,,,,,,25,luteal
+21/04/2026,16,Tue,P04,Volleyball,F,Training,523,3.79,,,,3,3,3,4,3,26,luteal
+22/04/2026,16,Wed,P04,Volleyball,F,Training,459,4.55,,,,4,3,3,4,3,27,luteal
+23/04/2026,16,Thu,P04,Volleyball,F,Training,357,,38.2,558,731,,,,,,28,luteal
+24/04/2026,16,Fri,P04,Volleyball,F,Training (MD-1),211,4.19,,,,,,,,,29,luteal
+25/04/2026,16,Sat,P04,Volleyball,F,Match,692,4.2,,,,,,,,,1,menstrual
+26/04/2026,16,Sun,P04,Volleyball,F,Off,0,4.13,,,,4,3,3,4,4,2,menstrual

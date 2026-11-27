@@ -1,0 +1,13 @@
+athlete_id,sport,sex,age,contraception
+W01,Soccer,F,23,none
+W02,Soccer,F,26,none
+W03,Soccer,F,21,combined pill
+W04,Soccer,F,24,none
+R01,Distance running,M,27,-
+R02,Distance running,F,22,none
+R03,Distance running,M,25,-
+R04,Distance running,F,29,hormonal IUD
+P01,Sprinting,M,24,-
+P02,Sprinting,F,22,none
+P03,Weightlifting,M,26,-
+P04,Volleyball,F,20,none

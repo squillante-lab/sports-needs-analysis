@@ -1,0 +1,16 @@
+athlete_id,date_from,date_to,category,note
+W01,10/02/2026,13/02/2026,Medical,Sore throat and fever reported on 10 Feb; no training 11-13 Feb
+W03,16/03/2026,29/03/2026,Life,University exam period
+W01,02/03/2026,15/03/2026,Schedule,Two matches a week (cup and league)
+W02,02/03/2026,15/03/2026,Schedule,Two matches a week (cup and league)
+W03,02/03/2026,15/03/2026,Schedule,Two matches a week (cup and league)
+W04,02/03/2026,15/03/2026,Schedule,Two matches a week (cup and league); played every minute
+R01,23/02/2026,15/03/2026,Training,"Overload block, about +35 % load"
+R03,02/02/2026,22/02/2026,Training,"Altitude camp, 2,100 m"
+R01,13/04/2026,26/04/2026,Training,Taper; 10 km race on 26 Apr
+R02,13/04/2026,26/04/2026,Training,Taper; 10 km race on 26 Apr
+R03,13/04/2026,26/04/2026,Training,Taper; 10 km race on 26 Apr
+R04,13/04/2026,26/04/2026,Training,Taper; 10 km race on 26 Apr
+P01,16/03/2026,22/03/2026,Travel,Long-haul flight east (+8 h) to a competition
+P03,09/02/2026,08/03/2026,Training,Heavy strength block
+P03,09/03/2026,15/03/2026,Training,Deload week

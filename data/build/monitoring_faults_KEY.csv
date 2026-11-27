@@ -1,0 +1,10 @@
+athlete_id,when,fault,what,fix
+P04,weeks 9-16,compliance,about 45 % of HRV and 35 % of questionnaires missing,report compliance; do not trust a 7-day mean built from 2-3 values
+R04,from 16/03/2026,device change,switched from chest strap to phone camera: +0.18 offset and more noise,restart the baseline; note device in the log
+W02,03/02/2026,HRV artefact,"ln RMSSD = 6.21, outside 2.5-5.8",set to missing
+R03,11/03/2026,HRV artefact,"ln RMSSD = 2.05, outside 2.5-5.8",set to missing
+P02,21/01/2026,HRV artefact,"ln RMSSD = 5.97, outside 2.5-5.8",set to missing
+W03,09/02/2026,CMJ unit error,height typed in metres,multiply by 100 or set to missing
+R03,15/02/2026,questionnaire typo,soreness = 44,set to missing
+P02,weeks 10-13,straight-lining,all five items = 4 every day,item SD = 0 for weeks; talk to the athlete
+W01,26/01/2026,duplicate row,same morning exported twice,drop duplicates

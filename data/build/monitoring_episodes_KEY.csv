@@ -1,0 +1,11 @@
+athlete_id,start,end,episode,expected_signals
+W01,08/02/2026,17/02/2026,Illness (upper respiratory),HRV falls 2 days before symptoms; wellness and CMJ down; misses 3 days
+W02,05/01/2026,26/04/2026,Strong luteal-phase HRV response (normal physiology),HRV dips in every luteal phase; should NOT be read as fatigue
+W03,16/03/2026,29/03/2026,University exams (life stress),"stress, sleep and mood down; HRV a little down; CMJ unchanged"
+W04,02/03/2026,17/03/2026,"Congested fixtures, played every minute",CMJ RSImod and FT:CT down more than height; soreness down; HRV dips with the extra matches
+R01,23/02/2026,15/03/2026,Functional overreaching (overload block),"HRV 7-day mean RISES and its CV falls; fatigue, soreness and CMJ down"
+R01,13/04/2026,26/04/2026,Taper before the 10 km race,"HRV up, CMJ up, wellness up"
+R02,16/02/2026,26/04/2026,Low energy availability (REDs warning signs),"slow fall in HRV trend with rising CV, fatigue and mood worse, CMJ drifts down, periods stop"
+R03,02/02/2026,22/02/2026,"Altitude camp, 2,100 m",HRV drops in the first days then recovers; sleep worse for 3 nights
+P01,16/03/2026,22/03/2026,Long-haul eastward travel to a competition,sleep and HRV down 3-5 days; CMJ a little down
+P03,09/02/2026,15/03/2026,"Heavy strength block, then deload","CMJ height and RSImod down, soreness down; HRV not informative; rebound in the deload week"
