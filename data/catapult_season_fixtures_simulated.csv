@@ -1,0 +1,39 @@
+date,Activity Name,competition,opponent,venue,opponent_rank,days_rest,goals_for,goals_against,result
+09/08/2025,MD01 v Opponent 01 (H),League,Opponent 01,H,8,7,0,0,D
+16/08/2025,MD02 v Opponent 14 (A),League,Opponent 14,A,4,7,0,1,L
+23/08/2025,MD03 v Opponent 17 (H),League,Opponent 17,H,11,7,0,3,L
+30/08/2025,MD04 v Opponent 07 (A),League,Opponent 07,A,6,7,4,3,W
+06/09/2025,MD05 v Opponent 02 (H),League,Opponent 02,H,1,7,1,2,L
+13/09/2025,MD06 v Opponent 12 (A),League,Opponent 12,A,3,7,3,1,W
+20/09/2025,MD07 v Opponent 09 (H),League,Opponent 09,H,9,7,0,1,L
+23/09/2025,Cup R3 v Cup Opponent A (H),Cup,Cup Opponent A,H,19,3,2,3,L
+27/09/2025,MD08 v Opponent 03 (A),League,Opponent 03,A,16,4,3,2,W
+04/10/2025,MD09 v Opponent 11 (H),League,Opponent 11,H,15,7,2,0,W
+11/10/2025,MD10 v Opponent 05 (A),League,Opponent 05,A,13,7,3,0,W
+18/10/2025,MD11 v Opponent 06 (H),League,Opponent 06,H,10,7,1,0,W
+25/10/2025,MD12 v Opponent 10 (A),League,Opponent 10,A,7,7,1,1,D
+01/11/2025,MD13 v Opponent 13 (H),League,Opponent 13,H,14,7,2,2,D
+05/11/2025,Cup R4 v Cup Opponent B (A),Cup,Cup Opponent B,A,7,4,1,0,W
+08/11/2025,MD14 v Opponent 08 (A),League,Opponent 08,A,5,3,0,4,L
+15/11/2025,MD15 v Opponent 04 (H),League,Opponent 04,H,17,7,2,2,D
+22/11/2025,MD16 v Opponent 16 (A),League,Opponent 16,A,2,7,1,4,L
+29/11/2025,MD17 v Opponent 15 (H),League,Opponent 15,H,12,7,4,2,W
+06/12/2025,MD18 v Opponent 01 (H),League,Opponent 01,H,8,7,1,0,W
+13/12/2025,MD19 v Opponent 14 (A),League,Opponent 14,A,4,7,1,1,D
+03/01/2026,MD20 v Opponent 17 (H),League,Opponent 17,H,11,21,1,1,D
+10/01/2026,MD21 v Opponent 07 (A),League,Opponent 07,A,6,7,1,2,L
+14/01/2026,Cup QF v Cup Opponent C (H),Cup,Cup Opponent C,H,5,4,3,1,W
+17/01/2026,MD22 v Opponent 02 (H),League,Opponent 02,H,1,3,1,1,D
+24/01/2026,MD23 v Opponent 12 (A),League,Opponent 12,A,3,7,2,0,W
+31/01/2026,MD24 v Opponent 09 (H),League,Opponent 09,H,9,7,2,1,W
+07/02/2026,MD25 v Opponent 03 (A),League,Opponent 03,A,16,7,2,1,W
+14/02/2026,MD26 v Opponent 11 (H),League,Opponent 11,H,15,7,2,0,W
+21/02/2026,MD27 v Opponent 05 (A),League,Opponent 05,A,13,7,2,1,W
+24/02/2026,Cup SF v Cup Opponent D (A),Cup,Cup Opponent D,A,5,3,1,3,L
+27/02/2026,MD28 v Opponent 06 (H),League,Opponent 06,H,10,3,1,0,W
+06/03/2026,MD29 v Opponent 10 (A),League,Opponent 10,A,7,7,0,2,L
+13/03/2026,MD30 v Opponent 13 (H),League,Opponent 13,H,14,7,0,1,L
+20/03/2026,MD31 v Opponent 08 (A),League,Opponent 08,A,5,7,3,0,W
+27/03/2026,MD32 v Opponent 04 (H),League,Opponent 04,H,17,7,2,1,W
+03/04/2026,MD33 v Opponent 16 (A),League,Opponent 16,A,2,7,1,2,L
+10/04/2026,MD34 v Opponent 15 (H),League,Opponent 15,H,12,7,1,3,L

@@ -1,0 +1,10 @@
+player,when,fault,detail
+Hugo Varga,from 01/12/2025,straight-lining,54 rows answered 4-4-4-4-4
+Eli Ito,07/10/2025 to 19/10/2025,reversed scale,"9 rows, item = 6 - true value"
+several,season,late submission,99 rows submitted after 10:30
+several,season,duplicate submission,24 second submissions on the same morning (keep the first)
+Milo Okafor,21/01/2026,out-of-range value,soreness = 44
+Noah Engel,20/01/2026,out-of-range value,sleep_quality = 0
+Eli Ito,20/01/2026,out-of-range value,mood = 35
+Owen Jensen,20/01/2026,out-of-range value,fatigue = 0
+several,season,missing item,33 rows with one item blank

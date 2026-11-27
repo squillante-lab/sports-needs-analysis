@@ -1,0 +1,875 @@
+Activity Name,date,Player Name,available
+MD01 v Opponent 01 (H),2025-08-09,Leo Alvarez,True
+MD01 v Opponent 01 (H),2025-08-09,Marco Brennan,True
+MD01 v Opponent 01 (H),2025-08-09,Sam Costa,True
+MD01 v Opponent 01 (H),2025-08-09,Diego Duarte,True
+MD01 v Opponent 01 (H),2025-08-09,Noah Engel,True
+MD01 v Opponent 01 (H),2025-08-09,Luca Ferrari,True
+MD01 v Opponent 01 (H),2025-08-09,Kai Galvin,True
+MD01 v Opponent 01 (H),2025-08-09,Mateo Hughes,True
+MD01 v Opponent 01 (H),2025-08-09,Eli Ito,True
+MD01 v Opponent 01 (H),2025-08-09,Owen Jensen,True
+MD01 v Opponent 01 (H),2025-08-09,Rafa Kovac,True
+MD01 v Opponent 01 (H),2025-08-09,Theo Lindqvist,True
+MD01 v Opponent 01 (H),2025-08-09,Jonah Moreau,True
+MD01 v Opponent 01 (H),2025-08-09,Andre Novak,True
+MD01 v Opponent 01 (H),2025-08-09,Milo Okafor,True
+MD01 v Opponent 01 (H),2025-08-09,Ivan Pereira,True
+MD01 v Opponent 01 (H),2025-08-09,Tomas Quinn,True
+MD01 v Opponent 01 (H),2025-08-09,Ezra Rossi,True
+MD01 v Opponent 01 (H),2025-08-09,Nico Silva,True
+MD01 v Opponent 01 (H),2025-08-09,Felix Tanaka,True
+MD01 v Opponent 01 (H),2025-08-09,Hugo Varga,True
+MD01 v Opponent 01 (H),2025-08-09,Omar Weber,True
+MD01 v Opponent 01 (H),2025-08-09,Bruno Yilmaz,True
+MD02 v Opponent 14 (A),2025-08-16,Leo Alvarez,True
+MD02 v Opponent 14 (A),2025-08-16,Marco Brennan,True
+MD02 v Opponent 14 (A),2025-08-16,Sam Costa,False
+MD02 v Opponent 14 (A),2025-08-16,Diego Duarte,True
+MD02 v Opponent 14 (A),2025-08-16,Noah Engel,True
+MD02 v Opponent 14 (A),2025-08-16,Luca Ferrari,True
+MD02 v Opponent 14 (A),2025-08-16,Kai Galvin,True
+MD02 v Opponent 14 (A),2025-08-16,Mateo Hughes,True
+MD02 v Opponent 14 (A),2025-08-16,Eli Ito,False
+MD02 v Opponent 14 (A),2025-08-16,Owen Jensen,True
+MD02 v Opponent 14 (A),2025-08-16,Rafa Kovac,True
+MD02 v Opponent 14 (A),2025-08-16,Theo Lindqvist,True
+MD02 v Opponent 14 (A),2025-08-16,Jonah Moreau,True
+MD02 v Opponent 14 (A),2025-08-16,Andre Novak,True
+MD02 v Opponent 14 (A),2025-08-16,Milo Okafor,True
+MD02 v Opponent 14 (A),2025-08-16,Ivan Pereira,True
+MD02 v Opponent 14 (A),2025-08-16,Tomas Quinn,True
+MD02 v Opponent 14 (A),2025-08-16,Ezra Rossi,True
+MD02 v Opponent 14 (A),2025-08-16,Nico Silva,True
+MD02 v Opponent 14 (A),2025-08-16,Felix Tanaka,True
+MD02 v Opponent 14 (A),2025-08-16,Hugo Varga,True
+MD02 v Opponent 14 (A),2025-08-16,Omar Weber,True
+MD02 v Opponent 14 (A),2025-08-16,Bruno Yilmaz,True
+MD03 v Opponent 17 (H),2025-08-23,Leo Alvarez,True
+MD03 v Opponent 17 (H),2025-08-23,Marco Brennan,True
+MD03 v Opponent 17 (H),2025-08-23,Sam Costa,False
+MD03 v Opponent 17 (H),2025-08-23,Diego Duarte,True
+MD03 v Opponent 17 (H),2025-08-23,Noah Engel,True
+MD03 v Opponent 17 (H),2025-08-23,Luca Ferrari,True
+MD03 v Opponent 17 (H),2025-08-23,Kai Galvin,True
+MD03 v Opponent 17 (H),2025-08-23,Mateo Hughes,True
+MD03 v Opponent 17 (H),2025-08-23,Eli Ito,False
+MD03 v Opponent 17 (H),2025-08-23,Owen Jensen,True
+MD03 v Opponent 17 (H),2025-08-23,Rafa Kovac,True
+MD03 v Opponent 17 (H),2025-08-23,Theo Lindqvist,True
+MD03 v Opponent 17 (H),2025-08-23,Jonah Moreau,True
+MD03 v Opponent 17 (H),2025-08-23,Andre Novak,True
+MD03 v Opponent 17 (H),2025-08-23,Milo Okafor,True
+MD03 v Opponent 17 (H),2025-08-23,Ivan Pereira,True
+MD03 v Opponent 17 (H),2025-08-23,Tomas Quinn,True
+MD03 v Opponent 17 (H),2025-08-23,Ezra Rossi,True
+MD03 v Opponent 17 (H),2025-08-23,Nico Silva,True
+MD03 v Opponent 17 (H),2025-08-23,Felix Tanaka,True
+MD03 v Opponent 17 (H),2025-08-23,Hugo Varga,True
+MD03 v Opponent 17 (H),2025-08-23,Omar Weber,True
+MD03 v Opponent 17 (H),2025-08-23,Bruno Yilmaz,True
+MD04 v Opponent 07 (A),2025-08-30,Leo Alvarez,True
+MD04 v Opponent 07 (A),2025-08-30,Marco Brennan,True
+MD04 v Opponent 07 (A),2025-08-30,Sam Costa,False
+MD04 v Opponent 07 (A),2025-08-30,Diego Duarte,True
+MD04 v Opponent 07 (A),2025-08-30,Noah Engel,True
+MD04 v Opponent 07 (A),2025-08-30,Luca Ferrari,True
+MD04 v Opponent 07 (A),2025-08-30,Kai Galvin,False
+MD04 v Opponent 07 (A),2025-08-30,Mateo Hughes,True
+MD04 v Opponent 07 (A),2025-08-30,Eli Ito,False
+MD04 v Opponent 07 (A),2025-08-30,Owen Jensen,True
+MD04 v Opponent 07 (A),2025-08-30,Rafa Kovac,True
+MD04 v Opponent 07 (A),2025-08-30,Theo Lindqvist,True
+MD04 v Opponent 07 (A),2025-08-30,Jonah Moreau,True
+MD04 v Opponent 07 (A),2025-08-30,Andre Novak,True
+MD04 v Opponent 07 (A),2025-08-30,Milo Okafor,True
+MD04 v Opponent 07 (A),2025-08-30,Ivan Pereira,True
+MD04 v Opponent 07 (A),2025-08-30,Tomas Quinn,True
+MD04 v Opponent 07 (A),2025-08-30,Ezra Rossi,True
+MD04 v Opponent 07 (A),2025-08-30,Nico Silva,True
+MD04 v Opponent 07 (A),2025-08-30,Felix Tanaka,True
+MD04 v Opponent 07 (A),2025-08-30,Hugo Varga,True
+MD04 v Opponent 07 (A),2025-08-30,Omar Weber,True
+MD04 v Opponent 07 (A),2025-08-30,Bruno Yilmaz,True
+MD05 v Opponent 02 (H),2025-09-06,Leo Alvarez,True
+MD05 v Opponent 02 (H),2025-09-06,Marco Brennan,True
+MD05 v Opponent 02 (H),2025-09-06,Sam Costa,False
+MD05 v Opponent 02 (H),2025-09-06,Diego Duarte,True
+MD05 v Opponent 02 (H),2025-09-06,Noah Engel,True
+MD05 v Opponent 02 (H),2025-09-06,Luca Ferrari,True
+MD05 v Opponent 02 (H),2025-09-06,Kai Galvin,False
+MD05 v Opponent 02 (H),2025-09-06,Mateo Hughes,True
+MD05 v Opponent 02 (H),2025-09-06,Eli Ito,False
+MD05 v Opponent 02 (H),2025-09-06,Owen Jensen,True
+MD05 v Opponent 02 (H),2025-09-06,Rafa Kovac,True
+MD05 v Opponent 02 (H),2025-09-06,Theo Lindqvist,True
+MD05 v Opponent 02 (H),2025-09-06,Jonah Moreau,True
+MD05 v Opponent 02 (H),2025-09-06,Andre Novak,True
+MD05 v Opponent 02 (H),2025-09-06,Milo Okafor,True
+MD05 v Opponent 02 (H),2025-09-06,Ivan Pereira,True
+MD05 v Opponent 02 (H),2025-09-06,Tomas Quinn,True
+MD05 v Opponent 02 (H),2025-09-06,Ezra Rossi,False
+MD05 v Opponent 02 (H),2025-09-06,Nico Silva,True
+MD05 v Opponent 02 (H),2025-09-06,Felix Tanaka,True
+MD05 v Opponent 02 (H),2025-09-06,Hugo Varga,True
+MD05 v Opponent 02 (H),2025-09-06,Omar Weber,True
+MD05 v Opponent 02 (H),2025-09-06,Bruno Yilmaz,True
+MD06 v Opponent 12 (A),2025-09-13,Leo Alvarez,True
+MD06 v Opponent 12 (A),2025-09-13,Marco Brennan,True
+MD06 v Opponent 12 (A),2025-09-13,Sam Costa,False
+MD06 v Opponent 12 (A),2025-09-13,Diego Duarte,True
+MD06 v Opponent 12 (A),2025-09-13,Noah Engel,True
+MD06 v Opponent 12 (A),2025-09-13,Luca Ferrari,True
+MD06 v Opponent 12 (A),2025-09-13,Kai Galvin,False
+MD06 v Opponent 12 (A),2025-09-13,Mateo Hughes,True
+MD06 v Opponent 12 (A),2025-09-13,Eli Ito,False
+MD06 v Opponent 12 (A),2025-09-13,Owen Jensen,True
+MD06 v Opponent 12 (A),2025-09-13,Rafa Kovac,True
+MD06 v Opponent 12 (A),2025-09-13,Theo Lindqvist,True
+MD06 v Opponent 12 (A),2025-09-13,Jonah Moreau,True
+MD06 v Opponent 12 (A),2025-09-13,Andre Novak,True
+MD06 v Opponent 12 (A),2025-09-13,Milo Okafor,True
+MD06 v Opponent 12 (A),2025-09-13,Ivan Pereira,True
+MD06 v Opponent 12 (A),2025-09-13,Tomas Quinn,True
+MD06 v Opponent 12 (A),2025-09-13,Ezra Rossi,False
+MD06 v Opponent 12 (A),2025-09-13,Nico Silva,True
+MD06 v Opponent 12 (A),2025-09-13,Felix Tanaka,True
+MD06 v Opponent 12 (A),2025-09-13,Hugo Varga,True
+MD06 v Opponent 12 (A),2025-09-13,Omar Weber,True
+MD06 v Opponent 12 (A),2025-09-13,Bruno Yilmaz,True
+MD07 v Opponent 09 (H),2025-09-20,Leo Alvarez,True
+MD07 v Opponent 09 (H),2025-09-20,Marco Brennan,True
+MD07 v Opponent 09 (H),2025-09-20,Sam Costa,False
+MD07 v Opponent 09 (H),2025-09-20,Diego Duarte,True
+MD07 v Opponent 09 (H),2025-09-20,Noah Engel,True
+MD07 v Opponent 09 (H),2025-09-20,Luca Ferrari,True
+MD07 v Opponent 09 (H),2025-09-20,Kai Galvin,False
+MD07 v Opponent 09 (H),2025-09-20,Mateo Hughes,True
+MD07 v Opponent 09 (H),2025-09-20,Eli Ito,False
+MD07 v Opponent 09 (H),2025-09-20,Owen Jensen,True
+MD07 v Opponent 09 (H),2025-09-20,Rafa Kovac,True
+MD07 v Opponent 09 (H),2025-09-20,Theo Lindqvist,True
+MD07 v Opponent 09 (H),2025-09-20,Jonah Moreau,True
+MD07 v Opponent 09 (H),2025-09-20,Andre Novak,True
+MD07 v Opponent 09 (H),2025-09-20,Milo Okafor,True
+MD07 v Opponent 09 (H),2025-09-20,Ivan Pereira,True
+MD07 v Opponent 09 (H),2025-09-20,Tomas Quinn,True
+MD07 v Opponent 09 (H),2025-09-20,Ezra Rossi,True
+MD07 v Opponent 09 (H),2025-09-20,Nico Silva,True
+MD07 v Opponent 09 (H),2025-09-20,Felix Tanaka,True
+MD07 v Opponent 09 (H),2025-09-20,Hugo Varga,False
+MD07 v Opponent 09 (H),2025-09-20,Omar Weber,True
+MD07 v Opponent 09 (H),2025-09-20,Bruno Yilmaz,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Leo Alvarez,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Marco Brennan,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Sam Costa,False
+Cup R3 v Cup Opponent A (H),2025-09-23,Diego Duarte,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Noah Engel,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Luca Ferrari,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Kai Galvin,False
+Cup R3 v Cup Opponent A (H),2025-09-23,Mateo Hughes,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Eli Ito,False
+Cup R3 v Cup Opponent A (H),2025-09-23,Owen Jensen,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Rafa Kovac,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Theo Lindqvist,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Jonah Moreau,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Andre Novak,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Milo Okafor,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Ivan Pereira,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Tomas Quinn,False
+Cup R3 v Cup Opponent A (H),2025-09-23,Ezra Rossi,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Nico Silva,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Felix Tanaka,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Hugo Varga,False
+Cup R3 v Cup Opponent A (H),2025-09-23,Omar Weber,True
+Cup R3 v Cup Opponent A (H),2025-09-23,Bruno Yilmaz,True
+MD08 v Opponent 03 (A),2025-09-27,Leo Alvarez,True
+MD08 v Opponent 03 (A),2025-09-27,Marco Brennan,True
+MD08 v Opponent 03 (A),2025-09-27,Sam Costa,True
+MD08 v Opponent 03 (A),2025-09-27,Diego Duarte,True
+MD08 v Opponent 03 (A),2025-09-27,Noah Engel,True
+MD08 v Opponent 03 (A),2025-09-27,Luca Ferrari,True
+MD08 v Opponent 03 (A),2025-09-27,Kai Galvin,False
+MD08 v Opponent 03 (A),2025-09-27,Mateo Hughes,True
+MD08 v Opponent 03 (A),2025-09-27,Eli Ito,True
+MD08 v Opponent 03 (A),2025-09-27,Owen Jensen,True
+MD08 v Opponent 03 (A),2025-09-27,Rafa Kovac,True
+MD08 v Opponent 03 (A),2025-09-27,Theo Lindqvist,True
+MD08 v Opponent 03 (A),2025-09-27,Jonah Moreau,True
+MD08 v Opponent 03 (A),2025-09-27,Andre Novak,True
+MD08 v Opponent 03 (A),2025-09-27,Milo Okafor,True
+MD08 v Opponent 03 (A),2025-09-27,Ivan Pereira,True
+MD08 v Opponent 03 (A),2025-09-27,Tomas Quinn,False
+MD08 v Opponent 03 (A),2025-09-27,Ezra Rossi,True
+MD08 v Opponent 03 (A),2025-09-27,Nico Silva,True
+MD08 v Opponent 03 (A),2025-09-27,Felix Tanaka,True
+MD08 v Opponent 03 (A),2025-09-27,Hugo Varga,False
+MD08 v Opponent 03 (A),2025-09-27,Omar Weber,True
+MD08 v Opponent 03 (A),2025-09-27,Bruno Yilmaz,True
+MD09 v Opponent 11 (H),2025-10-04,Leo Alvarez,True
+MD09 v Opponent 11 (H),2025-10-04,Marco Brennan,True
+MD09 v Opponent 11 (H),2025-10-04,Sam Costa,True
+MD09 v Opponent 11 (H),2025-10-04,Diego Duarte,True
+MD09 v Opponent 11 (H),2025-10-04,Noah Engel,True
+MD09 v Opponent 11 (H),2025-10-04,Luca Ferrari,True
+MD09 v Opponent 11 (H),2025-10-04,Kai Galvin,False
+MD09 v Opponent 11 (H),2025-10-04,Mateo Hughes,True
+MD09 v Opponent 11 (H),2025-10-04,Eli Ito,True
+MD09 v Opponent 11 (H),2025-10-04,Owen Jensen,True
+MD09 v Opponent 11 (H),2025-10-04,Rafa Kovac,True
+MD09 v Opponent 11 (H),2025-10-04,Theo Lindqvist,True
+MD09 v Opponent 11 (H),2025-10-04,Jonah Moreau,True
+MD09 v Opponent 11 (H),2025-10-04,Andre Novak,True
+MD09 v Opponent 11 (H),2025-10-04,Milo Okafor,True
+MD09 v Opponent 11 (H),2025-10-04,Ivan Pereira,True
+MD09 v Opponent 11 (H),2025-10-04,Tomas Quinn,False
+MD09 v Opponent 11 (H),2025-10-04,Ezra Rossi,True
+MD09 v Opponent 11 (H),2025-10-04,Nico Silva,True
+MD09 v Opponent 11 (H),2025-10-04,Felix Tanaka,True
+MD09 v Opponent 11 (H),2025-10-04,Hugo Varga,False
+MD09 v Opponent 11 (H),2025-10-04,Omar Weber,False
+MD09 v Opponent 11 (H),2025-10-04,Bruno Yilmaz,True
+MD10 v Opponent 05 (A),2025-10-11,Leo Alvarez,True
+MD10 v Opponent 05 (A),2025-10-11,Marco Brennan,True
+MD10 v Opponent 05 (A),2025-10-11,Sam Costa,True
+MD10 v Opponent 05 (A),2025-10-11,Diego Duarte,True
+MD10 v Opponent 05 (A),2025-10-11,Noah Engel,True
+MD10 v Opponent 05 (A),2025-10-11,Luca Ferrari,True
+MD10 v Opponent 05 (A),2025-10-11,Kai Galvin,False
+MD10 v Opponent 05 (A),2025-10-11,Mateo Hughes,True
+MD10 v Opponent 05 (A),2025-10-11,Eli Ito,True
+MD10 v Opponent 05 (A),2025-10-11,Owen Jensen,True
+MD10 v Opponent 05 (A),2025-10-11,Rafa Kovac,True
+MD10 v Opponent 05 (A),2025-10-11,Theo Lindqvist,False
+MD10 v Opponent 05 (A),2025-10-11,Jonah Moreau,True
+MD10 v Opponent 05 (A),2025-10-11,Andre Novak,True
+MD10 v Opponent 05 (A),2025-10-11,Milo Okafor,True
+MD10 v Opponent 05 (A),2025-10-11,Ivan Pereira,True
+MD10 v Opponent 05 (A),2025-10-11,Tomas Quinn,False
+MD10 v Opponent 05 (A),2025-10-11,Ezra Rossi,True
+MD10 v Opponent 05 (A),2025-10-11,Nico Silva,True
+MD10 v Opponent 05 (A),2025-10-11,Felix Tanaka,True
+MD10 v Opponent 05 (A),2025-10-11,Hugo Varga,False
+MD10 v Opponent 05 (A),2025-10-11,Omar Weber,False
+MD10 v Opponent 05 (A),2025-10-11,Bruno Yilmaz,True
+MD11 v Opponent 06 (H),2025-10-18,Leo Alvarez,True
+MD11 v Opponent 06 (H),2025-10-18,Marco Brennan,True
+MD11 v Opponent 06 (H),2025-10-18,Sam Costa,True
+MD11 v Opponent 06 (H),2025-10-18,Diego Duarte,True
+MD11 v Opponent 06 (H),2025-10-18,Noah Engel,True
+MD11 v Opponent 06 (H),2025-10-18,Luca Ferrari,True
+MD11 v Opponent 06 (H),2025-10-18,Kai Galvin,False
+MD11 v Opponent 06 (H),2025-10-18,Mateo Hughes,True
+MD11 v Opponent 06 (H),2025-10-18,Eli Ito,True
+MD11 v Opponent 06 (H),2025-10-18,Owen Jensen,True
+MD11 v Opponent 06 (H),2025-10-18,Rafa Kovac,True
+MD11 v Opponent 06 (H),2025-10-18,Theo Lindqvist,False
+MD11 v Opponent 06 (H),2025-10-18,Jonah Moreau,True
+MD11 v Opponent 06 (H),2025-10-18,Andre Novak,True
+MD11 v Opponent 06 (H),2025-10-18,Milo Okafor,True
+MD11 v Opponent 06 (H),2025-10-18,Ivan Pereira,True
+MD11 v Opponent 06 (H),2025-10-18,Tomas Quinn,False
+MD11 v Opponent 06 (H),2025-10-18,Ezra Rossi,True
+MD11 v Opponent 06 (H),2025-10-18,Nico Silva,True
+MD11 v Opponent 06 (H),2025-10-18,Felix Tanaka,True
+MD11 v Opponent 06 (H),2025-10-18,Hugo Varga,False
+MD11 v Opponent 06 (H),2025-10-18,Omar Weber,False
+MD11 v Opponent 06 (H),2025-10-18,Bruno Yilmaz,True
+MD12 v Opponent 10 (A),2025-10-25,Leo Alvarez,True
+MD12 v Opponent 10 (A),2025-10-25,Marco Brennan,True
+MD12 v Opponent 10 (A),2025-10-25,Sam Costa,True
+MD12 v Opponent 10 (A),2025-10-25,Diego Duarte,True
+MD12 v Opponent 10 (A),2025-10-25,Noah Engel,True
+MD12 v Opponent 10 (A),2025-10-25,Luca Ferrari,True
+MD12 v Opponent 10 (A),2025-10-25,Kai Galvin,False
+MD12 v Opponent 10 (A),2025-10-25,Mateo Hughes,True
+MD12 v Opponent 10 (A),2025-10-25,Eli Ito,True
+MD12 v Opponent 10 (A),2025-10-25,Owen Jensen,True
+MD12 v Opponent 10 (A),2025-10-25,Rafa Kovac,True
+MD12 v Opponent 10 (A),2025-10-25,Theo Lindqvist,False
+MD12 v Opponent 10 (A),2025-10-25,Jonah Moreau,True
+MD12 v Opponent 10 (A),2025-10-25,Andre Novak,True
+MD12 v Opponent 10 (A),2025-10-25,Milo Okafor,True
+MD12 v Opponent 10 (A),2025-10-25,Ivan Pereira,True
+MD12 v Opponent 10 (A),2025-10-25,Tomas Quinn,False
+MD12 v Opponent 10 (A),2025-10-25,Ezra Rossi,True
+MD12 v Opponent 10 (A),2025-10-25,Nico Silva,True
+MD12 v Opponent 10 (A),2025-10-25,Felix Tanaka,True
+MD12 v Opponent 10 (A),2025-10-25,Hugo Varga,False
+MD12 v Opponent 10 (A),2025-10-25,Omar Weber,False
+MD12 v Opponent 10 (A),2025-10-25,Bruno Yilmaz,True
+MD13 v Opponent 13 (H),2025-11-01,Leo Alvarez,True
+MD13 v Opponent 13 (H),2025-11-01,Marco Brennan,True
+MD13 v Opponent 13 (H),2025-11-01,Sam Costa,True
+MD13 v Opponent 13 (H),2025-11-01,Diego Duarte,True
+MD13 v Opponent 13 (H),2025-11-01,Noah Engel,True
+MD13 v Opponent 13 (H),2025-11-01,Luca Ferrari,True
+MD13 v Opponent 13 (H),2025-11-01,Kai Galvin,True
+MD13 v Opponent 13 (H),2025-11-01,Mateo Hughes,True
+MD13 v Opponent 13 (H),2025-11-01,Eli Ito,False
+MD13 v Opponent 13 (H),2025-11-01,Owen Jensen,True
+MD13 v Opponent 13 (H),2025-11-01,Rafa Kovac,True
+MD13 v Opponent 13 (H),2025-11-01,Theo Lindqvist,False
+MD13 v Opponent 13 (H),2025-11-01,Jonah Moreau,True
+MD13 v Opponent 13 (H),2025-11-01,Andre Novak,True
+MD13 v Opponent 13 (H),2025-11-01,Milo Okafor,True
+MD13 v Opponent 13 (H),2025-11-01,Ivan Pereira,True
+MD13 v Opponent 13 (H),2025-11-01,Tomas Quinn,False
+MD13 v Opponent 13 (H),2025-11-01,Ezra Rossi,True
+MD13 v Opponent 13 (H),2025-11-01,Nico Silva,False
+MD13 v Opponent 13 (H),2025-11-01,Felix Tanaka,True
+MD13 v Opponent 13 (H),2025-11-01,Hugo Varga,True
+MD13 v Opponent 13 (H),2025-11-01,Omar Weber,False
+MD13 v Opponent 13 (H),2025-11-01,Bruno Yilmaz,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Leo Alvarez,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Marco Brennan,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Sam Costa,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Diego Duarte,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Noah Engel,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Luca Ferrari,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Kai Galvin,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Mateo Hughes,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Eli Ito,False
+Cup R4 v Cup Opponent B (A),2025-11-05,Owen Jensen,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Rafa Kovac,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Theo Lindqvist,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Jonah Moreau,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Andre Novak,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Milo Okafor,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Ivan Pereira,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Tomas Quinn,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Ezra Rossi,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Nico Silva,False
+Cup R4 v Cup Opponent B (A),2025-11-05,Felix Tanaka,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Hugo Varga,True
+Cup R4 v Cup Opponent B (A),2025-11-05,Omar Weber,False
+Cup R4 v Cup Opponent B (A),2025-11-05,Bruno Yilmaz,True
+MD14 v Opponent 08 (A),2025-11-08,Leo Alvarez,True
+MD14 v Opponent 08 (A),2025-11-08,Marco Brennan,True
+MD14 v Opponent 08 (A),2025-11-08,Sam Costa,True
+MD14 v Opponent 08 (A),2025-11-08,Diego Duarte,True
+MD14 v Opponent 08 (A),2025-11-08,Noah Engel,True
+MD14 v Opponent 08 (A),2025-11-08,Luca Ferrari,True
+MD14 v Opponent 08 (A),2025-11-08,Kai Galvin,True
+MD14 v Opponent 08 (A),2025-11-08,Mateo Hughes,True
+MD14 v Opponent 08 (A),2025-11-08,Eli Ito,False
+MD14 v Opponent 08 (A),2025-11-08,Owen Jensen,False
+MD14 v Opponent 08 (A),2025-11-08,Rafa Kovac,True
+MD14 v Opponent 08 (A),2025-11-08,Theo Lindqvist,True
+MD14 v Opponent 08 (A),2025-11-08,Jonah Moreau,True
+MD14 v Opponent 08 (A),2025-11-08,Andre Novak,True
+MD14 v Opponent 08 (A),2025-11-08,Milo Okafor,False
+MD14 v Opponent 08 (A),2025-11-08,Ivan Pereira,True
+MD14 v Opponent 08 (A),2025-11-08,Tomas Quinn,True
+MD14 v Opponent 08 (A),2025-11-08,Ezra Rossi,True
+MD14 v Opponent 08 (A),2025-11-08,Nico Silva,False
+MD14 v Opponent 08 (A),2025-11-08,Felix Tanaka,True
+MD14 v Opponent 08 (A),2025-11-08,Hugo Varga,True
+MD14 v Opponent 08 (A),2025-11-08,Omar Weber,False
+MD14 v Opponent 08 (A),2025-11-08,Bruno Yilmaz,True
+MD15 v Opponent 04 (H),2025-11-15,Leo Alvarez,True
+MD15 v Opponent 04 (H),2025-11-15,Marco Brennan,True
+MD15 v Opponent 04 (H),2025-11-15,Sam Costa,True
+MD15 v Opponent 04 (H),2025-11-15,Diego Duarte,True
+MD15 v Opponent 04 (H),2025-11-15,Noah Engel,True
+MD15 v Opponent 04 (H),2025-11-15,Luca Ferrari,True
+MD15 v Opponent 04 (H),2025-11-15,Kai Galvin,True
+MD15 v Opponent 04 (H),2025-11-15,Mateo Hughes,True
+MD15 v Opponent 04 (H),2025-11-15,Eli Ito,True
+MD15 v Opponent 04 (H),2025-11-15,Owen Jensen,False
+MD15 v Opponent 04 (H),2025-11-15,Rafa Kovac,True
+MD15 v Opponent 04 (H),2025-11-15,Theo Lindqvist,True
+MD15 v Opponent 04 (H),2025-11-15,Jonah Moreau,True
+MD15 v Opponent 04 (H),2025-11-15,Andre Novak,True
+MD15 v Opponent 04 (H),2025-11-15,Milo Okafor,False
+MD15 v Opponent 04 (H),2025-11-15,Ivan Pereira,True
+MD15 v Opponent 04 (H),2025-11-15,Tomas Quinn,True
+MD15 v Opponent 04 (H),2025-11-15,Ezra Rossi,True
+MD15 v Opponent 04 (H),2025-11-15,Nico Silva,False
+MD15 v Opponent 04 (H),2025-11-15,Felix Tanaka,True
+MD15 v Opponent 04 (H),2025-11-15,Hugo Varga,True
+MD15 v Opponent 04 (H),2025-11-15,Omar Weber,False
+MD15 v Opponent 04 (H),2025-11-15,Bruno Yilmaz,True
+MD16 v Opponent 16 (A),2025-11-22,Leo Alvarez,True
+MD16 v Opponent 16 (A),2025-11-22,Marco Brennan,True
+MD16 v Opponent 16 (A),2025-11-22,Sam Costa,True
+MD16 v Opponent 16 (A),2025-11-22,Diego Duarte,True
+MD16 v Opponent 16 (A),2025-11-22,Noah Engel,True
+MD16 v Opponent 16 (A),2025-11-22,Luca Ferrari,True
+MD16 v Opponent 16 (A),2025-11-22,Kai Galvin,True
+MD16 v Opponent 16 (A),2025-11-22,Mateo Hughes,True
+MD16 v Opponent 16 (A),2025-11-22,Eli Ito,True
+MD16 v Opponent 16 (A),2025-11-22,Owen Jensen,False
+MD16 v Opponent 16 (A),2025-11-22,Rafa Kovac,True
+MD16 v Opponent 16 (A),2025-11-22,Theo Lindqvist,False
+MD16 v Opponent 16 (A),2025-11-22,Jonah Moreau,False
+MD16 v Opponent 16 (A),2025-11-22,Andre Novak,True
+MD16 v Opponent 16 (A),2025-11-22,Milo Okafor,False
+MD16 v Opponent 16 (A),2025-11-22,Ivan Pereira,True
+MD16 v Opponent 16 (A),2025-11-22,Tomas Quinn,True
+MD16 v Opponent 16 (A),2025-11-22,Ezra Rossi,True
+MD16 v Opponent 16 (A),2025-11-22,Nico Silva,True
+MD16 v Opponent 16 (A),2025-11-22,Felix Tanaka,True
+MD16 v Opponent 16 (A),2025-11-22,Hugo Varga,True
+MD16 v Opponent 16 (A),2025-11-22,Omar Weber,False
+MD16 v Opponent 16 (A),2025-11-22,Bruno Yilmaz,True
+MD17 v Opponent 15 (H),2025-11-29,Leo Alvarez,True
+MD17 v Opponent 15 (H),2025-11-29,Marco Brennan,True
+MD17 v Opponent 15 (H),2025-11-29,Sam Costa,True
+MD17 v Opponent 15 (H),2025-11-29,Diego Duarte,True
+MD17 v Opponent 15 (H),2025-11-29,Noah Engel,True
+MD17 v Opponent 15 (H),2025-11-29,Luca Ferrari,True
+MD17 v Opponent 15 (H),2025-11-29,Kai Galvin,True
+MD17 v Opponent 15 (H),2025-11-29,Mateo Hughes,True
+MD17 v Opponent 15 (H),2025-11-29,Eli Ito,True
+MD17 v Opponent 15 (H),2025-11-29,Owen Jensen,True
+MD17 v Opponent 15 (H),2025-11-29,Rafa Kovac,True
+MD17 v Opponent 15 (H),2025-11-29,Theo Lindqvist,False
+MD17 v Opponent 15 (H),2025-11-29,Jonah Moreau,False
+MD17 v Opponent 15 (H),2025-11-29,Andre Novak,True
+MD17 v Opponent 15 (H),2025-11-29,Milo Okafor,False
+MD17 v Opponent 15 (H),2025-11-29,Ivan Pereira,True
+MD17 v Opponent 15 (H),2025-11-29,Tomas Quinn,True
+MD17 v Opponent 15 (H),2025-11-29,Ezra Rossi,True
+MD17 v Opponent 15 (H),2025-11-29,Nico Silva,True
+MD17 v Opponent 15 (H),2025-11-29,Felix Tanaka,True
+MD17 v Opponent 15 (H),2025-11-29,Hugo Varga,True
+MD17 v Opponent 15 (H),2025-11-29,Omar Weber,False
+MD17 v Opponent 15 (H),2025-11-29,Bruno Yilmaz,True
+MD18 v Opponent 01 (H),2025-12-06,Leo Alvarez,True
+MD18 v Opponent 01 (H),2025-12-06,Marco Brennan,True
+MD18 v Opponent 01 (H),2025-12-06,Sam Costa,True
+MD18 v Opponent 01 (H),2025-12-06,Diego Duarte,True
+MD18 v Opponent 01 (H),2025-12-06,Noah Engel,True
+MD18 v Opponent 01 (H),2025-12-06,Luca Ferrari,True
+MD18 v Opponent 01 (H),2025-12-06,Kai Galvin,True
+MD18 v Opponent 01 (H),2025-12-06,Mateo Hughes,True
+MD18 v Opponent 01 (H),2025-12-06,Eli Ito,True
+MD18 v Opponent 01 (H),2025-12-06,Owen Jensen,True
+MD18 v Opponent 01 (H),2025-12-06,Rafa Kovac,True
+MD18 v Opponent 01 (H),2025-12-06,Theo Lindqvist,False
+MD18 v Opponent 01 (H),2025-12-06,Jonah Moreau,False
+MD18 v Opponent 01 (H),2025-12-06,Andre Novak,True
+MD18 v Opponent 01 (H),2025-12-06,Milo Okafor,False
+MD18 v Opponent 01 (H),2025-12-06,Ivan Pereira,True
+MD18 v Opponent 01 (H),2025-12-06,Tomas Quinn,True
+MD18 v Opponent 01 (H),2025-12-06,Ezra Rossi,True
+MD18 v Opponent 01 (H),2025-12-06,Nico Silva,True
+MD18 v Opponent 01 (H),2025-12-06,Felix Tanaka,True
+MD18 v Opponent 01 (H),2025-12-06,Hugo Varga,True
+MD18 v Opponent 01 (H),2025-12-06,Omar Weber,True
+MD18 v Opponent 01 (H),2025-12-06,Bruno Yilmaz,True
+MD19 v Opponent 14 (A),2025-12-13,Leo Alvarez,True
+MD19 v Opponent 14 (A),2025-12-13,Marco Brennan,True
+MD19 v Opponent 14 (A),2025-12-13,Sam Costa,True
+MD19 v Opponent 14 (A),2025-12-13,Diego Duarte,True
+MD19 v Opponent 14 (A),2025-12-13,Noah Engel,True
+MD19 v Opponent 14 (A),2025-12-13,Luca Ferrari,True
+MD19 v Opponent 14 (A),2025-12-13,Kai Galvin,True
+MD19 v Opponent 14 (A),2025-12-13,Mateo Hughes,True
+MD19 v Opponent 14 (A),2025-12-13,Eli Ito,True
+MD19 v Opponent 14 (A),2025-12-13,Owen Jensen,True
+MD19 v Opponent 14 (A),2025-12-13,Rafa Kovac,False
+MD19 v Opponent 14 (A),2025-12-13,Theo Lindqvist,False
+MD19 v Opponent 14 (A),2025-12-13,Jonah Moreau,False
+MD19 v Opponent 14 (A),2025-12-13,Andre Novak,True
+MD19 v Opponent 14 (A),2025-12-13,Milo Okafor,False
+MD19 v Opponent 14 (A),2025-12-13,Ivan Pereira,True
+MD19 v Opponent 14 (A),2025-12-13,Tomas Quinn,True
+MD19 v Opponent 14 (A),2025-12-13,Ezra Rossi,True
+MD19 v Opponent 14 (A),2025-12-13,Nico Silva,True
+MD19 v Opponent 14 (A),2025-12-13,Felix Tanaka,False
+MD19 v Opponent 14 (A),2025-12-13,Hugo Varga,True
+MD19 v Opponent 14 (A),2025-12-13,Omar Weber,True
+MD19 v Opponent 14 (A),2025-12-13,Bruno Yilmaz,True
+MD20 v Opponent 17 (H),2026-01-03,Leo Alvarez,True
+MD20 v Opponent 17 (H),2026-01-03,Marco Brennan,True
+MD20 v Opponent 17 (H),2026-01-03,Sam Costa,True
+MD20 v Opponent 17 (H),2026-01-03,Diego Duarte,True
+MD20 v Opponent 17 (H),2026-01-03,Noah Engel,True
+MD20 v Opponent 17 (H),2026-01-03,Luca Ferrari,True
+MD20 v Opponent 17 (H),2026-01-03,Kai Galvin,True
+MD20 v Opponent 17 (H),2026-01-03,Mateo Hughes,True
+MD20 v Opponent 17 (H),2026-01-03,Eli Ito,True
+MD20 v Opponent 17 (H),2026-01-03,Owen Jensen,True
+MD20 v Opponent 17 (H),2026-01-03,Rafa Kovac,False
+MD20 v Opponent 17 (H),2026-01-03,Theo Lindqvist,False
+MD20 v Opponent 17 (H),2026-01-03,Jonah Moreau,False
+MD20 v Opponent 17 (H),2026-01-03,Andre Novak,True
+MD20 v Opponent 17 (H),2026-01-03,Milo Okafor,False
+MD20 v Opponent 17 (H),2026-01-03,Ivan Pereira,True
+MD20 v Opponent 17 (H),2026-01-03,Tomas Quinn,True
+MD20 v Opponent 17 (H),2026-01-03,Ezra Rossi,True
+MD20 v Opponent 17 (H),2026-01-03,Nico Silva,True
+MD20 v Opponent 17 (H),2026-01-03,Felix Tanaka,False
+MD20 v Opponent 17 (H),2026-01-03,Hugo Varga,True
+MD20 v Opponent 17 (H),2026-01-03,Omar Weber,True
+MD20 v Opponent 17 (H),2026-01-03,Bruno Yilmaz,True
+MD21 v Opponent 07 (A),2026-01-10,Leo Alvarez,True
+MD21 v Opponent 07 (A),2026-01-10,Marco Brennan,True
+MD21 v Opponent 07 (A),2026-01-10,Sam Costa,True
+MD21 v Opponent 07 (A),2026-01-10,Diego Duarte,True
+MD21 v Opponent 07 (A),2026-01-10,Noah Engel,True
+MD21 v Opponent 07 (A),2026-01-10,Luca Ferrari,True
+MD21 v Opponent 07 (A),2026-01-10,Kai Galvin,True
+MD21 v Opponent 07 (A),2026-01-10,Mateo Hughes,True
+MD21 v Opponent 07 (A),2026-01-10,Eli Ito,True
+MD21 v Opponent 07 (A),2026-01-10,Owen Jensen,True
+MD21 v Opponent 07 (A),2026-01-10,Rafa Kovac,False
+MD21 v Opponent 07 (A),2026-01-10,Theo Lindqvist,False
+MD21 v Opponent 07 (A),2026-01-10,Jonah Moreau,False
+MD21 v Opponent 07 (A),2026-01-10,Andre Novak,True
+MD21 v Opponent 07 (A),2026-01-10,Milo Okafor,True
+MD21 v Opponent 07 (A),2026-01-10,Ivan Pereira,True
+MD21 v Opponent 07 (A),2026-01-10,Tomas Quinn,True
+MD21 v Opponent 07 (A),2026-01-10,Ezra Rossi,True
+MD21 v Opponent 07 (A),2026-01-10,Nico Silva,True
+MD21 v Opponent 07 (A),2026-01-10,Felix Tanaka,False
+MD21 v Opponent 07 (A),2026-01-10,Hugo Varga,True
+MD21 v Opponent 07 (A),2026-01-10,Omar Weber,True
+MD21 v Opponent 07 (A),2026-01-10,Bruno Yilmaz,True
+Cup QF v Cup Opponent C (H),2026-01-14,Leo Alvarez,True
+Cup QF v Cup Opponent C (H),2026-01-14,Marco Brennan,True
+Cup QF v Cup Opponent C (H),2026-01-14,Sam Costa,True
+Cup QF v Cup Opponent C (H),2026-01-14,Diego Duarte,True
+Cup QF v Cup Opponent C (H),2026-01-14,Noah Engel,True
+Cup QF v Cup Opponent C (H),2026-01-14,Luca Ferrari,True
+Cup QF v Cup Opponent C (H),2026-01-14,Kai Galvin,True
+Cup QF v Cup Opponent C (H),2026-01-14,Mateo Hughes,True
+Cup QF v Cup Opponent C (H),2026-01-14,Eli Ito,True
+Cup QF v Cup Opponent C (H),2026-01-14,Owen Jensen,True
+Cup QF v Cup Opponent C (H),2026-01-14,Rafa Kovac,False
+Cup QF v Cup Opponent C (H),2026-01-14,Theo Lindqvist,False
+Cup QF v Cup Opponent C (H),2026-01-14,Jonah Moreau,False
+Cup QF v Cup Opponent C (H),2026-01-14,Andre Novak,True
+Cup QF v Cup Opponent C (H),2026-01-14,Milo Okafor,True
+Cup QF v Cup Opponent C (H),2026-01-14,Ivan Pereira,True
+Cup QF v Cup Opponent C (H),2026-01-14,Tomas Quinn,True
+Cup QF v Cup Opponent C (H),2026-01-14,Ezra Rossi,True
+Cup QF v Cup Opponent C (H),2026-01-14,Nico Silva,True
+Cup QF v Cup Opponent C (H),2026-01-14,Felix Tanaka,False
+Cup QF v Cup Opponent C (H),2026-01-14,Hugo Varga,True
+Cup QF v Cup Opponent C (H),2026-01-14,Omar Weber,False
+Cup QF v Cup Opponent C (H),2026-01-14,Bruno Yilmaz,True
+MD22 v Opponent 02 (H),2026-01-17,Leo Alvarez,False
+MD22 v Opponent 02 (H),2026-01-17,Marco Brennan,True
+MD22 v Opponent 02 (H),2026-01-17,Sam Costa,True
+MD22 v Opponent 02 (H),2026-01-17,Diego Duarte,True
+MD22 v Opponent 02 (H),2026-01-17,Noah Engel,True
+MD22 v Opponent 02 (H),2026-01-17,Luca Ferrari,True
+MD22 v Opponent 02 (H),2026-01-17,Kai Galvin,True
+MD22 v Opponent 02 (H),2026-01-17,Mateo Hughes,True
+MD22 v Opponent 02 (H),2026-01-17,Eli Ito,True
+MD22 v Opponent 02 (H),2026-01-17,Owen Jensen,True
+MD22 v Opponent 02 (H),2026-01-17,Rafa Kovac,True
+MD22 v Opponent 02 (H),2026-01-17,Theo Lindqvist,False
+MD22 v Opponent 02 (H),2026-01-17,Jonah Moreau,True
+MD22 v Opponent 02 (H),2026-01-17,Andre Novak,True
+MD22 v Opponent 02 (H),2026-01-17,Milo Okafor,True
+MD22 v Opponent 02 (H),2026-01-17,Ivan Pereira,True
+MD22 v Opponent 02 (H),2026-01-17,Tomas Quinn,True
+MD22 v Opponent 02 (H),2026-01-17,Ezra Rossi,True
+MD22 v Opponent 02 (H),2026-01-17,Nico Silva,False
+MD22 v Opponent 02 (H),2026-01-17,Felix Tanaka,False
+MD22 v Opponent 02 (H),2026-01-17,Hugo Varga,True
+MD22 v Opponent 02 (H),2026-01-17,Omar Weber,False
+MD22 v Opponent 02 (H),2026-01-17,Bruno Yilmaz,True
+MD23 v Opponent 12 (A),2026-01-24,Leo Alvarez,False
+MD23 v Opponent 12 (A),2026-01-24,Marco Brennan,True
+MD23 v Opponent 12 (A),2026-01-24,Sam Costa,True
+MD23 v Opponent 12 (A),2026-01-24,Diego Duarte,True
+MD23 v Opponent 12 (A),2026-01-24,Noah Engel,True
+MD23 v Opponent 12 (A),2026-01-24,Luca Ferrari,True
+MD23 v Opponent 12 (A),2026-01-24,Kai Galvin,True
+MD23 v Opponent 12 (A),2026-01-24,Mateo Hughes,True
+MD23 v Opponent 12 (A),2026-01-24,Eli Ito,True
+MD23 v Opponent 12 (A),2026-01-24,Owen Jensen,True
+MD23 v Opponent 12 (A),2026-01-24,Rafa Kovac,True
+MD23 v Opponent 12 (A),2026-01-24,Theo Lindqvist,True
+MD23 v Opponent 12 (A),2026-01-24,Jonah Moreau,True
+MD23 v Opponent 12 (A),2026-01-24,Andre Novak,True
+MD23 v Opponent 12 (A),2026-01-24,Milo Okafor,True
+MD23 v Opponent 12 (A),2026-01-24,Ivan Pereira,True
+MD23 v Opponent 12 (A),2026-01-24,Tomas Quinn,True
+MD23 v Opponent 12 (A),2026-01-24,Ezra Rossi,True
+MD23 v Opponent 12 (A),2026-01-24,Nico Silva,False
+MD23 v Opponent 12 (A),2026-01-24,Felix Tanaka,False
+MD23 v Opponent 12 (A),2026-01-24,Hugo Varga,True
+MD23 v Opponent 12 (A),2026-01-24,Omar Weber,False
+MD23 v Opponent 12 (A),2026-01-24,Bruno Yilmaz,True
+MD24 v Opponent 09 (H),2026-01-31,Leo Alvarez,False
+MD24 v Opponent 09 (H),2026-01-31,Marco Brennan,True
+MD24 v Opponent 09 (H),2026-01-31,Sam Costa,True
+MD24 v Opponent 09 (H),2026-01-31,Diego Duarte,True
+MD24 v Opponent 09 (H),2026-01-31,Noah Engel,True
+MD24 v Opponent 09 (H),2026-01-31,Luca Ferrari,True
+MD24 v Opponent 09 (H),2026-01-31,Kai Galvin,True
+MD24 v Opponent 09 (H),2026-01-31,Mateo Hughes,True
+MD24 v Opponent 09 (H),2026-01-31,Eli Ito,True
+MD24 v Opponent 09 (H),2026-01-31,Owen Jensen,True
+MD24 v Opponent 09 (H),2026-01-31,Rafa Kovac,True
+MD24 v Opponent 09 (H),2026-01-31,Theo Lindqvist,True
+MD24 v Opponent 09 (H),2026-01-31,Jonah Moreau,True
+MD24 v Opponent 09 (H),2026-01-31,Andre Novak,True
+MD24 v Opponent 09 (H),2026-01-31,Milo Okafor,True
+MD24 v Opponent 09 (H),2026-01-31,Ivan Pereira,True
+MD24 v Opponent 09 (H),2026-01-31,Tomas Quinn,True
+MD24 v Opponent 09 (H),2026-01-31,Ezra Rossi,True
+MD24 v Opponent 09 (H),2026-01-31,Nico Silva,False
+MD24 v Opponent 09 (H),2026-01-31,Felix Tanaka,False
+MD24 v Opponent 09 (H),2026-01-31,Hugo Varga,True
+MD24 v Opponent 09 (H),2026-01-31,Omar Weber,False
+MD24 v Opponent 09 (H),2026-01-31,Bruno Yilmaz,True
+MD25 v Opponent 03 (A),2026-02-07,Leo Alvarez,False
+MD25 v Opponent 03 (A),2026-02-07,Marco Brennan,True
+MD25 v Opponent 03 (A),2026-02-07,Sam Costa,True
+MD25 v Opponent 03 (A),2026-02-07,Diego Duarte,True
+MD25 v Opponent 03 (A),2026-02-07,Noah Engel,True
+MD25 v Opponent 03 (A),2026-02-07,Luca Ferrari,True
+MD25 v Opponent 03 (A),2026-02-07,Kai Galvin,True
+MD25 v Opponent 03 (A),2026-02-07,Mateo Hughes,True
+MD25 v Opponent 03 (A),2026-02-07,Eli Ito,True
+MD25 v Opponent 03 (A),2026-02-07,Owen Jensen,True
+MD25 v Opponent 03 (A),2026-02-07,Rafa Kovac,True
+MD25 v Opponent 03 (A),2026-02-07,Theo Lindqvist,True
+MD25 v Opponent 03 (A),2026-02-07,Jonah Moreau,True
+MD25 v Opponent 03 (A),2026-02-07,Andre Novak,True
+MD25 v Opponent 03 (A),2026-02-07,Milo Okafor,True
+MD25 v Opponent 03 (A),2026-02-07,Ivan Pereira,True
+MD25 v Opponent 03 (A),2026-02-07,Tomas Quinn,True
+MD25 v Opponent 03 (A),2026-02-07,Ezra Rossi,True
+MD25 v Opponent 03 (A),2026-02-07,Nico Silva,False
+MD25 v Opponent 03 (A),2026-02-07,Felix Tanaka,True
+MD25 v Opponent 03 (A),2026-02-07,Hugo Varga,True
+MD25 v Opponent 03 (A),2026-02-07,Omar Weber,False
+MD25 v Opponent 03 (A),2026-02-07,Bruno Yilmaz,True
+MD26 v Opponent 11 (H),2026-02-14,Leo Alvarez,False
+MD26 v Opponent 11 (H),2026-02-14,Marco Brennan,True
+MD26 v Opponent 11 (H),2026-02-14,Sam Costa,True
+MD26 v Opponent 11 (H),2026-02-14,Diego Duarte,True
+MD26 v Opponent 11 (H),2026-02-14,Noah Engel,True
+MD26 v Opponent 11 (H),2026-02-14,Luca Ferrari,False
+MD26 v Opponent 11 (H),2026-02-14,Kai Galvin,True
+MD26 v Opponent 11 (H),2026-02-14,Mateo Hughes,True
+MD26 v Opponent 11 (H),2026-02-14,Eli Ito,True
+MD26 v Opponent 11 (H),2026-02-14,Owen Jensen,True
+MD26 v Opponent 11 (H),2026-02-14,Rafa Kovac,True
+MD26 v Opponent 11 (H),2026-02-14,Theo Lindqvist,True
+MD26 v Opponent 11 (H),2026-02-14,Jonah Moreau,True
+MD26 v Opponent 11 (H),2026-02-14,Andre Novak,True
+MD26 v Opponent 11 (H),2026-02-14,Milo Okafor,True
+MD26 v Opponent 11 (H),2026-02-14,Ivan Pereira,True
+MD26 v Opponent 11 (H),2026-02-14,Tomas Quinn,True
+MD26 v Opponent 11 (H),2026-02-14,Ezra Rossi,True
+MD26 v Opponent 11 (H),2026-02-14,Nico Silva,False
+MD26 v Opponent 11 (H),2026-02-14,Felix Tanaka,True
+MD26 v Opponent 11 (H),2026-02-14,Hugo Varga,True
+MD26 v Opponent 11 (H),2026-02-14,Omar Weber,False
+MD26 v Opponent 11 (H),2026-02-14,Bruno Yilmaz,True
+MD27 v Opponent 05 (A),2026-02-21,Leo Alvarez,False
+MD27 v Opponent 05 (A),2026-02-21,Marco Brennan,True
+MD27 v Opponent 05 (A),2026-02-21,Sam Costa,True
+MD27 v Opponent 05 (A),2026-02-21,Diego Duarte,True
+MD27 v Opponent 05 (A),2026-02-21,Noah Engel,True
+MD27 v Opponent 05 (A),2026-02-21,Luca Ferrari,False
+MD27 v Opponent 05 (A),2026-02-21,Kai Galvin,True
+MD27 v Opponent 05 (A),2026-02-21,Mateo Hughes,True
+MD27 v Opponent 05 (A),2026-02-21,Eli Ito,True
+MD27 v Opponent 05 (A),2026-02-21,Owen Jensen,True
+MD27 v Opponent 05 (A),2026-02-21,Rafa Kovac,True
+MD27 v Opponent 05 (A),2026-02-21,Theo Lindqvist,True
+MD27 v Opponent 05 (A),2026-02-21,Jonah Moreau,True
+MD27 v Opponent 05 (A),2026-02-21,Andre Novak,True
+MD27 v Opponent 05 (A),2026-02-21,Milo Okafor,True
+MD27 v Opponent 05 (A),2026-02-21,Ivan Pereira,True
+MD27 v Opponent 05 (A),2026-02-21,Tomas Quinn,True
+MD27 v Opponent 05 (A),2026-02-21,Ezra Rossi,True
+MD27 v Opponent 05 (A),2026-02-21,Nico Silva,False
+MD27 v Opponent 05 (A),2026-02-21,Felix Tanaka,True
+MD27 v Opponent 05 (A),2026-02-21,Hugo Varga,True
+MD27 v Opponent 05 (A),2026-02-21,Omar Weber,False
+MD27 v Opponent 05 (A),2026-02-21,Bruno Yilmaz,True
+Cup SF v Cup Opponent D (A),2026-02-24,Leo Alvarez,False
+Cup SF v Cup Opponent D (A),2026-02-24,Marco Brennan,True
+Cup SF v Cup Opponent D (A),2026-02-24,Sam Costa,True
+Cup SF v Cup Opponent D (A),2026-02-24,Diego Duarte,True
+Cup SF v Cup Opponent D (A),2026-02-24,Noah Engel,True
+Cup SF v Cup Opponent D (A),2026-02-24,Luca Ferrari,False
+Cup SF v Cup Opponent D (A),2026-02-24,Kai Galvin,True
+Cup SF v Cup Opponent D (A),2026-02-24,Mateo Hughes,True
+Cup SF v Cup Opponent D (A),2026-02-24,Eli Ito,True
+Cup SF v Cup Opponent D (A),2026-02-24,Owen Jensen,True
+Cup SF v Cup Opponent D (A),2026-02-24,Rafa Kovac,True
+Cup SF v Cup Opponent D (A),2026-02-24,Theo Lindqvist,True
+Cup SF v Cup Opponent D (A),2026-02-24,Jonah Moreau,True
+Cup SF v Cup Opponent D (A),2026-02-24,Andre Novak,True
+Cup SF v Cup Opponent D (A),2026-02-24,Milo Okafor,True
+Cup SF v Cup Opponent D (A),2026-02-24,Ivan Pereira,True
+Cup SF v Cup Opponent D (A),2026-02-24,Tomas Quinn,True
+Cup SF v Cup Opponent D (A),2026-02-24,Ezra Rossi,True
+Cup SF v Cup Opponent D (A),2026-02-24,Nico Silva,False
+Cup SF v Cup Opponent D (A),2026-02-24,Felix Tanaka,True
+Cup SF v Cup Opponent D (A),2026-02-24,Hugo Varga,True
+Cup SF v Cup Opponent D (A),2026-02-24,Omar Weber,False
+Cup SF v Cup Opponent D (A),2026-02-24,Bruno Yilmaz,True
+MD28 v Opponent 06 (H),2026-02-27,Leo Alvarez,False
+MD28 v Opponent 06 (H),2026-02-27,Marco Brennan,True
+MD28 v Opponent 06 (H),2026-02-27,Sam Costa,True
+MD28 v Opponent 06 (H),2026-02-27,Diego Duarte,True
+MD28 v Opponent 06 (H),2026-02-27,Noah Engel,True
+MD28 v Opponent 06 (H),2026-02-27,Luca Ferrari,False
+MD28 v Opponent 06 (H),2026-02-27,Kai Galvin,True
+MD28 v Opponent 06 (H),2026-02-27,Mateo Hughes,True
+MD28 v Opponent 06 (H),2026-02-27,Eli Ito,True
+MD28 v Opponent 06 (H),2026-02-27,Owen Jensen,True
+MD28 v Opponent 06 (H),2026-02-27,Rafa Kovac,True
+MD28 v Opponent 06 (H),2026-02-27,Theo Lindqvist,True
+MD28 v Opponent 06 (H),2026-02-27,Jonah Moreau,True
+MD28 v Opponent 06 (H),2026-02-27,Andre Novak,True
+MD28 v Opponent 06 (H),2026-02-27,Milo Okafor,True
+MD28 v Opponent 06 (H),2026-02-27,Ivan Pereira,True
+MD28 v Opponent 06 (H),2026-02-27,Tomas Quinn,False
+MD28 v Opponent 06 (H),2026-02-27,Ezra Rossi,True
+MD28 v Opponent 06 (H),2026-02-27,Nico Silva,False
+MD28 v Opponent 06 (H),2026-02-27,Felix Tanaka,True
+MD28 v Opponent 06 (H),2026-02-27,Hugo Varga,True
+MD28 v Opponent 06 (H),2026-02-27,Omar Weber,False
+MD28 v Opponent 06 (H),2026-02-27,Bruno Yilmaz,True
+MD29 v Opponent 10 (A),2026-03-06,Leo Alvarez,False
+MD29 v Opponent 10 (A),2026-03-06,Marco Brennan,True
+MD29 v Opponent 10 (A),2026-03-06,Sam Costa,True
+MD29 v Opponent 10 (A),2026-03-06,Diego Duarte,True
+MD29 v Opponent 10 (A),2026-03-06,Noah Engel,True
+MD29 v Opponent 10 (A),2026-03-06,Luca Ferrari,False
+MD29 v Opponent 10 (A),2026-03-06,Kai Galvin,True
+MD29 v Opponent 10 (A),2026-03-06,Mateo Hughes,True
+MD29 v Opponent 10 (A),2026-03-06,Eli Ito,True
+MD29 v Opponent 10 (A),2026-03-06,Owen Jensen,True
+MD29 v Opponent 10 (A),2026-03-06,Rafa Kovac,True
+MD29 v Opponent 10 (A),2026-03-06,Theo Lindqvist,True
+MD29 v Opponent 10 (A),2026-03-06,Jonah Moreau,True
+MD29 v Opponent 10 (A),2026-03-06,Andre Novak,True
+MD29 v Opponent 10 (A),2026-03-06,Milo Okafor,True
+MD29 v Opponent 10 (A),2026-03-06,Ivan Pereira,True
+MD29 v Opponent 10 (A),2026-03-06,Tomas Quinn,False
+MD29 v Opponent 10 (A),2026-03-06,Ezra Rossi,True
+MD29 v Opponent 10 (A),2026-03-06,Nico Silva,False
+MD29 v Opponent 10 (A),2026-03-06,Felix Tanaka,True
+MD29 v Opponent 10 (A),2026-03-06,Hugo Varga,True
+MD29 v Opponent 10 (A),2026-03-06,Omar Weber,False
+MD29 v Opponent 10 (A),2026-03-06,Bruno Yilmaz,True
+MD30 v Opponent 13 (H),2026-03-13,Leo Alvarez,False
+MD30 v Opponent 13 (H),2026-03-13,Marco Brennan,True
+MD30 v Opponent 13 (H),2026-03-13,Sam Costa,False
+MD30 v Opponent 13 (H),2026-03-13,Diego Duarte,True
+MD30 v Opponent 13 (H),2026-03-13,Noah Engel,True
+MD30 v Opponent 13 (H),2026-03-13,Luca Ferrari,True
+MD30 v Opponent 13 (H),2026-03-13,Kai Galvin,True
+MD30 v Opponent 13 (H),2026-03-13,Mateo Hughes,True
+MD30 v Opponent 13 (H),2026-03-13,Eli Ito,True
+MD30 v Opponent 13 (H),2026-03-13,Owen Jensen,True
+MD30 v Opponent 13 (H),2026-03-13,Rafa Kovac,True
+MD30 v Opponent 13 (H),2026-03-13,Theo Lindqvist,True
+MD30 v Opponent 13 (H),2026-03-13,Jonah Moreau,True
+MD30 v Opponent 13 (H),2026-03-13,Andre Novak,True
+MD30 v Opponent 13 (H),2026-03-13,Milo Okafor,True
+MD30 v Opponent 13 (H),2026-03-13,Ivan Pereira,True
+MD30 v Opponent 13 (H),2026-03-13,Tomas Quinn,False
+MD30 v Opponent 13 (H),2026-03-13,Ezra Rossi,True
+MD30 v Opponent 13 (H),2026-03-13,Nico Silva,False
+MD30 v Opponent 13 (H),2026-03-13,Felix Tanaka,True
+MD30 v Opponent 13 (H),2026-03-13,Hugo Varga,True
+MD30 v Opponent 13 (H),2026-03-13,Omar Weber,True
+MD30 v Opponent 13 (H),2026-03-13,Bruno Yilmaz,True
+MD31 v Opponent 08 (A),2026-03-20,Leo Alvarez,True
+MD31 v Opponent 08 (A),2026-03-20,Marco Brennan,True
+MD31 v Opponent 08 (A),2026-03-20,Sam Costa,False
+MD31 v Opponent 08 (A),2026-03-20,Diego Duarte,True
+MD31 v Opponent 08 (A),2026-03-20,Noah Engel,True
+MD31 v Opponent 08 (A),2026-03-20,Luca Ferrari,True
+MD31 v Opponent 08 (A),2026-03-20,Kai Galvin,True
+MD31 v Opponent 08 (A),2026-03-20,Mateo Hughes,True
+MD31 v Opponent 08 (A),2026-03-20,Eli Ito,True
+MD31 v Opponent 08 (A),2026-03-20,Owen Jensen,True
+MD31 v Opponent 08 (A),2026-03-20,Rafa Kovac,True
+MD31 v Opponent 08 (A),2026-03-20,Theo Lindqvist,True
+MD31 v Opponent 08 (A),2026-03-20,Jonah Moreau,True
+MD31 v Opponent 08 (A),2026-03-20,Andre Novak,True
+MD31 v Opponent 08 (A),2026-03-20,Milo Okafor,True
+MD31 v Opponent 08 (A),2026-03-20,Ivan Pereira,True
+MD31 v Opponent 08 (A),2026-03-20,Tomas Quinn,True
+MD31 v Opponent 08 (A),2026-03-20,Ezra Rossi,False
+MD31 v Opponent 08 (A),2026-03-20,Nico Silva,True
+MD31 v Opponent 08 (A),2026-03-20,Felix Tanaka,True
+MD31 v Opponent 08 (A),2026-03-20,Hugo Varga,True
+MD31 v Opponent 08 (A),2026-03-20,Omar Weber,True
+MD31 v Opponent 08 (A),2026-03-20,Bruno Yilmaz,True
+MD32 v Opponent 04 (H),2026-03-27,Leo Alvarez,True
+MD32 v Opponent 04 (H),2026-03-27,Marco Brennan,True
+MD32 v Opponent 04 (H),2026-03-27,Sam Costa,False
+MD32 v Opponent 04 (H),2026-03-27,Diego Duarte,True
+MD32 v Opponent 04 (H),2026-03-27,Noah Engel,True
+MD32 v Opponent 04 (H),2026-03-27,Luca Ferrari,True
+MD32 v Opponent 04 (H),2026-03-27,Kai Galvin,True
+MD32 v Opponent 04 (H),2026-03-27,Mateo Hughes,True
+MD32 v Opponent 04 (H),2026-03-27,Eli Ito,True
+MD32 v Opponent 04 (H),2026-03-27,Owen Jensen,True
+MD32 v Opponent 04 (H),2026-03-27,Rafa Kovac,True
+MD32 v Opponent 04 (H),2026-03-27,Theo Lindqvist,True
+MD32 v Opponent 04 (H),2026-03-27,Jonah Moreau,True
+MD32 v Opponent 04 (H),2026-03-27,Andre Novak,True
+MD32 v Opponent 04 (H),2026-03-27,Milo Okafor,True
+MD32 v Opponent 04 (H),2026-03-27,Ivan Pereira,True
+MD32 v Opponent 04 (H),2026-03-27,Tomas Quinn,True
+MD32 v Opponent 04 (H),2026-03-27,Ezra Rossi,False
+MD32 v Opponent 04 (H),2026-03-27,Nico Silva,True
+MD32 v Opponent 04 (H),2026-03-27,Felix Tanaka,True
+MD32 v Opponent 04 (H),2026-03-27,Hugo Varga,True
+MD32 v Opponent 04 (H),2026-03-27,Omar Weber,True
+MD32 v Opponent 04 (H),2026-03-27,Bruno Yilmaz,True
+MD33 v Opponent 16 (A),2026-04-03,Leo Alvarez,True
+MD33 v Opponent 16 (A),2026-04-03,Marco Brennan,True
+MD33 v Opponent 16 (A),2026-04-03,Sam Costa,False
+MD33 v Opponent 16 (A),2026-04-03,Diego Duarte,True
+MD33 v Opponent 16 (A),2026-04-03,Noah Engel,True
+MD33 v Opponent 16 (A),2026-04-03,Luca Ferrari,True
+MD33 v Opponent 16 (A),2026-04-03,Kai Galvin,True
+MD33 v Opponent 16 (A),2026-04-03,Mateo Hughes,True
+MD33 v Opponent 16 (A),2026-04-03,Eli Ito,True
+MD33 v Opponent 16 (A),2026-04-03,Owen Jensen,True
+MD33 v Opponent 16 (A),2026-04-03,Rafa Kovac,True
+MD33 v Opponent 16 (A),2026-04-03,Theo Lindqvist,True
+MD33 v Opponent 16 (A),2026-04-03,Jonah Moreau,True
+MD33 v Opponent 16 (A),2026-04-03,Andre Novak,True
+MD33 v Opponent 16 (A),2026-04-03,Milo Okafor,True
+MD33 v Opponent 16 (A),2026-04-03,Ivan Pereira,True
+MD33 v Opponent 16 (A),2026-04-03,Tomas Quinn,True
+MD33 v Opponent 16 (A),2026-04-03,Ezra Rossi,False
+MD33 v Opponent 16 (A),2026-04-03,Nico Silva,True
+MD33 v Opponent 16 (A),2026-04-03,Felix Tanaka,True
+MD33 v Opponent 16 (A),2026-04-03,Hugo Varga,True
+MD33 v Opponent 16 (A),2026-04-03,Omar Weber,True
+MD33 v Opponent 16 (A),2026-04-03,Bruno Yilmaz,True
+MD34 v Opponent 15 (H),2026-04-10,Leo Alvarez,True
+MD34 v Opponent 15 (H),2026-04-10,Marco Brennan,True
+MD34 v Opponent 15 (H),2026-04-10,Sam Costa,False
+MD34 v Opponent 15 (H),2026-04-10,Diego Duarte,True
+MD34 v Opponent 15 (H),2026-04-10,Noah Engel,True
+MD34 v Opponent 15 (H),2026-04-10,Luca Ferrari,True
+MD34 v Opponent 15 (H),2026-04-10,Kai Galvin,True
+MD34 v Opponent 15 (H),2026-04-10,Mateo Hughes,True
+MD34 v Opponent 15 (H),2026-04-10,Eli Ito,True
+MD34 v Opponent 15 (H),2026-04-10,Owen Jensen,True
+MD34 v Opponent 15 (H),2026-04-10,Rafa Kovac,True
+MD34 v Opponent 15 (H),2026-04-10,Theo Lindqvist,True
+MD34 v Opponent 15 (H),2026-04-10,Jonah Moreau,True
+MD34 v Opponent 15 (H),2026-04-10,Andre Novak,True
+MD34 v Opponent 15 (H),2026-04-10,Milo Okafor,True
+MD34 v Opponent 15 (H),2026-04-10,Ivan Pereira,True
+MD34 v Opponent 15 (H),2026-04-10,Tomas Quinn,True
+MD34 v Opponent 15 (H),2026-04-10,Ezra Rossi,True
+MD34 v Opponent 15 (H),2026-04-10,Nico Silva,True
+MD34 v Opponent 15 (H),2026-04-10,Felix Tanaka,True
+MD34 v Opponent 15 (H),2026-04-10,Hugo Varga,True
+MD34 v Opponent 15 (H),2026-04-10,Omar Weber,True
+MD34 v Opponent 15 (H),2026-04-10,Bruno Yilmaz,True
